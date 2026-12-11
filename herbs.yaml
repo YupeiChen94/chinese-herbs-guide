@@ -18,7 +18,8 @@
 #                  (make one with prep_sketch.py). Leave empty for placeholder.
 #    categories    keys from the `categories` list below (index grouping)
 #    sensory:      appearance, aroma_taste, tcm_nature
-#    health:       function, interactions, avoid_when, dosage
+#    health:       function, interactions, avoid_when, dosage,
+#                  caution_short (one line; shown in recipes imported into Cozyla)
 #    kitchen:      prep, pot_timing, edible (eat | discard | optional), edible_note
 #    pairings:     dishes, synergies, storage, notes (your own tweaks)
 #
@@ -81,6 +82,7 @@ herbs:
       dosage: >-
         10–20 g (about 6–10 slices) per 2–3 L pot. Up to 1–2× per week as a
         tonic. Pause during any acute illness.
+      caution_short: "Skip during a cold, flu or fever. May counteract immunosuppressants."
     kitchen:
       prep: Quick rinse only. No soaking needed.
       pot_timing: >-
@@ -130,6 +132,7 @@ herbs:
       dosage: >-
         3–6 dates per 2–3 L pot. 4–5× per week is fine. Avoid eating big
         handfuls daily.
+      caution_short: "High in natural sugar; limit if blood sugar runs high. Skip when bloated."
     kitchen:
       prep: >-
         Rinse well. Slit the side or pit them to release flavor. Pitting is
@@ -182,6 +185,7 @@ herbs:
       dosage: >-
         10–15 g (1–2 Tbsp) per pot or mug. 3–5× per week. Keep to about 20 g
         per day or less.
+      caution_short: "Can boost warfarin (bleeding risk). Skip with diarrhea or a fever."
     kitchen:
       prep: Quick rinse, or soak 5 min to plump. Drain.
       pot_timing: >-
@@ -230,6 +234,7 @@ herbs:
         stagnation, or damp-heat.
       dosage: >-
         15–30 g (about 6–10 slices) per 2–3 L pot. Up to 3–4× per week.
+      caution_short: "Skip if constipated. Starchy: count carbs on diabetes meds."
     kitchen:
       prep: >-
         Rinse. Soak 20–30 min to rehydrate. Discard the soak water, especially
@@ -281,6 +286,7 @@ herbs:
         greasy tongue coat), or bloating.
       dosage: >-
         10–15 g per 2–3 L pot. 1–3× per week, mostly in dry seasons.
+      caution_short: "May lower blood sugar; ask a doctor if on digoxin. Skip with loose stools."
     kitchen:
       prep: Rinse. Soak 10–15 min if very hard.
       pot_timing: >-
@@ -331,6 +337,7 @@ herbs:
       dosage: >-
         3–6 g (about ¼–½ a peel) per pot. 2–3× per week. A little goes a long
         way.
+      caution_short: "Skip with a dry cough or strong heat signs (dry mouth, night sweats)."
     kitchen:
       prep: >-
         Soak 15–20 min in warm water. Scraping off the pith reduces
@@ -380,6 +387,7 @@ herbs:
         weak, cold stomach, or heavy dampness.
       dosage: >-
         15–30 g per 2–3 L pot. 2–3× per week, mostly in dry seasons.
+      caution_short: "Skip with a cold-type cough or loose stools. Toxic to cats."
     kitchen:
       prep: >-
         Rinse. Soak 20–30 min. Very white pieces may be sulfur-treated, so
@@ -429,6 +437,7 @@ herbs:
         distended belly.
       dosage: >-
         15–30 g (about 20–30 seeds) per pot. Up to 3–4× per week.
+      caution_short: "Skip if constipated or bloated."
     kitchen:
       prep: >-
         Rinse. Soak 1–2 h (or overnight if very hard). Push out any green
@@ -480,6 +489,7 @@ herbs:
         feeling with poor digestion (qi stagnation).
       dosage: >-
         10–20 g (2–4 roots) per 2–3 L pot. 1–2× per week as a tonic.
+      caution_short: "Skip during a cold or fever. Ask a doctor if on blood thinners."
     kitchen:
       prep: Rinse. Cut into 5 cm pieces. No soaking needed.
       pot_timing: >-
@@ -527,6 +537,7 @@ herbs:
         deficiency, active acid reflux or ulcers, or bleeding hemorrhoids.
       dosage: >-
         3–5 slices (about 10–15 g) per pot. Everyday cooking amounts are fine.
+      caution_short: "Skip with sore throat, fever or acid reflux. Large doses add to blood thinners."
     kitchen:
       prep: >-
         Scrub well. Peeling is optional; TCM keeps the skin on for balance.

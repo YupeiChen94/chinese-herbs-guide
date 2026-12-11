@@ -90,6 +90,9 @@ def normalize_ingredients(raw: list, herbs: dict[str, dict], label: str,
                                 f"its notes stay in sync")
         elif isinstance(item, dict) and "herb" in item:
             hid = item["herb"]
+            if hid in herbs and not herbs[hid]["health"].get("caution_short"):
+                problems.append(f"{label}: herb `{hid}` has no health.caution_short in "
+                                f"herbs.yaml (Cozyla gets its long avoid_when instead)")
             if hid not in herbs:
                 problems.append(f"{label}: unknown herb id `{hid}` (not in herbs.yaml)")
                 group["items"].append({"text": str(item.get("amount", "")) + f" {hid}",
@@ -172,8 +175,8 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
         # Cozyla shows one flat list, so grouped items carry their group name.
         "recipeIngredient": [(f"{g['name']}: " if g["name"] else "") + i["text"]
                              for g in r["ingredient_groups"] for i in g["items"]],
-        "recipeInstructions": [{"@type": "HowToStep", "text": str(s).strip()}
-                               for s in r["steps"]],
+        "recipeInstructions": [{"@type": "HowToStep", "text": t}
+                               for t in importer_steps(r, page_url)],
         "keywords": ", ".join(r.get("keywords_list", [])),
     }
     if r.get("name_zh"):
@@ -184,6 +187,26 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
         data["image"] = [image_url]
     # Indented for readability; "</" escaped so it can't end the <script> early.
     return json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+
+
+def importer_steps(r: dict, page_url: str | None) -> list[str]:
+    """Steps as sent to importers. Cozyla imports only the title, picture,
+    ingredients and steps, so notes and herb cautions ride along as two
+    extra final steps (the web page shows them in their own sections)."""
+    steps = [str(s).strip() for s in r["steps"]]
+    if r.get("notes"):
+        steps.append("Notes: " + str(r["notes"]).strip())
+    if r.get("herb_info"):
+        parts = []
+        for h in r["herb_info"]:
+            caution = h["health"].get("caution_short") or h["health"]["avoid_when"]
+            parts.append(f"{h['hanzi']} {h.get('ingredient_name') or h['english']}: "
+                         f"{caution.strip()}")
+        text = "Herb notes: " + " • ".join(parts)
+        if page_url:
+            text += f" Full herb notes: {page_url}#herbs"
+        steps.append(text)
+    return steps
 
 
 def main() -> int:

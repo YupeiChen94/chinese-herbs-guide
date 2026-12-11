@@ -123,7 +123,9 @@ ingredients:
 
 The page's "Herbs in this recipe" notes (nature, cautions, eat or remove) are
 built from the tagged herbs, so editing `herbs.yaml` updates every recipe on
-the next push. `make recipes` warns if a plain-text ingredient mentions a
+the next push. Cozyla imports only the title, picture, ingredients and steps,
+so the imported version gets two extra final steps: the recipe's notes, and
+each herb's one-line `caution_short` with a link to the full notes. `make recipes` warns if a plain-text ingredient mentions a
 guide herb without tagging it.
 
 **Add a recipe:** add it to `recipes.yaml`, commit and push. Then in Cozyla,

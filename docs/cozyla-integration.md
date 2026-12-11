@@ -27,6 +27,11 @@ managed in this repo.
 - **schema.org Recipe JSON-LD works.** Imported from a public URL, Cozyla
   picked up the title, all 8 ingredients and all 6 steps. No picture came
   through because the recipe had none.
+- **Only the title, picture, ingredients and steps are imported.** The
+  description, notes and anything else on the page are dropped. So the build
+  adds two extra final steps to the imported version: "Notes: …" and "Herb
+  notes: …" (each tagged herb's `health.caution_short` plus a link to the
+  full notes on the web page).
 - **Re-importing does not update.** Importing the same URL again is refused
   with "This recipe is already in your collection." To pick up an edit, delete
   the recipe in Cozyla, then import the URL again. (This test used the same
