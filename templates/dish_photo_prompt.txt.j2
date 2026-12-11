@@ -1,0 +1,5 @@
+{#- Shared prompt for recipe pictures (Gemini app / Nano Banana).
+    The fixed style below keeps every recipe photo consistent; each recipe
+    supplies its own details in recipes.yaml under `photo:`.
+    Render one with:  make dish-prompt ID=<recipe-id>   (copied to clipboard) -#}
+Photorealistic food photograph of {{ r.name }}{% if r.name_zh %} ({{ r.name_zh }}){% endif %}, served in {{ p.vessel }} on a light wooden table. {{ p.contents }}{% if p.garnish %} Garnished with {{ p.garnish }}.{% endif %}{% if p.sides %} Beside it: {{ p.sides }}.{% endif %} Soft natural window light from the left, {% if p.steam %}gentle steam rising, {% endif %}shot from a 45-degree angle, shallow depth of field, warm and homey, landscape 4:3. No text, no labels, no watermark, no hands{% if p.exclude %}, {{ p.exclude }}{% endif %}.

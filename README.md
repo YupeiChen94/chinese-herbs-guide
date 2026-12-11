@@ -138,8 +138,13 @@ would return the old recipe. In Cozyla, **delete the old copy**, then import
 the new link from the recipe list.
 
 - Keep each recipe's `id` (its URL) and `name` stable.
-- `image:` (optional) adds a dish photo. Photos are resized and their
-  metadata (including GPS) is stripped before they're published.
+- **Dish pictures:** `make dish-prompt ID=<recipe-id>` copies a picture prompt
+  to the clipboard. It combines the shared style in
+  `templates/dish_photo_prompt.txt.j2` (lighting, angle, 4:3, no text) with
+  the recipe's `photo:` details in `recipes.yaml`. Paste it into the Gemini
+  app, then save the result as `photos/dishes/<recipe-id>.jpg` (or `.png`).
+  The build uses that file automatically: resized, metadata (including GPS)
+  stripped. Cozyla imports it as the recipe picture.
 - `make serve` previews the pages on this Mac at http://localhost:8000/. Cozyla
   can't import from it: its importer runs on Cozyla's servers.
 
@@ -150,6 +155,7 @@ build_guide.py         YAML → HTML → PDF, with validation + one-page auto-fi
 prep_sketch.py         photos/ + sketches.yaml → 1-bit line/stipple sketches
 herbs.yaml             herb data
 recipes.yaml           recipe data → build_recipes.py → site/
+dish_prompt.py         recipe → picture prompt (templates/dish_photo_prompt.txt.j2)
 sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts

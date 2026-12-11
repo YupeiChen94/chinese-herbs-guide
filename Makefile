@@ -1,7 +1,7 @@
 # Chinese Culinary Herbs: Kindle PDF builder
 PY := .venv/bin/python
 
-.PHONY: setup fonts pdf preview strict sketch sketches recipes serve clean
+.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt clean
 
 setup:            ## create venv + install Python deps (+ Pango via Homebrew)
 	brew list pango >/dev/null 2>&1 || brew install pango
@@ -35,6 +35,11 @@ LAN_IP := $(shell ipconfig getifaddr en0 2>/dev/null)
 BASE_URL ?= http://$(LAN_IP):8000/
 recipes:
 	$(PY) build_recipes.py --strict --base-url "$(BASE_URL)"
+
+# Picture prompt for a recipe, copied to the clipboard for the Gemini app.
+# Save the result as photos/dishes/<id>.jpg, e.g.  make dish-prompt ID=daikon-beef-rib-soup
+dish-prompt:
+	$(PY) dish_prompt.py $(ID)
 
 # Local preview only. Cozyla imports from GitHub Pages (its importer runs in
 # Cozyla's cloud and can't reach this Mac). Ctrl-C to stop.

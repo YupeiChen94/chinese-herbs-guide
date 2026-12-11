@@ -28,8 +28,19 @@
 #        - a group:         {group: "Dipping sauce", items: [ ...as above... ]}
 #    steps         list of strings, one per step
 #    notes         optional tips
-#    image         optional path to a photo (e.g. photos/dishes/<id>.jpg) or a
-#                  full https URL. Many importers show it as the recipe picture.
+#    image         optional. Leave empty to use photos/dishes/<id>.jpg (or .png)
+#                  automatically when that file exists; or give a path / https
+#                  URL. Cozyla imports it as the recipe picture. Published copies
+#                  are resized and stripped of metadata (GPS).
+#    photo         optional details for the dish-picture prompt; the shared
+#                  style lives in templates/dish_photo_prompt.txt.j2.
+#                  `make dish-prompt ID=<id>` fills it in and copies it:
+#        vessel    what it's served in ("a wide, shallow off-white ceramic bowl")
+#        contents  what's visible in the dish (be specific: colors, cuts)
+#        garnish   optional ("thinly sliced scallion and cilantro")
+#        sides     optional, what's beside it (dipping sauce, spoon, chopsticks)
+#        steam     optional true/false: show steam rising
+#        exclude   optional things to keep out ("no star anise in the soup")
 # =============================================================================
 
 recipes:
@@ -125,4 +136,21 @@ recipes:
       The daikon releases extra liquid as it cooks, so start with just enough
       water to barely cover. Check the herb notes below before serving to
       anyone who is sick, pregnant, or on medication.
-    image: ""
+    image: ""             # uses photos/dishes/daikon-beef-rib-soup.jpg when present
+    photo:                # details for the picture prompt (make dish-prompt ID=…)
+      vessel: a wide, shallow off-white ceramic bowl
+      contents: >-
+        Clear, glossy golden-amber broth with a few small droplets of sesame
+        oil on the surface. In the bowl: two or three meaty, tender bone-in
+        beef short rib chunks with a light browned sear and a couple of thin
+        flanken-cut galbi strips with small bone pieces; large roll-cut chunks
+        of daikon radish, soft and slightly translucent; three plump wrinkled
+        red jujube dates; two or three chalky white slices of dried Chinese
+        yam; a scattering of small bright orange-red goji berries.
+      garnish: thinly sliced green scallion and a few fresh cilantro leaves
+      sides: >-
+        a small dish of dark dipping sauce (soy sauce and black vinegar)
+        topped with red chili oil and chopped scallion, a white ceramic soup
+        spoon, and wooden chopsticks
+      steam: true
+      exclude: no star anise or herb slices floating in the soup

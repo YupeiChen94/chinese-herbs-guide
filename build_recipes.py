@@ -131,6 +131,18 @@ def mentions_herb(text: str, herbs: dict[str, dict]) -> str | None:
     return None
 
 
+def find_dish_photo(r: dict) -> str:
+    """Explicit `image:`, else photos/dishes/<id>.jpg|.jpeg|.png|.webp if present."""
+    img = (r.get("image") or "").strip()
+    if img:
+        return img
+    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+        cand = Path("photos") / "dishes" / f"{r.get('id')}{ext}"
+        if (ROOT / cand).is_file():
+            return str(cand)
+    return ""
+
+
 def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
     problems, seen = [], set()
     for i, r in enumerate(recipes):
@@ -146,7 +158,7 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                             f"ingredients with `herb: <id>` instead")
         r["ingredient_groups"] = normalize_ingredients(
             r.get("ingredients"), herbs, label, problems)
-        img = (r.get("image") or "").strip()
+        img = find_dish_photo(r)
         if img and not img.startswith(("http://", "https://")) and not (ROOT / img).is_file():
             problems.append(f"{label}: image not found: {img}")
     return problems
@@ -257,7 +269,7 @@ def main() -> int:
         r["cook_label"] = human_duration(r["cook_minutes"])
         r["total_label"] = human_duration(int(r["prep_minutes"]) + int(r["cook_minutes"]))
 
-        img = (r.get("image") or "").strip()
+        img = find_dish_photo(r)
         if img.startswith(("http://", "https://")):
             rel, abs_img = img, img
         elif img and (ROOT / img).is_file():
@@ -283,7 +295,8 @@ def main() -> int:
             recipes=recipes, updated=date.today().isoformat()),
         encoding="utf-8")
 
-    print(f"✓ Wrote {len(recipes)} recipe page(s) to {args.out.relative_to(ROOT)}/")
+    shown = args.out.relative_to(ROOT) if args.out.is_relative_to(ROOT) else args.out
+    print(f"✓ Wrote {len(recipes)} recipe page(s) to {shown}/")
     print("  Cozyla import links (change whenever a recipe changes):")
     for r in recipes:
         print(f"  {r['import_url']}")
