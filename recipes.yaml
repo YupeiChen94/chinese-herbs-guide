@@ -184,11 +184,12 @@ recipes:
           - 1 scallion, cut into 2-inch pieces
       - group: Porridge
         items:
-          - ½ cup rolled oats, or ½ cup cooked rice for rice porridge
-          - 1¼ cups water or low-sodium chicken broth (1½ cups for rice)
+          - 1 cup rolled oats, or 1½ cups cooked rice for rice porridge
+          - 2 cups water or low-sodium chicken broth (2½ cups for rice)
           - Pinch of salt and white pepper
           - 1 scallion, thinly sliced
           - A few drops toasted sesame oil
+      - 1 banana, on the side
     steps:
       - >-
         Make the marinade (the night before): simmer the soy sauces, Shaoxing
@@ -204,7 +205,7 @@ recipes:
         overnight. They keep 3–4 days in the fridge.
       - >-
         Cook the porridge: oats with the water or broth over medium heat for
-        5 minutes, stirring, until creamy. For rice porridge, simmer the
+        5–6 minutes, stirring, until creamy. For rice porridge, simmer the
         cooked rice in the liquid for 15–20 minutes, stirring often, until
         it breaks down. Season with salt and white pepper.
       - >-
@@ -214,7 +215,7 @@ recipes:
       - >-
         Serve: spoon the porridge into a bowl, top with the egg whites and the
         halved marinated eggs, and finish with sliced scallion, a spoonful of
-        the marinade and a few drops of sesame oil.
+        the marinade and a few drops of sesame oil. Have the banana on the side.
     notes: >-
       Make a double batch of marinated eggs for the week; reuse the marinade
       once within a few days by bringing it back to a boil and cooling it.
@@ -226,7 +227,7 @@ recipes:
         brown whites and glossy, jammy orange yolks, with a little dark soy
         marinade drizzled over.
       garnish: thinly sliced green scallion and a few drops of sesame oil
-      sides: a white ceramic soup spoon and a small dish of extra marinade
+      sides: a white ceramic soup spoon, a small dish of extra marinade, and a ripe banana
       steam: true
 
   # ---------------------------------------------------------------------------
@@ -255,7 +256,7 @@ recipes:
       - 1 tbsp ketchup (optional, for a deeper tomato flavor)
       - ¼ tsp salt
       - 2 tsp neutral oil, divided
-      - 1½ cups cooked rice
+      - 2 cups cooked rice
     steps:
       - >-
         Scramble the eggs: heat 1 tsp oil in a wok or skillet over medium-high.
@@ -319,7 +320,7 @@ recipes:
       - 1½ cups water
       - group: To serve (per serving)
         items:
-          - 1½ cups cooked rice
+          - 2 cups cooked rice
           - 2 heads baby bok choy, halved lengthwise
           - Pinch of salt and a few drops of sesame oil
     steps:
@@ -348,7 +349,7 @@ recipes:
         just tender, then season with a pinch of salt and a few drops of
         sesame oil.
       - >-
-        Serve: about 5 oz beef with potatoes and sauce over 1½ cups rice, with
+        Serve: about 5 oz beef with potatoes and sauce over 2 cups rice, with
         the bok choy alongside.
     notes: >-
       Portions for meal prep: divide into 4 containers. Keeps 4 days in the
@@ -381,7 +382,7 @@ recipes:
       - 5 oz salmon fillet, skin on
       - Salt and white pepper
       - 1 tsp neutral oil
-      - 1½ cups cooked rice
+      - 2 cups cooked rice
       - 1 mug (about 1½ cups) pork or beef bone broth (or broth from the Daikon Beef Rib Soup)
       - group: Ginger scallion oil
         items:
@@ -449,7 +450,7 @@ recipes:
         amount: 1 tsp
         note: minced
       - 1 tbsp neutral oil, divided
-      - 1½ cups cooked rice, or about 1½ cups cooked lo mein noodles (3 oz dry)
+      - 2 cups cooked rice, or about 2 cups cooked lo mein noodles (4 oz dry)
       - group: Beef marinade
         items:
           - 1 tsp light soy sauce
@@ -506,7 +507,7 @@ recipes:
     description: >-
       A quick high-protein breakfast wrap: eggs and egg whites with scallion,
       pan-fried right onto a large flatbread, swiped with chili crisp and
-      rolled up. Served with a piece of fruit.
+      rolled up. Served with two pieces of fruit.
     category: Breakfast
     cuisine: Chinese
     yield: 1 serving
@@ -518,9 +519,9 @@ recipes:
       - 2 scallions, thinly sliced
       - Pinch of salt and white pepper
       - 1 tsp neutral oil
-      - 1 large flour tortilla or Chinese pancake (about 10 inches)
+      - 1 burrito-size flour tortilla (12 inches) or large Chinese pancake
       - 1–2 tsp chili crisp
-      - 1 piece of fruit, such as an apple, orange or banana
+      - 2 pieces of fruit, such as a banana and an orange
     steps:
       - >-
         Beat the eggs, egg whites, scallions, salt and white pepper together.
@@ -547,5 +548,5 @@ recipes:
         fluffy scrambled egg flecked with green scallion and streaked with
         red chili crisp.
       garnish: a small spoonful of chili crisp on the plate
-      sides: a fresh whole orange and a small dish of extra chili crisp
+      sides: a banana, a fresh whole orange, and a small dish of extra chili crisp
       steam: false
