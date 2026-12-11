@@ -9,13 +9,16 @@
 <body>
 <main class="recipe">
   <h1>Herbal Kitchen Recipes</h1>
-  <p class="desc">Copy a recipe's link into Cozyla → Meals → Import Recipe.</p>
+  <p class="desc">To add a recipe to Cozyla, copy its import link into
+    Meals → Import Recipe. After a recipe changes, its link changes too: delete
+    the old copy in Cozyla and import the new link.</p>
   <ul class="index">
     {% for r in recipes %}
     <li>
       <a href="recipes/{{ r.id }}.html">{{ r.name }}</a>
       {% if r.name_zh %}<span class="zh">{{ r.name_zh }}</span>{% endif %}
       <span class="meta">{{ r.category }} · {{ r.yield }} · {{ r.total_label }}</span>
+      <span class="import">Cozyla import link: <code>{{ r.import_url }}</code></span>
     </li>
     {% endfor %}
   </ul>

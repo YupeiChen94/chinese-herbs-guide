@@ -42,3 +42,5 @@ h2 { font-size: 1.15rem; margin: 1.8em 0 0.5em; padding-bottom: 0.25em; border-b
 .index a { font-size: 1.1rem; font-weight: 600; text-decoration: none; }
 .index .zh { display: inline; font-size: 1rem; margin-left: 0.4em; }
 .index .meta { margin: 0.2em 0 0; }
+.index .import { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 0.3em; word-break: break-all; }
+.index code { user-select: all; }

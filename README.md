@@ -128,12 +128,14 @@ so the imported version gets two extra final steps: the recipe's notes, and
 each herb's one-line `caution_short` with a link to the full notes. `make recipes` warns if a plain-text ingredient mentions a
 guide herb without tagging it.
 
-**Add a recipe:** add it to `recipes.yaml`, commit and push. Then in Cozyla,
-go to **Meals → Recipe → Import Recipe**, paste its URL, and tap **Import**.
+**Add a recipe:** add it to `recipes.yaml`, commit and push. Open the recipe
+list (link above), copy the recipe's **Cozyla import link**, and paste it in
+Cozyla → **Meals → Recipe → Import Recipe**.
 
-**Update a recipe:** Cozyla won't re-import a recipe it already has ("This
-recipe is already in your collection"). Edit `recipes.yaml` and push, then
-**delete the recipe in Cozyla first**, and import the same URL again.
+**Update a recipe:** edit `recipes.yaml` (or a herb it uses) and push. Its
+import link gets a new `?v=` code: Cozyla caches each URL, so the old link
+would return the old recipe. In Cozyla, **delete the old copy**, then import
+the new link from the recipe list.
 
 - Keep each recipe's `id` (its URL) and `name` stable.
 - `image:` (optional) adds a dish photo. Photos are resized and their

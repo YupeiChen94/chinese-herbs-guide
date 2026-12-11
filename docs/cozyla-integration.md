@@ -27,6 +27,16 @@ managed in this repo.
 - **schema.org Recipe JSON-LD works.** Imported from a public URL, Cozyla
   picked up the title, all 8 ingredients and all 6 steps. No picture came
   through because the recipe had none.
+- **Which source each field comes from** (diagnostic page whose JSON-LD and
+  visible HTML differed): the **title and steps come from the JSON-LD**,
+  **ingredients from the visible HTML** (parsed into name + quantity). So
+  grouped ingredients carry their group in the line itself: "… (for dipping
+  sauce)". Cozyla sometimes splits long steps into several.
+- **Cozyla caches each URL it imports.** Re-importing a URL after the page
+  changed returned the old content. Adding a query string (`?v=2`) fetched
+  fresh content. So the build gives every recipe an import link with
+  `?v=<hash of the page>`, which changes whenever the recipe (or a herb it
+  uses) changes. The recipe list page and `make recipes` show the current link.
 - **Only the title, picture, ingredients and steps are imported.** The
   description, notes and anything else on the page are dropped. So the build
   adds two extra final steps to the imported version: "Notes: …" and "Herb

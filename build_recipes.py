@@ -21,6 +21,7 @@ Output:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import shutil
 import sys
@@ -108,6 +109,10 @@ def normalize_ingredients(raw: list, herbs: dict[str, dict], label: str,
             g = {"name": str(item["group"]), "items": []}
             for sub in item.get("items") or []:
                 add(sub, g)
+            # Cozyla reads ingredients from the visible page as one flat list,
+            # so each grouped line carries its group: "… (for dipping sauce)".
+            for it in g["items"]:
+                it["text"] += f" (for {g['name'][0].lower() + g['name'][1:]})"
             groups.append(g)
         else:
             add(item, groups[0])
@@ -173,8 +178,8 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
         "cookTime": iso_duration(r["cook_minutes"]),
         "totalTime": iso_duration(int(r["prep_minutes"]) + int(r["cook_minutes"])),
         # Cozyla shows one flat list, so grouped items carry their group name.
-        "recipeIngredient": [(f"{g['name']}: " if g["name"] else "") + i["text"]
-                             for g in r["ingredient_groups"] for i in g["items"]],
+        "recipeIngredient": [i["text"] for g in r["ingredient_groups"]
+                             for i in g["items"]],
         "recipeInstructions": [{"@type": "HowToStep", "text": t}
                                for t in importer_steps(r, page_url)],
         "keywords": ", ".join(r.get("keywords_list", [])),
@@ -267,8 +272,13 @@ def main() -> int:
 
         page_url = f"{base}recipes/{r['id']}.html" if base else None
         r["jsonld"] = recipe_jsonld(r, page_url, abs_img)
-        (args.out / "recipes" / f"{r['id']}.html").write_text(
-            page_t.render(r=r), encoding="utf-8")
+        html = page_t.render(r=r)
+        (args.out / "recipes" / f"{r['id']}.html").write_text(html, encoding="utf-8")
+        # Cozyla caches each URL it imports, so the import link carries a
+        # version tag that changes whenever the page content changes
+        # (recipe edits, or edits to any herb it uses).
+        r["version"] = hashlib.sha256(html.encode()).hexdigest()[:8]
+        r["import_url"] = f"{page_url or 'recipes/' + r['id'] + '.html'}?v={r['version']}"
 
     (args.out / "index.html").write_text(
         env.get_template("recipes_index.html.j2").render(
@@ -276,8 +286,9 @@ def main() -> int:
         encoding="utf-8")
 
     print(f"✓ Wrote {len(recipes)} recipe page(s) to {args.out.relative_to(ROOT)}/")
+    print("  Cozyla import links (change whenever a recipe changes):")
     for r in recipes:
-        print(f"  {base or ''}recipes/{r['id']}.html")
+        print(f"  {r['import_url']}")
     return 0
 
 
