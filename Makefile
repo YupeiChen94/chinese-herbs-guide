@@ -36,9 +36,10 @@ BASE_URL ?= http://$(LAN_IP):8000/
 recipes:
 	$(PY) build_recipes.py --strict --base-url "$(BASE_URL)"
 
-# Serve site/ on your home Wi-Fi so the Cozyla tablet can import from this Mac.
+# Local preview only. Cozyla imports from GitHub Pages (its importer runs in
+# Cozyla's cloud and can't reach this Mac). Ctrl-C to stop.
 serve: recipes
-	@echo "Cozyla → Meals → Import Recipe → paste a URL above. Ctrl-C to stop."
+	@echo "Preview at http://localhost:8000/  (Ctrl-C to stop)"
 	$(PY) -m http.server 8000 --bind 0.0.0.0 --directory site
 
 clean:

@@ -18,6 +18,24 @@ managed in this repo.
 - **Unknown:** which page formats or sites the importer supports, and whether it
   brings in photos. Cozyla doesn't document this.
 
+## Tested 2026-12-11 (results)
+
+- **The importer runs on Cozyla's servers, not on the device.** A page served
+  only on the home network was never requested (the import failed with "We're
+  sorry but we couldn't import that URL"), even from the Cozyla Mac app on the
+  same machine. Pages must be publicly reachable.
+- **schema.org Recipe JSON-LD works.** Imported from a public URL, Cozyla
+  picked up the title, all 8 ingredients and all 6 steps. No picture came
+  through because the recipe had none.
+- **Re-importing does not update.** Importing the same URL again is refused
+  with "This recipe is already in your collection." To pick up an edit, delete
+  the recipe in Cozyla, then import the URL again. (This test used the same
+  URL and title both times, so it's unknown whether Cozyla matches on the URL
+  or the name. Keep both stable.)
+- Hosting: GitHub Pages, published by `.github/workflows/pages.yml` on every
+  push to `main`.
+  Recipe URLs: `https://yupeichen94.github.io/chinese-herbs-guide/recipes/<id>.html`
+
 ## Recommended approach: publish recipe pages and import them by URL
 
 1. Keep the recipes as structured data in this repo, for example a

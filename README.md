@@ -98,25 +98,29 @@ background color is sampled from the crop's edges.
 
 ## Recipes → Cozyla calendar
 
-Cozyla has no API. Its Meals app can only **Import Recipe** from a web page
-URL (research: `docs/cozyla-integration.md`). So recipes live in
-`recipes.yaml`, and `build_recipes.py` turns each one into a web page with
-schema.org Recipe markup that recipe importers read.
+Cozyla has no API. Its Meals app can only **Import Recipe** from a public web
+page (details and test results: `docs/cozyla-integration.md`). So recipes
+live in `recipes.yaml`, and `build_recipes.py` turns each one into a web page
+with schema.org Recipe markup, which Cozyla's importer reads (tested: title,
+ingredients and steps all come through).
 
-```bash
-make serve        # build site/ and serve it on your Wi-Fi at http://<this-mac>:8000/
-```
+Pushing to `main` republishes the pages to GitHub Pages in about a minute:
 
-On the Cozyla: **Meals → Recipe → Import Recipe**, paste the printed URL,
-then **Import**. Notes:
+- Recipe list: https://yupeichen94.github.io/chinese-herbs-guide/
+- One recipe: `https://yupeichen94.github.io/chinese-herbs-guide/recipes/<id>.html`
 
-- Each recipe's URL comes from its `id`. Keep ids stable.
-- Cozyla copies a recipe when it imports it. After editing `recipes.yaml`,
-  delete the recipe in Cozyla and import the same URL again.
+**Add a recipe:** add it to `recipes.yaml`, commit and push. Then in Cozyla,
+go to **Meals → Recipe → Import Recipe**, paste its URL, and tap **Import**.
+
+**Update a recipe:** Cozyla won't re-import a recipe it already has ("This
+recipe is already in your collection"). Edit `recipes.yaml` and push, then
+**delete the recipe in Cozyla first**, and import the same URL again.
+
+- Keep each recipe's `id` (its URL) and `name` stable.
 - `image:` (optional) adds a dish photo. Photos are resized and their
-  metadata (including GPS) is stripped before they go into `site/`.
-- For permanent hosting (e.g. GitHub Pages), build with
-  `make recipes BASE_URL=https://<user>.github.io/<repo>/` and publish `site/`.
+  metadata (including GPS) is stripped before they're published.
+- `make serve` previews the pages on this Mac at http://localhost:8000/. Cozyla
+  can't import from it: its importer runs on Cozyla's servers.
 
 ## Project layout
 
