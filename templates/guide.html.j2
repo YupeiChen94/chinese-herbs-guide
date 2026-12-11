@@ -50,14 +50,14 @@
   {% for group in index_groups %}
   <div class="index-group">
     <h2 class="bar"><span>{{ group.name }}</span><span class="bar-cjk">{{ group.hanzi }}</span></h2>
-    {# Two herbs per row; each whole cell is a tap target. #}
-    <table class="index-list">
-      {% for row in group.herbs | batch(2) %}
+    {# Three herbs per row; each whole cell is a tap target. #}
+    <table class="index-list dish-list">
+      {% for row in group.herbs | batch(3) %}
       <tr>
         {% for h in row %}
         <td><a href="#{{ h.id }}"><span class="ix-hanzi">{{ h.hanzi }}</span><span class="ix-pinyin">{{ h.pinyin }}</span><span class="ix-page" data-target="#{{ h.id }}"></span></a></td>
         {% endfor %}
-        {% if row | length == 1 %}<td class="empty"></td>{% endif %}
+        {% for _ in range(3 - row | length) %}<td class="empty"></td>{% endfor %}
       </tr>
       {% endfor %}
     </table>

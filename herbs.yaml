@@ -342,3 +342,195 @@ herbs:
         Airtight and dry. It keeps for YEARS and improves with age. Air or
         sun it on dry days. Do not refrigerate.
       notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: bai-he
+    hanzi: 百合
+    alt_hanzi: 干百合
+    pinyin: Bǎi Hé
+    english: Dried Lily Bulb
+    part_used: Bulb
+    image: ""
+    categories: [soups, congee, sweet]
+    sensory:
+      appearance: >-
+        Curved, boat-shaped scales, 2–5 cm. Ivory to pale yellow with
+        translucent edges and fine parallel veins. Hard and brittle when dry.
+      aroma_taste: >-
+        Almost no smell. Mildly sweet with a faint bitter note. Turns soft
+        and slightly starchy when cooked.
+      tcm_nature: Slightly Cold • Sweet
+    health:
+      function: >-
+        Nourishes yin and moistens the lungs (dry cough, dry throat). Clears
+        heart heat and calms the mind for restlessness and poor sleep.
+      interactions: >-
+        No well-documented drug interactions at food amounts. Household note:
+        lilies, bulbs included, are highly toxic to cats.
+      avoid_when: >-
+        Cough with thin white phlegm (a "cold" cough), loose stools or a
+        weak, cold stomach, or heavy dampness.
+      dosage: >-
+        15–30 g per 2–3 L pot. 2–3× per week, mostly in dry seasons.
+    kitchen:
+      prep: >-
+        Rinse. Soak 20–30 min. Very white pieces may be sulfur-treated, so
+        discard the soak water.
+      pot_timing: >-
+        Soups and congee: add in the last 30–45 min so it stays intact.
+        Sweet soups: simmer 30–40 min with lotus seeds.
+      edible: eat
+      edible_note: Soft and pleasant. Eat it.
+    pairings:
+      dishes: 百合莲子糖水 sweet soup, congee, pork or pear soups.
+      synergies: >-
+        Lotus seeds, snow fungus, pear, lean pork, pork lung. Herbs: 莲子, 玉竹,
+        沙参, 枸杞.
+      storage: >-
+        Airtight, cool and dry, about 1 year. Discard if it smells sour or
+        shows dark spots.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: lian-zi
+    hanzi: 莲子
+    alt_hanzi: 莲米
+    pinyin: Lián Zǐ
+    english: Lotus Seed
+    part_used: Seed
+    image: ""
+    categories: [soups, congee, sweet]
+    sensory:
+      appearance: >-
+        Round to oval, 1–1.5 cm. Ivory, sometimes with patches of brown skin.
+        Often split at one end. Very hard when dry. May hold a green germ.
+      aroma_taste: >-
+        Faint, nutty smell. Mildly sweet, starchy, and a little astringent.
+        The green germ (莲子心) is very bitter.
+      tcm_nature: Neutral • Sweet • Astringent
+    health:
+      function: >-
+        Strengthens digestion and firms loose stools. Nourishes the heart and
+        calms the mind. Its astringency "secures" the kidneys.
+      interactions: >-
+        No well-documented drug interactions at food amounts. It is starchy,
+        so count carbs if you take diabetes meds.
+      avoid_when: >-
+        Constipation or dry stools (it is astringent), or bloating and a full,
+        distended belly.
+      dosage: >-
+        15–30 g (about 20–30 seeds) per pot. Up to 3–4× per week.
+    kitchen:
+      prep: >-
+        Rinse. Soak 1–2 h (or overnight if very hard). Push out any green
+        germ to avoid bitterness.
+      pot_timing: >-
+        Add at the start. Simmer 1–2 h, or pressure-cook 20–25 min, until
+        soft. In sweet soups, add rock sugar near the end.
+      edible: eat
+      edible_note: Soft and chestnut-like when done. Eat it.
+    pairings:
+      dishes: 糖水 sweet soups, 八宝粥 congee, 四神汤, pork or chicken soup.
+      synergies: >-
+        Snow fungus, pork tripe, lean pork, chicken. Herbs: 百合, 淮山, 芡实,
+        红枣.
+      storage: >-
+        Airtight, cool and dry, about 1 year. Freeze for 48 h after buying to
+        stop weevils. Discard if it smells rancid.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: dang-shen
+    hanzi: 党参
+    alt_hanzi: 潞党参
+    pinyin: Dǎng Shēn
+    english: Codonopsis Root
+    part_used: Root
+    image: ""
+    categories: [soups, braises, congee, tea]
+    sensory:
+      appearance: >-
+        Long, thin, slightly twisted root, 10–30 cm. Grayish tan with deep
+        lengthwise wrinkles and a knobby ringed top (狮子盘头). Pliable and
+        chewy, not brittle.
+      aroma_taste: >-
+        Faint, sweet, earthy smell. Noticeably sweet and a little sticky when
+        chewed.
+      tcm_nature: Neutral • Sweet
+    health:
+      function: >-
+        Gentle qi tonic for digestion and lungs. Helps fatigue, poor appetite,
+        and shortness of breath. Also supports blood. A milder,
+        everyday stand-in for ginseng.
+      interactions: >-
+        May slow blood clotting in animal studies. Ask your doctor if you take
+        warfarin or other blood thinners. May also add to diabetes meds.
+      avoid_when: >-
+        Active cold or flu with fever, excess heat, or a stuffy, bloated
+        feeling with poor digestion (qi stagnation).
+      dosage: >-
+        10–20 g (2–4 roots) per 2–3 L pot. 1–2× per week as a tonic.
+    kitchen:
+      prep: Rinse. Cut into 5 cm pieces. No soaking needed.
+      pot_timing: >-
+        Add with cold water at the start. Simmer 1½–3 h, or pressure-cook
+        35–45 min.
+      edible: optional
+      edible_note: Soft, sweet and chewy. Many eat it, but the core is fibrous.
+    pairings:
+      dishes: Chicken soup, pork-rib soup, beef stew, congee, qi tea.
+      synergies: >-
+        Chicken, pork ribs, beef, eggs. Herbs: 黄芪 (classic pair), 红枣, 枸杞,
+        淮山.
+      storage: >-
+        Airtight and cool, about 1 year. Its sugars attract mold and insects,
+        so refrigerate in humid weather.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: sheng-jiang
+    hanzi: 生姜
+    alt_hanzi: 鲜姜
+    pinyin: Shēng Jiāng
+    english: Fresh Ginger
+    part_used: Rhizome
+    image: ""
+    categories: [soups, braises, congee, tea, sweet]
+    sensory:
+      appearance: >-
+        Knobby, branching rhizome with thin tan skin. Fibrous, juicy,
+        pale-yellow flesh. Firm and heavy. Wrinkled skin means it is old.
+      aroma_taste: >-
+        Sharp, warm, lemony-spicy smell. Hot and pungent, mellowing to warm
+        sweetness after long cooking.
+      tcm_nature: Slightly Warm • Pungent
+    health:
+      function: >-
+        Warms the stomach and eases nausea. Disperses early chills.
+        Removes fishy and gamey smells and "balances" cold foods like crab.
+      interactions: >-
+        At food amounts, generally fine. Large or supplement doses may add to
+        blood thinners (warfarin, aspirin) and diabetes meds.
+      avoid_when: >-
+        Heat signs (sore throat, fever with sweating, red tongue), yin
+        deficiency, active acid reflux or ulcers, or bleeding hemorrhoids.
+      dosage: >-
+        3–5 slices (about 10–15 g) per pot. Everyday cooking amounts are fine.
+    kitchen:
+      prep: >-
+        Scrub well. Peeling is optional; TCM keeps the skin on for balance.
+        Slice or smash.
+      pot_timing: >-
+        Soups and braises: add at the start, or blanch meat with it first.
+        Tea: simmer slices 10 min.
+      edible: optional
+      edible_note: Discard soup slices. Eat finely shredded ginger.
+    pairings:
+      dishes: Nearly every soup and braise, fish, congee, 红糖姜茶, 姜撞奶.
+      synergies: >-
+        Fish, crab, lamb, chicken, scallion, brown sugar. Herbs: 红枣, 陈皮,
+        当归, 桂皮.
+      storage: >-
+        Fridge in a paper bag, 2–3 weeks. Freeze whole and grate from frozen.
+        Discard if soft, moldy or blue-gray inside.
+      notes: ""
