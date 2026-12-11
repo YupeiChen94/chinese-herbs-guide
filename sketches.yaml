@@ -23,6 +23,10 @@
 #  then add --save to write it here.
 # =============================================================================
 
+bai-he:
+  crop: [0.31, 0.31, 0.7, 0.63]
+  strength: 2
+
 chen-pi:
   crop: [0.21, 0, 0.74, 0.96]
   mode: stipple
@@ -54,7 +58,3 @@ lian-zi:
 
 sheng-jiang:
   crop: [0.26, 0.12, 0.78, 0.82]
-
-yu-zhu:
-  crop: [0.31, 0.31, 0.7, 0.63]
-  strength: 2
