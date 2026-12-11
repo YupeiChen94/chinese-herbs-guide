@@ -232,6 +232,9 @@ def main() -> int:
         shutil.rmtree(args.out)
     (args.out / "recipes").mkdir(parents=True)
     shutil.copy(TEMPLATES / "recipes.css", args.out / "style.css")
+    # Hand-written extra files (e.g. diagnostic pages) are published as-is.
+    if (ROOT / "static").is_dir():
+        shutil.copytree(ROOT / "static", args.out, dirs_exist_ok=True)
 
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
