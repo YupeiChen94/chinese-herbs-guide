@@ -106,7 +106,7 @@ sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts
 images/                generated sketches (<id>.png)
-photos/                original photos (git-ignored)
+photos/                original photos (tracked; previews/ is ignored)
 ```
 
 > Traditional culinary reference only, not medical advice. If you take

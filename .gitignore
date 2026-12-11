@@ -5,5 +5,5 @@ __pycache__/
 # Build output: regenerate with `make pdf`
 Chinese_Herbs_Guide.pdf
 preview.html
-# Raw phone photos (keep only the processed sketches in images/)
-photos/
+# Color previews from `prep_sketch.py --preview` (regenerable)
+photos/previews/
