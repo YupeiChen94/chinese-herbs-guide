@@ -42,6 +42,11 @@ make strict              # fail if a field is missing or a herb overflows its pa
 .venv/bin/python build_guide.py --html preview.html   # dump HTML to debug layout
 ```
 
+Index pages adapt automatically: the A–Z index goes from 1 column (with
+English names) to 2 or 3 columns, and the by-dish index from 3 to 4 or 6
+herbs per row, whichever is the roomiest layout that fits one page. With
+many herbs the index simply continues onto a second page.
+
 The build checks that **every herb fits on one page**. If one spills over, the
 build re-renders it with a slightly smaller "compact" style, then a "tight"
 style, and tells you. If it still overflows, trim that entry's text.
@@ -167,6 +172,7 @@ herbs.yaml             herb data
 recipes.yaml           recipe data → build_recipes.py → site/
 dish_prompt.py         recipe → picture prompt (templates/dish_photo_prompt.txt.j2)
 strip_gps.py           find / remove GPS metadata in photos (pre-commit hook + CI)
+missing_photos.py      `make missing-photos`: herbs/recipes still needing pictures
 sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts

@@ -556,3 +556,199 @@ herbs:
         Fridge in a paper bag, 2–3 weeks. Freeze whole and grate from frozen.
         Discard if soft, moldy or blue-gray inside.
       notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: ba-jiao
+    hanzi: 八角
+    alt_hanzi: 大茴香
+    pinyin: Bā Jiǎo
+    english: Star Anise
+    ingredient_name: star anise
+    part_used: Fruit
+    image: ""
+    categories: [braises, soups]
+    sensory:
+      appearance: >-
+        Eight-pointed star of boat-shaped pods, 2–3 cm, reddish brown, each
+        pod holding a glossy brown seed. Woody and hard. Japanese star anise
+        looks similar but is smaller, with thin, hooked tips.
+      aroma_taste: >-
+        Sweet licorice-anise smell. Warm and sweet, slightly numbing. Too much
+        turns a dish bitter and medicinal.
+      tcm_nature: Warm • Pungent
+    health:
+      function: >-
+        Warms the stomach and disperses cold. Eases cold-type bloating and
+        stomach ache. The backbone of red-braising and five-spice; masks
+        gamey smells.
+      interactions: >-
+        No known drug interactions at food amounts. Safety: Japanese star
+        anise is toxic and sometimes mixed in. Never make star anise tea for
+        babies or young children.
+      avoid_when: >-
+        Heat signs (sore throat, red face, constipation) or yin-deficient heat
+        (dry mouth, night sweats).
+      dosage: >-
+        1–2 whole stars per pot or braise. Everyday cooking amounts are fine.
+      caution_short: "Use only Chinese star anise; Japanese star anise is toxic. No star anise tea for babies or young children."
+    kitchen:
+      prep: Rinse. For braises, fry briefly in the oil to bloom the aroma.
+      pot_timing: >-
+        Add at the start; it holds up to long braises. Remove before serving.
+      edible: discard
+      edible_note: Woody and hard. Fish it out before serving.
+    pairings:
+      dishes: Red-braised pork, braised beef, soy-marinated eggs, beef soups.
+      synergies: >-
+        Beef, pork belly, duck, eggs. Spices: cinnamon bark, bay leaf,
+        Sichuan peppercorn. Herbs: 生姜, 陈皮.
+      storage: >-
+        Airtight, dark and dry, 1–2 years whole. Discard if the smell has
+        faded.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: yin-er
+    hanzi: 银耳
+    alt_hanzi: 白木耳
+    pinyin: Yín Ěr
+    english: Snow Fungus
+    ingredient_name: snow fungus
+    part_used: Fungus
+    image: ""
+    categories: [sweet, soups, congee]
+    sensory:
+      appearance: >-
+        Dried: a frilly, coral-like head, pale cream to light yellow, brittle.
+        Soaked: swells about 10×, translucent, ruffled and jelly-like. Stark
+        white heads may be sulfur-bleached.
+      aroma_taste: >-
+        Almost no smell. Bland, with a crunchy-jelly bite. Long simmering
+        makes it silky and thickens the broth.
+      tcm_nature: Neutral • Sweet • Bland
+    health:
+      function: >-
+        Nourishes yin and moistens the lungs (dry cough, dry throat). Its
+        silky texture comes from plant polysaccharides, not collagen.
+      interactions: >-
+        Few known. May slightly lower blood sugar. Food safety: soaked fungus
+        left too long at room temperature can grow a dangerous toxin.
+      avoid_when: >-
+        A cough with chills and thin white phlegm (wind-cold), or loose stools
+        from a weak, cold stomach.
+      dosage: >-
+        5–10 g dried (½–1 small head) per pot. 2–3× per week.
+      caution_short: "Soak only 1–2 h (or in the fridge) and cook the same day. Discard if it smells sour or feels slimy."
+    kitchen:
+      prep: >-
+        Soak in cool water 1–2 h (no longer at room temperature). Cut off and
+        discard the hard yellow base, then tear into small pieces.
+      pot_timing: >-
+        Sweet soups: simmer 45–60 min (or pressure-cook 20 min) until the
+        broth turns silky. Savory soups: add in the last 30 min.
+      edible: eat
+      edible_note: Silky and soft. Eat it.
+    pairings:
+      dishes: 银耳莲子百合糖水 sweet soup, pear or papaya soup, congee.
+      synergies: >-
+        Pear, papaya, rock sugar. Herbs: 莲子, 百合, 红枣, 枸杞, 桂圆.
+      storage: >-
+        Dried: airtight, cool and dry, about 1 year. Cooked soup: fridge, 2
+        days. Never keep soaked fungus overnight at room temperature.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: gui-yuan
+    hanzi: 桂圆
+    alt_hanzi: 龙眼肉
+    pinyin: Guì Yuán
+    english: Dried Longan
+    ingredient_name: dried longan
+    part_used: Fruit
+    image: ""
+    categories: [tea, sweet, congee, soups]
+    sensory:
+      appearance: >-
+        Shelled flesh: sticky, wrinkled, dark amber-brown clumps, slightly
+        translucent. In shell: round, 2 cm, with a thin, brittle tan shell
+        and a shiny black seed inside.
+      aroma_taste: >-
+        Rich, smoky-caramel, raisin-like smell. Intensely sweet with a hint
+        of smokiness.
+      tcm_nature: Warm • Sweet
+    health:
+      function: >-
+        Nourishes the heart and blood and strengthens digestion. Used for
+        poor sleep, palpitations and tiredness. Natural sweetener for soups.
+      interactions: >-
+        Very high in natural sugar: count it if you take diabetes meds or
+        insulin. Few drug interactions at food amounts.
+      avoid_when: >-
+        Heat signs (sore throat, mouth ulcers, acne flares), dampness or
+        phlegm, or bloating. Traditionally limited during pregnancy.
+      dosage: >-
+        10–15 g (8–12 pieces) per pot or mug. 2–3× per week.
+      caution_short: "Very sugary and warming: limit if blood sugar runs high, or with a sore throat or mouth ulcers."
+    kitchen:
+      prep: Quick rinse. Shell and pit if bought in the shell.
+      pot_timing: >-
+        Sweet soups and congee: add in the last 15–20 min. Tea: steep 10 min
+        with red dates. Savory soups: add with the red dates.
+      edible: eat
+      edible_note: Soft and very sweet. Eat it.
+    pairings:
+      dishes: 桂圆红枣茶 tea, 糖水 sweet soups, congee, jiuniang soup, chicken soup.
+      synergies: >-
+        Eggs, brown sugar, chicken. Herbs: 红枣, 枸杞, 生姜, 银耳.
+      storage: >-
+        Airtight in the fridge, 6–12 months. It's sticky and can mold; discard
+        if fuzzy or sour-smelling.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: qian-shi
+    hanzi: 芡实
+    alt_hanzi: 鸡头米
+    pinyin: Qiàn Shí
+    english: Fox Nut / Euryale Seed
+    ingredient_name: fox nuts
+    part_used: Seed
+    image: ""
+    categories: [soups, congee, sweet]
+    sensory:
+      appearance: >-
+        Round seeds, 5–8 mm, often split in half. Chalky white inside with
+        patches of reddish-brown skin. Very hard when dry.
+      aroma_taste: >-
+        Almost no smell. Bland and faintly sweet; chewy and starchy when
+        cooked, like barley or chickpeas.
+      tcm_nature: Neutral • Sweet • Astringent
+    health:
+      function: >-
+        Strengthens digestion and firms loose stools. Its astringency
+        "secures" the kidneys. Helps clear dampness. Gentle enough for
+        everyday soups.
+      interactions: >-
+        No well-documented drug interactions at food amounts. It is starchy,
+        so count carbs if you take diabetes meds.
+      avoid_when: >-
+        Constipation or dry stools (it is astringent), or bloating and a
+        full, distended belly.
+      dosage: >-
+        15–30 g per pot. Up to 3–4× per week.
+      caution_short: "Skip if constipated or bloated (it is astringent)."
+    kitchen:
+      prep: Rinse. Soak 2 h (or overnight) to soften.
+      pot_timing: >-
+        Add at the start. Simmer 1½–2 h, or pressure-cook 25–30 min, until
+        tender.
+      edible: eat
+      edible_note: Chewy and starchy when done. Eat it.
+    pairings:
+      dishes: 四神汤 four-herb soup, pork bone soup, congee, 糖水.
+      synergies: >-
+        Pork, pork tripe, Job's tears. Herbs: 莲子, 淮山, 茯苓, 百合.
+      storage: >-
+        Airtight, cool and dry, about 1 year. Prone to weevils: freeze 48 h
+        after buying.
+      notes: ""

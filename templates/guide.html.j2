@@ -21,11 +21,15 @@
   </header>
 
   <h2 class="bar"><span>A–Z Index</span><span class="bar-cjk">拼音索引</span></h2>
-  {# One herb per row; the whole row is a tap target. #}
-  <table class="index-list az-list">
-    {% for h in herbs %}
+  {# Columns are chosen by build_guide.py: as few as fit on one page
+     (1 column shows English names too). Each cell is a tap target. #}
+  <table class="index-list az-list az-cols-{{ az_cols }}">
+    {% for row in herbs | batch(az_cols) %}
     <tr>
-      <td><a href="#{{ h.id }}"><span class="ix-hanzi">{{ h.hanzi }}</span><span class="ix-pinyin">{{ h.pinyin }}</span><span class="ix-english">{{ h.english }}</span><span class="ix-page" data-target="#{{ h.id }}"></span></a></td>
+      {% for h in row %}
+      <td><a href="#{{ h.id }}"><span class="ix-hanzi">{{ h.hanzi }}</span><span class="ix-pinyin">{{ h.pinyin }}</span>{% if az_cols == 1 %}<span class="ix-english">{{ h.english }}</span>{% endif %}<span class="ix-page" data-target="#{{ h.id }}"></span></a></td>
+      {% endfor %}
+      {% for _ in range(az_cols - row | length) %}<td class="empty"></td>{% endfor %}
     </tr>
     {% endfor %}
   </table>
@@ -50,14 +54,14 @@
   {% for group in index_groups %}
   <div class="index-group">
     <h2 class="bar"><span>{{ group.name }}</span><span class="bar-cjk">{{ group.hanzi }}</span></h2>
-    {# Three herbs per row; each whole cell is a tap target. #}
-    <table class="index-list dish-list">
-      {% for row in group.herbs | batch(3) %}
+    {# Herbs per row chosen by build_guide.py so the page fits on one screen. #}
+    <table class="index-list dish-list dish-cols-{{ dish_cols }}">
+      {% for row in group.herbs | batch(dish_cols) %}
       <tr>
         {% for h in row %}
         <td><a href="#{{ h.id }}"><span class="ix-hanzi">{{ h.hanzi }}</span><span class="ix-pinyin">{{ h.pinyin }}</span><span class="ix-page" data-target="#{{ h.id }}"></span></a></td>
         {% endfor %}
-        {% for _ in range(3 - row | length) %}<td class="empty"></td>{% endfor %}
+        {% for _ in range(dish_cols - row | length) %}<td class="empty"></td>{% endfor %}
       </tr>
       {% endfor %}
     </table>

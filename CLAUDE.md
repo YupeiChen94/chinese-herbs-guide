@@ -23,3 +23,6 @@ personal details in tracked files, commits, PRs or the published site.
 
 ## Herb guide PDF
 - `make strict` must pass: every herb fits one Kindle page.
+- Index pages pick their own density (AZ_COLS / DISH_COLS in build_guide.py);
+  don't hand-tune them when adding herbs.
+- `make missing-photos` lists herbs/recipes still needing pictures.

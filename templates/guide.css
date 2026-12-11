@@ -105,12 +105,29 @@ a { color: var(--ink); text-decoration: none; }
 .ix-pinyin { font: 700 6.6pt/1.1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; }
 .ix-english { font: 400 6.4pt/1.1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; margin-left: 4pt; }
 /* A–Z list: one herb per full-width row, a little taller for easy tapping. */
-.az-list td { width: 100%; }
+/* Index density levels (picked automatically by build_guide.py). */
+.az-cols-1 td { width: 100%; }
+.az-cols-2 td { width: 50%; }
+.az-cols-2 a  { padding: 2.6pt 3pt !important; }
+.az-cols-3 td { width: 33.33%; }
+.az-cols-3 a  { padding: 2.4pt 2pt !important; white-space: nowrap; overflow: hidden; }
+.az-cols-3 .ix-hanzi  { font-size: 8.5pt; margin-right: 1.5pt; }
+.az-cols-3 .ix-pinyin { font-size: 5.5pt; }
 /* By-dish page: three narrower cells per row so every group fits one screen. */
-.dish-list td { width: 33.33%; }
-.dish-list a { padding: 2.4pt 2.5pt; }
-.dish-list .ix-hanzi { font-size: 9pt; margin-right: 2pt; }
-.dish-list .ix-pinyin { font-size: 6pt; }
+.dish-list a { white-space: nowrap; overflow: hidden; }
+.dish-cols-3 td { width: 33.33%; }
+.dish-cols-3 a  { padding: 2.4pt 2.5pt; }
+.dish-cols-3 .ix-hanzi  { font-size: 9pt; margin-right: 2pt; }
+.dish-cols-3 .ix-pinyin { font-size: 6pt; }
+.dish-cols-4 td { width: 25%; }
+.dish-cols-4 a  { padding: 2.6pt 2pt; }
+.dish-cols-4 .ix-hanzi  { font-size: 8.5pt; margin-right: 1.5pt; }
+.dish-cols-4 .ix-pinyin { font-size: 5.3pt; }
+.dish-cols-4 .ix-page   { font-size: 5.8pt; }
+.dish-cols-6 td { width: 16.66%; }
+.dish-cols-6 a  { padding: 2.6pt 2pt; }
+.dish-cols-6 .ix-hanzi  { font-size: 9pt; }
+.dish-cols-6 .ix-pinyin { display: none; }   /* Chinese name + page only */
 .az-list a { padding: 3.4pt 3pt; }
 /* Page number pulled from the link target (WeasyPrint target-counter). */
 .ix-page { float: right; font: 700 6.4pt/1.7 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; }

@@ -1,7 +1,7 @@
 # Chinese Culinary Herbs: Kindle PDF builder
 PY := .venv/bin/python
 
-.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt gps-check clean
+.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt gps-check missing-photos clean
 
 setup:            ## create venv + install Python deps (+ Pango via Homebrew)
 	brew list pango >/dev/null 2>&1 || brew install pango
@@ -41,6 +41,10 @@ recipes:
 # Save the result as photos/dishes/<id>.jpg, e.g.  make dish-prompt ID=daikon-beef-rib-soup
 dish-prompt:
 	$(PY) dish_prompt.py $(ID)
+
+# Herbs still missing a photo or sketch, and recipes missing a dish picture.
+missing-photos:
+	@$(PY) missing_photos.py
 
 # Report any tracked photo that still carries GPS/location metadata.
 gps-check:

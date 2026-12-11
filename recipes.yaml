@@ -79,7 +79,9 @@ recipes:
       - herb: chen-pi
         amount: 1 small piece
         note: rinsed
-      - 1 star anise pod (just one; more overpowers the herbs)
+      - herb: ba-jiao
+        amount: 1 whole
+        note: just one; more overpowers the herbs
       - 1–2 tbsp Shaoxing wine
       - 2 tsp kosher salt, divided (1 tsp for cooking, about 1 tsp to finish)
       - ½ tsp white pepper, plus more to taste
@@ -309,7 +311,8 @@ recipes:
         amount: 5 slices
         note: plus 2 more for blanching
       - 3 scallions, cut into 2-inch pieces
-      - 2 star anise pods
+      - herb: ba-jiao
+        amount: 2 whole
       - herb: chen-pi
         amount: 1 small piece
         note: rinsed (optional; cuts the richness)
@@ -627,7 +630,8 @@ recipes:
         amount: 3 slices
         note: plus 2 more for blanching
       - 2 scallions, cut into 2-inch pieces
-      - 1–2 star anise pods
+      - herb: ba-jiao
+        amount: 1–2 whole
       - 2 tbsp light soy sauce
       - 1 tbsp dark soy sauce
       - 3–4 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), with the rice grains

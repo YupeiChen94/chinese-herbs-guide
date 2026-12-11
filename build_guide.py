@@ -136,7 +136,14 @@ def build_index_groups(data: dict) -> list[dict]:
 # ---------------------------------------------------------------------------
 # Rendering
 # ---------------------------------------------------------------------------
-def render_html(data: dict, compact: set[str], tight: set[str]) -> str:
+# Index layouts, roomiest first. The build steps to the next one whenever an
+# index page spills over; past the last, the index just flows onto more pages.
+AZ_COLS = [1, 2, 3]       # A–Z index columns (1 column also shows English)
+DISH_COLS = [3, 4, 6]     # by-dish herbs per row (6 drops the pinyin)
+
+
+def render_html(data: dict, compact: set[str], tight: set[str],
+                az_level: int = 0, dish_level: int = 0) -> str:
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
     return env.get_template("guide.html.j2").render(
@@ -150,7 +157,20 @@ def render_html(data: dict, compact: set[str], tight: set[str]) -> str:
         placeholder_svg=PLACEHOLDER_SVG,
         compact=compact,
         tight=tight,
+        az_cols=AZ_COLS[az_level],
+        dish_cols=DISH_COLS[dish_level],
     )
+
+
+def index_overflows(document, first_herb: str) -> tuple[bool, bool]:
+    """(A–Z index spills past one page, by-dish index spills past one page)."""
+    start = {}
+    for page_no, page in enumerate(document.pages):
+        for anchor in page.anchors:
+            start.setdefault(anchor, page_no)
+    az_end = start.get("by-dish", 0)
+    dish_end = start.get(first_herb, len(document.pages))
+    return az_end - start.get("index", 0) > 1, dish_end - az_end > 1
 
 
 def find_overflows(document, herb_ids: list[str]) -> list[str]:
@@ -198,14 +218,20 @@ def main() -> int:
     compact: set[str] = set()
     tight: set[str] = set()
 
-    # Render → detect overflow → shrink offenders → re-render (max 2 passes).
-    for _ in range(3):
-        html = render_html(data, compact, tight)
+    az_level = dish_level = 0
+    # Render → detect overflow → densify the offenders → re-render.
+    # Herb pages: normal → compact → tight. Index pages: step through
+    # AZ_COLS / DISH_COLS until each fits one page (or we run out of levels).
+    for _ in range(8):
+        html = render_html(data, compact, tight, az_level, dish_level)
         doc = HTML(string=html, base_url=str(args.data.parent)).render()
         over = find_overflows(doc, herb_ids)
-        if not over:
-            break
+        az_over, dish_over = index_overflows(doc, herb_ids[0])
         escalated = False
+        if az_over and az_level < len(AZ_COLS) - 1:
+            az_level += 1; escalated = True
+        if dish_over and dish_level < len(DISH_COLS) - 1:
+            dish_level += 1; escalated = True
         for hid in over:
             if hid not in compact:
                 compact.add(hid); escalated = True
@@ -220,6 +246,11 @@ def main() -> int:
     doc.write_pdf(args.output)
     print(f"✓ Wrote {args.output.name}: {len(doc.pages)} pages, "
           f"{len(herb_ids)} herbs")
+    print(f"  · index layout: A–Z in {AZ_COLS[az_level]} column(s), "
+          f"by-dish {DISH_COLS[dish_level]} per row")
+    if az_over or dish_over:
+        which = " and ".join(n for n, o in (("A–Z", az_over), ("by-dish", dish_over)) if o)
+        print(f"  · {which} index continues onto a second page (densest layout reached)")
     for hid in sorted(compact - tight):
         print(f"  · {hid}: used compact layout to fit one page")
     for hid in sorted(tight):
