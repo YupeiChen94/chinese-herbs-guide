@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -133,6 +134,7 @@ def render_html(data: dict, compact: set[str], tight: set[str]) -> str:
     return env.get_template("guide.html.j2").render(
         title=data.get("title", "Chinese Culinary Herbs"),
         subtitle=data.get("subtitle", ""),
+        updated=date.today().isoformat(),   # build date, shown on the index page
         css=(TEMPLATES / "guide.css").read_text(encoding="utf-8"),
         herbs=data["herbs"],
         index_groups=build_index_groups(data),
