@@ -181,7 +181,7 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
         "recipeIngredient": [i["text"] for g in r["ingredient_groups"]
                              for i in g["items"]],
         "recipeInstructions": [{"@type": "HowToStep", "text": t}
-                               for t in importer_steps(r, page_url)],
+                               for t in importer_steps(r)],
         "keywords": ", ".join(r.get("keywords_list", [])),
     }
     if r.get("name_zh"):
@@ -194,7 +194,7 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
     return json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
-def importer_steps(r: dict, page_url: str | None) -> list[str]:
+def importer_steps(r: dict) -> list[str]:
     """Steps as sent to importers. Cozyla imports only the title, picture,
     ingredients and steps, so notes and herb cautions ride along as two
     extra final steps (the web page shows them in their own sections)."""
@@ -207,10 +207,8 @@ def importer_steps(r: dict, page_url: str | None) -> list[str]:
             caution = h["health"].get("caution_short") or h["health"]["avoid_when"]
             parts.append(f"{h['hanzi']} {h.get('ingredient_name') or h['english']}: "
                          f"{caution.strip()}")
-        text = "Herb notes: " + " • ".join(parts)
-        if page_url:
-            text += f" Full herb notes: {page_url}#herbs"
-        steps.append(text)
+        # No link: Cozyla shows URLs as plain, unclickable text.
+        steps.append("Herb notes: " + " • ".join(parts))
     return steps
 
 

@@ -40,8 +40,8 @@ managed in this repo.
 - **Only the title, picture, ingredients and steps are imported.** The
   description, notes and anything else on the page are dropped. So the build
   adds two extra final steps to the imported version: "Notes: …" and "Herb
-  notes: …" (each tagged herb's `health.caution_short` plus a link to the
-  full notes on the web page).
+  notes: …" (each tagged herb's `health.caution_short`). No link: Cozyla
+  shows URLs as plain, unclickable text.
 - **Re-importing does not update.** Importing the same URL again is refused
   with "This recipe is already in your collection." To pick up an edit, delete
   the recipe in Cozyla, then import the URL again. (This test used the same
