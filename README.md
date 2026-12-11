@@ -109,6 +109,23 @@ Pushing to `main` republishes the pages to GitHub Pages in about a minute:
 - Recipe list: https://yupeichen94.github.io/chinese-herbs-guide/
 - One recipe: `https://yupeichen94.github.io/chinese-herbs-guide/recipes/<id>.html`
 
+**Recipe format** (full reference at the top of `recipes.yaml`): ingredients
+are plain text, or a tagged guide herb, or a named group:
+
+```yaml
+ingredients:
+  - 1 tbsp neutral cooking oil
+  - herb: huang-qi          # → "3–4 slices astragalus root (黄芪 Huáng Qí)"
+    amount: 3–4 slices
+  - group: Dipping sauce
+    items: [2 tbsp light soy sauce, 1 tsp Chinkiang black vinegar]
+```
+
+The page's "Herbs in this recipe" notes (nature, cautions, eat or remove) are
+built from the tagged herbs, so editing `herbs.yaml` updates every recipe on
+the next push. `make recipes` warns if a plain-text ingredient mentions a
+guide herb without tagging it.
+
 **Add a recipe:** add it to `recipes.yaml`, commit and push. Then in Cozyla,
 go to **Meals → Recipe → Import Recipe**, paste its URL, and tap **Import**.
 

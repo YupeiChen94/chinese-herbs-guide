@@ -31,6 +31,9 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 from PIL import Image, ImageOps
 
+# Short web labels for herbs.yaml kitchen.edible (the herb's own note follows).
+POT_LABELS = {"eat": "Edible", "discard": "Remove before serving", "optional": "Optional"}
+
 ROOT = Path(__file__).resolve().parent
 TEMPLATES = ROOT / "templates"
 
@@ -56,6 +59,70 @@ def load_yaml(path: Path) -> dict:
         return yaml.safe_load(f) or {}
 
 
+def herb_ingredient_text(item: dict, herb: dict) -> str:
+    """{herb: huang-qi, amount: 3–4 slices, note: rinsed}
+    -> '3–4 slices astragalus root (黄芪 Huáng Qí), rinsed'"""
+    name = item.get("name") or herb.get("ingredient_name") or herb["english"]
+    text = f"{item.get('amount', '')} {name} ({herb['hanzi']} {herb['pinyin']})".strip()
+    return text + (f", {item['note']}" if item.get("note") else "")
+
+
+def normalize_ingredients(raw: list, herbs: dict[str, dict], label: str,
+                          problems: list[str]) -> list[dict]:
+    """Turn the YAML ingredient list into groups:
+        [{"name": None | "Dipping sauce", "items": [{"text", "herb"}]}]
+
+    Accepted items:
+        - plain text                      "1 tbsp neutral oil"
+        - a herb from herbs.yaml          {herb: gou-qi, amount: 1 tbsp, note: rinsed}
+        - a named group of the above      {group: Dipping sauce, items: [...]}
+    Items before the first group belong to an unnamed main group.
+    """
+    groups = [{"name": None, "items": []}]
+
+    def add(item, group):
+        if isinstance(item, str):
+            group["items"].append({"text": item.strip(), "herb": None})
+            hit = mentions_herb(item, herbs)
+            if hit:
+                problems.append(f"{label}: ingredient \"{item.strip()}\" looks like "
+                                f"{herbs[hit]['hanzi']} — write it as `herb: {hit}` so "
+                                f"its notes stay in sync")
+        elif isinstance(item, dict) and "herb" in item:
+            hid = item["herb"]
+            if hid not in herbs:
+                problems.append(f"{label}: unknown herb id `{hid}` (not in herbs.yaml)")
+                group["items"].append({"text": str(item.get("amount", "")) + f" {hid}",
+                                       "herb": None})
+            else:
+                group["items"].append({"text": herb_ingredient_text(item, herbs[hid]),
+                                       "herb": hid})
+        else:
+            problems.append(f"{label}: can't read ingredient {item!r}")
+
+    for item in raw or []:
+        if isinstance(item, dict) and "group" in item:
+            g = {"name": str(item["group"]), "items": []}
+            for sub in item.get("items") or []:
+                add(sub, g)
+            groups.append(g)
+        else:
+            add(item, groups[0])
+    return [g for g in groups if g["items"]]
+
+
+def mentions_herb(text: str, herbs: dict[str, dict]) -> str | None:
+    """Herb id if plain text names a guide herb (by hanzi or ingredient name)."""
+    low = text.lower()
+    for hid, h in herbs.items():
+        names = [h["hanzi"], *(h.get("alt_hanzi") or "").split()]
+        if h.get("ingredient_name"):
+            names.append(h["ingredient_name"].lower())
+        if any(n and (n in text or n in low) for n in names):
+            return hid
+    return None
+
+
 def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
     problems, seen = [], set()
     for i, r in enumerate(recipes):
@@ -66,9 +133,11 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
         if r.get("id") in seen:
             problems.append(f"{label}: duplicate id")
         seen.add(r.get("id"))
-        for hid in r.get("herbs") or []:
-            if hid not in herbs:
-                problems.append(f"{label}: unknown herb id `{hid}` (not in herbs.yaml)")
+        if r.get("herbs"):
+            problems.append(f"{label}: `herbs:` is no longer used; tag herb "
+                            f"ingredients with `herb: <id>` instead")
+        r["ingredient_groups"] = normalize_ingredients(
+            r.get("ingredients"), herbs, label, problems)
         img = (r.get("image") or "").strip()
         if img and not img.startswith(("http://", "https://")) and not (ROOT / img).is_file():
             problems.append(f"{label}: image not found: {img}")
@@ -100,7 +169,9 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
         "prepTime": iso_duration(r["prep_minutes"]),
         "cookTime": iso_duration(r["cook_minutes"]),
         "totalTime": iso_duration(int(r["prep_minutes"]) + int(r["cook_minutes"])),
-        "recipeIngredient": [str(i).strip() for i in r["ingredients"]],
+        # Cozyla shows one flat list, so grouped items carry their group name.
+        "recipeIngredient": [(f"{g['name']}: " if g["name"] else "") + i["text"]
+                             for g in r["ingredient_groups"] for i in g["items"]],
         "recipeInstructions": [{"@type": "HowToStep", "text": str(s).strip()}
                                for s in r["steps"]],
         "keywords": ", ".join(r.get("keywords_list", [])),
@@ -146,7 +217,12 @@ def main() -> int:
     for r in recipes:
         r.setdefault("name_zh", "")
         r.setdefault("notes", "")
-        r["herb_info"] = [herbs[h] for h in r.get("herbs") or [] if h in herbs]
+        # Herbs come from the tagged ingredients (first mention order), so the
+        # notes on the page always match the ingredient list and herbs.yaml.
+        hids = list(dict.fromkeys(i["herb"] for g in r["ingredient_groups"]
+                                  for i in g["items"] if i["herb"]))
+        r["herb_info"] = [{**herbs[h], "edible_label": POT_LABELS.get(
+            herbs[h]["kitchen"]["edible"], "")} for h in hids]
         r["keywords_list"] = ["Chinese herbal cooking"] + [
             f"{h['english']} ({h['hanzi']})" for h in r["herb_info"]]
         r["cook_label"] = human_duration(r["cook_minutes"])

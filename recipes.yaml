@@ -2,24 +2,30 @@
 #  Recipes: data file for build_recipes.py (→ site/recipes/<id>.html)
 # =============================================================================
 #  Each recipe becomes one web page with schema.org Recipe markup (JSON-LD),
-#  which recipe importers such as Cozyla's "Import Recipe" read.
+#  which Cozyla's "Import Recipe" reads (title, ingredients, steps).
 #
-#  Keep `id` STABLE once a recipe has been imported: it is the page's URL.
-#  Cozyla copies a recipe on import, so after editing here, delete the recipe
-#  in Cozyla and import the same URL again.
+#  Keep `id` and `name` STABLE once imported: the id is the page's URL.
+#  Cozyla won't re-import a recipe it already has, so after editing here and
+#  pushing, delete the recipe in Cozyla and import the same URL again.
 #
 #  Fields:
-#    id            URL slug: site/recipes/<id>.html
+#    id            URL slug: recipes/<id>.html
 #    name          English title (what Cozyla shows)
-#    name_zh       Chinese title (shown on the page, appended to the description)
+#    name_zh       Chinese title (shown on the page and in the description)
 #    description   one or two sentences
 #    category      Soup, Congee, Main, Dessert, Tea, …
 #    cuisine       e.g. Chinese, Cantonese
 #    yield         e.g. "4 servings"
-#    prep_minutes, cook_minutes   integers
-#    herbs         herb ids from herbs.yaml; the page shows their nature and
-#                  cautions, and the build checks the ids exist
-#    ingredients   list of strings, one per line as you'd read it
+#    prep_minutes, cook_minutes   integers (hands-on prep; total cooking time)
+#    ingredients   list; each item is one of:
+#        - plain text:      "1 tbsp neutral cooking oil"
+#        - a guide herb:    {herb: <id from herbs.yaml>, amount: "3–4 slices",
+#                            note: "rinsed"}      (note and name: optional)
+#          → rendered as "3–4 slices astragalus root (黄芪 Huáng Qí), rinsed".
+#          The page's herb notes (nature, cautions, eat/discard) are built
+#          from these tags, so they always match herbs.yaml. The build warns
+#          if plain text mentions a guide herb without tagging it.
+#        - a group:         {group: "Dipping sauce", items: [ ...as above... ]}
 #    steps         list of strings, one per step
 #    notes         optional tips
 #    image         optional path to a photo (e.g. photos/dishes/<id>.jpg) or a
@@ -39,31 +45,42 @@ recipes:
     cuisine: Chinese
     yield: 4–5 servings
     prep_minutes: 40      # 20 min soak + blanch + sear (after thawing)
-    cook_minutes: 60      # 40 min pressure cooking + ~15–20 min natural release
-    herbs: [huang-qi, huai-shan, hong-zao, gou-qi, sheng-jiang, chen-pi]
+    cook_minutes: 70      # come to pressure + 30 min + ~15 min release + 15 min daikon simmer
     ingredients:
       - 2.5–3 lb galbi (soup ribs) and beef short rib chunks, thawed
       - 1 tbsp neutral cooking oil, for searing
       - 1 medium daikon radish (1–1.25 lb), peeled and roll-cut into 1.5-inch chunks
-      - 1 thumb-sized piece fresh ginger, sliced into coins
+      - herb: sheng-jiang
+        amount: 1 thumb-sized piece
+        note: sliced into coins
       - 2–3 scallions, cut into 2-inch segments, plus extra thinly sliced for garnish
       - Fresh cilantro, chopped, for garnish (optional)
-      - 3–4 slices astragalus root (黄芪 huang qi)
-      - 4–5 pieces dried Chinese yam (淮山 huai shan)
-      - 5–6 red dates (红枣 jujubes), rinsed and scored with a knife
-      - 1 tbsp goji berries (枸杞 gou qi), rinsed
-      - 1 whole star anise pod
-      - 1 small piece dried tangerine peel (陈皮 chen pi), rinsed
+      - herb: huang-qi
+        amount: 3–4 slices
+      - herb: huai-shan
+        amount: 4–5 pieces
+      - herb: hong-zao
+        amount: 5–6
+        note: rinsed and scored with a knife
+      - herb: gou-qi
+        amount: 1 tbsp
+        note: rinsed
+      - herb: chen-pi
+        amount: 1 small piece
+        note: rinsed
+      - 1 star anise pod (just one; more overpowers the herbs)
       - 1–2 tbsp Shaoxing wine
       - 2 tsp kosher salt, divided (1 tsp for cooking, about 1 tsp to finish)
       - ½ tsp white pepper, plus more to taste
       - ½ tsp chicken bouillon powder (鸡精, optional)
       - A few drops toasted sesame oil (optional)
       - 5½–6 cups cold water
-      - "Dipping sauce: 2 tbsp light soy sauce"
-      - "Dipping sauce: 1 tsp Chinkiang black vinegar"
-      - "Dipping sauce: 1 garlic clove, finely minced"
-      - "Dipping sauce: 1 tsp chili oil with sediment, plus a pinch of chopped scallion"
+      - group: Dipping sauce
+        items:
+          - 2 tbsp light soy sauce
+          - 1 tsp Chinkiang black vinegar
+          - 1 garlic clove, finely minced
+          - 1 tsp chili oil with sediment, plus a pinch of chopped scallion
     steps:
       - >-
         Soak and blanch for clarity: soak the thawed ribs in cold water for 20
@@ -79,26 +96,33 @@ recipes:
         Deglaze with a splash of water or Shaoxing wine, scraping up the
         browned bits.
       - >-
-        Load and salt early: add the galbi, daikon, remaining ginger, scallion
+        Load and salt early: add the galbi, remaining ginger, scallion
         segments, astragalus, Chinese yam, red dates, star anise, and chen pi.
-        Pour in 5½–6 cups cold water, just enough to
-        barely cover everything, and stir in 1 tsp kosher salt.
+        Hold back the daikon for now. Pour in 5½–6 cups cold water, just
+        enough to barely cover, and stir in 1 tsp kosher salt.
       - >-
-        Pressure cook: seal the lid and cook on High Pressure for 35 minutes.
-        Let the pressure release naturally for 15–20 minutes, then release any
-        remaining steam.
+        Pressure cook: seal the lid and cook on High Pressure for 30 minutes.
+        Let the pressure release naturally for about 15 minutes, then release
+        any remaining steam.
       - >-
-        Concentrate and finish: taste the broth. For a punchier soup, simmer
-        uncovered on Sauté for 5–10 minutes to reduce. Stir in the goji berries
-        and let them steep 2 minutes, then season with the remaining salt,
-        white pepper, and the bouillon powder if using. Garnish bowls with
-        sliced scallion, cilantro, and a few drops of sesame oil.
+        Cook the daikon and concentrate: add the daikon, set to Sauté, and
+        simmer uncovered for 12–15 minutes until the daikon is tender but
+        still holds its shape. This also reduces the broth; simmer a few
+        minutes longer for an even punchier soup.
+      - >-
+        Remove the spent aromatics: fish out the astragalus slices, star
+        anise, ginger coins, scallion segments, and chen pi. Keep the red
+        dates and Chinese yam; they're good to eat.
+      - >-
+        Finish: stir in the goji berries and let them steep 4–5 minutes to
+        plump. Season with the remaining salt, white pepper, and the bouillon
+        powder if using. Garnish bowls with sliced scallion, cilantro, and a
+        few drops of sesame oil.
       - >-
         Dipping sauce: mix the soy sauce, black vinegar, garlic, chili oil and
         chopped scallion in a small dish. Dip the tender rib meat as you eat.
     notes: >-
       The daikon releases extra liquid as it cooks, so start with just enough
-      water to barely cover. Skip this soup during an active cold, flu or
-      fever (astragalus). Goji can interact with warfarin; see the herb
-      cautions below.
+      water to barely cover. Check the herb notes below before serving to
+      anyone who is sick, pregnant, or on medication.
     image: ""
