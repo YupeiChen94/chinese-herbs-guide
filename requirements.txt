@@ -1,0 +1,8 @@
+# PDF build (build_guide.py)
+weasyprint>=70.0      # HTML/CSS → PDF. Needs Pango: `brew install pango`
+PyYAML>=6.0
+Jinja2>=3.1
+
+# Photo-to-sketch helper (prep_sketch.py, optional)
+Pillow>=11.0
+numpy>=2.0

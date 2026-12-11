@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title }}</title>
+  <meta name="author" content="Kitchen Apothecary">
+  <meta name="description" content="{{ subtitle }}">
+  <style>{{ css | safe }}</style>
+</head>
+<body>
+
+{#- ======================================================================
+    PAGE 1: clickable master index, grouped by dish / purpose
+    ====================================================================== #}
+<section id="index" class="index-page">
+  <header class="index-header">
+    <h1>{{ title }}</h1>
+    <p class="subtitle">{{ subtitle }}</p>
+  </header>
+
+  {% for group in index_groups %}
+  <div class="index-group">
+    <h2 class="bar"><span>{{ group.name }}</span><span class="bar-cjk">{{ group.hanzi }}</span></h2>
+    {# Two herbs per row; each whole cell is a tap target. #}
+    <table class="index-list">
+      {% for row in group.herbs | batch(2) %}
+      <tr>
+        {% for h in row %}
+        <td><a href="#{{ h.id }}"><span class="ix-hanzi">{{ h.hanzi }}</span><span class="ix-pinyin">{{ h.pinyin }}</span><span class="ix-page" data-target="#{{ h.id }}"></span></a></td>
+        {% endfor %}
+        {% if row | length == 1 %}<td class="empty"></td>{% endif %}
+      </tr>
+      {% endfor %}
+    </table>
+  </div>
+  {% endfor %}
+
+  <p class="disclaimer">
+    Traditional culinary reference, not medical advice. If you take prescription
+    drugs, are pregnant or nursing, or have a chronic condition, check with your
+    doctor or a licensed TCM practitioner. Tap any name to jump to its page.
+  </p>
+</section>
+
+{#- ======================================================================
+    ONE PAGE PER HERB
+    ====================================================================== #}
+{% for h in herbs %}
+<section id="{{ h.id }}" class="herb{% if h.id in compact %} compact{% endif %}{% if h.id in tight %} tight{% endif %}">
+
+  <a class="back-link" href="#index">← Index</a>
+
+  {# 1. Top header bar #}
+  <header class="herb-header">
+    <div class="name-row">
+      <span class="hanzi">{{ h.hanzi }}</span>
+      {% if h.alt_hanzi %}<span class="alt-hanzi">{{ h.alt_hanzi }}</span>{% endif %}
+      <span class="pinyin">{{ h.pinyin }}</span>
+    </div>
+    <div class="english-row">
+      <span class="english">{{ h.english }}</span>
+      <span class="badge">{{ h.part_used }}</span>
+    </div>
+  </header>
+
+  {# 2. Upper split row: visual ID (40%) + sensory/TCM (60%) #}
+  <div class="split">
+    <div class="visual{% if not h.image_uri %} placeholder{% endif %}">
+      {% if h.image_uri %}
+        <img src="{{ h.image_uri }}" alt="{{ h.english }} sketch">
+      {% else %}
+        {{ placeholder_svg | safe }}
+        <span class="ph-caption">images/{{ h.id }}.png</span>
+      {% endif %}
+    </div>
+    <div class="sensory">
+      <p><b>Appearance &amp; Texture</b>{{ h.sensory.appearance }}</p>
+      <p><b>Aroma &amp; Taste</b>{{ h.sensory.aroma_taste }}</p>
+      <p class="nature"><b>TCM Nature &amp; Flavor</b><span>{{ h.sensory.tcm_nature }}</span></p>
+    </div>
+  </div>
+
+  {# 3. Health function & safety #}
+  <div class="box">
+    <h3 class="bar"><span>Health &amp; Safety</span><span class="bar-cjk">功效 · 禁忌</span></h3>
+    <p><b>Function.</b> {{ h.health.function }}</p>
+    <p><b>Drug Interactions.</b> {{ h.health.interactions }}</p>
+    <p><b>Avoid When.</b> {{ h.health.avoid_when }}</p>
+    <p><b>Dose &amp; Frequency.</b> {{ h.health.dosage }}</p>
+  </div>
+
+  {# 4. Kitchen prep & cooking protocol #}
+  <div class="box">
+    <h3 class="bar"><span>Kitchen Protocol</span><span class="bar-cjk">处理 · 火候</span></h3>
+    <p><b>Prep.</b> {{ h.kitchen.prep }}</p>
+    <p><b>Pot Timing.</b> {{ h.kitchen.pot_timing }}</p>
+    <p class="edible-row">
+      <span class="flag flag-{{ h.kitchen.edible }}">{{ edible_labels[h.kitchen.edible] }}</span><span class="edible-note">{{ h.kitchen.edible_note }}</span>
+    </p>
+  </div>
+
+  {# 5. Dish pairings & batch notes #}
+  <div class="box">
+    <h3 class="bar"><span>Pairings &amp; Batch Notes</span><span class="bar-cjk">搭配 · 储存</span></h3>
+    <p><b>Best Dishes.</b> {{ h.pairings.dishes }}</p>
+    <p><b>Synergies.</b> {{ h.pairings.synergies }}</p>
+    <p><b>Storage.</b> {{ h.pairings.storage }}</p>
+    <p class="notes"><b>My Notes.</b> {{ h.pairings.notes or "—" }}</p>
+  </div>
+
+</section>
+{% endfor %}
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Build output: regenerate with `make pdf`
+Chinese_Herbs_Guide.pdf
+preview.html
+# Raw phone photos (keep only the processed sketches in images/)
+photos/

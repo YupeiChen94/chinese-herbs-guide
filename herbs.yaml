@@ -1,0 +1,344 @@
+# =============================================================================
+#  Chinese Culinary Herbal & Apothecary Reference: data file
+# =============================================================================
+#  Edit this file, then run:   make pdf     (or: .venv/bin/python build_guide.py)
+#
+#  Keep each field SHORT. A whole herb must fit on one 4.1 × 5.8 in page.
+#  The build warns you (and tries a tighter layout) if an entry overflows.
+#
+#  Field reference (per herb):
+#    id            unique slug; also the PDF link target and default image name
+#    hanzi         main Chinese name (large header)
+#    alt_hanzi     optional alternate name(s), shown small beside the main one
+#    pinyin        with tone marks (Huáng Qí)
+#    english       common English name
+#    part_used     badge text: Root, Rhizome, Berry, Fruit, Peel, Seed…
+#    image         optional path to a B&W sketch, e.g. images/huang-qi.png
+#                  (make one with prep_sketch.py). Leave empty for placeholder.
+#    categories    keys from the `categories` list below (index grouping)
+#    sensory:      appearance, aroma_taste, tcm_nature
+#    health:       function, interactions, avoid_when, dosage
+#    kitchen:      prep, pot_timing, edible (eat | discard | optional), edible_note
+#    pairings:     dishes, synergies, storage, notes (your own tweaks)
+#
+#  Reference only, not medical advice. Check with a doctor or licensed TCM
+#  practitioner if you take prescription medication or are pregnant.
+# =============================================================================
+
+title: Chinese Culinary Herbs
+subtitle: Kitchen Apothecary Reference · 药膳食材
+
+# Index sections, in display order. `key` is what herbs list under `categories`.
+categories:
+  - key: soups
+    name: Clear Broths & Soups
+    hanzi: 清汤 · 老火汤
+  - key: braises
+    name: Braises & Stews
+    hanzi: 炖 · 焖 · 红烧
+  - key: congee
+    name: Rice Cooker & Congee
+    hanzi: 粥 · 电饭煲
+  - key: tea
+    name: Herbal Teas
+    hanzi: 养生茶
+  - key: sweet
+    name: Sweet Soups & Desserts
+    hanzi: 糖水
+
+herbs:
+  # ---------------------------------------------------------------------------
+  - id: huang-qi
+    hanzi: 黄芪
+    alt_hanzi: 北芪
+    pinyin: Huáng Qí
+    english: Astragalus Root
+    part_used: Root
+    image: ""
+    categories: [soups, braises, congee, tea]
+    sensory:
+      appearance: >-
+        Long, flat "tongue-depressor" slices. Pale yellow core with fine
+        radiating lines (菊花心), thin brown bark. Fibrous, tough, and bendy.
+      aroma_taste: >-
+        Faint, beany, earthy smell. Mildly sweet, then a beany aftertaste
+        when chewed.
+      tcm_nature: Slightly Warm • Sweet
+    health:
+      function: >-
+        Classic qi tonic. Traditionally used for low energy, frequent colds,
+        and recovery after illness. Supports the "defensive" (immune) qi.
+      interactions: >-
+        Immunosuppressants (cyclosporine, tacrolimus): may counteract them.
+        May lower blood sugar and blood pressure, so watch those meds.
+        Lithium: may slow its clearance.
+      avoid_when: >-
+        Active cold or flu with fever, acute infection, excess heat (red face,
+        thirst, constipation), food stagnation, or yin-deficient heat
+        (night sweats).
+      dosage: >-
+        10–20 g (about 6–10 slices) per 2–3 L pot. Up to 1–2× per week as a
+        tonic. Pause during any acute illness.
+    kitchen:
+      prep: Quick rinse only. No soaking needed.
+      pot_timing: >-
+        Add with cold water at the start. Simmer 1½–3 h, or pressure-cook
+        35–45 min.
+      edible: discard
+      edible_note: Woody and fibrous. Fish slices out before serving.
+    pairings:
+      dishes: Clear chicken soup, pork-bone soup, beef stew, congee broth, qi tea.
+      synergies: >-
+        Chicken, black-skin chicken, pork ribs, beef shank. Herbs: 红枣, 枸杞,
+        党参, 当归 (as 当归补血汤).
+      storage: >-
+        Airtight jar, cool and dry, 1–2 years. Refrigerate in humid weather.
+        Discard if musty.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: hong-zao
+    hanzi: 红枣
+    alt_hanzi: 大枣
+    pinyin: Hóng Zǎo
+    english: Red Dates / Jujube
+    part_used: Fruit
+    image: ""
+    categories: [soups, braises, congee, tea, sweet]
+    sensory:
+      appearance: >-
+        Oval, 2–4 cm, glossy deep-red wrinkled skin. Spongy yellow-tan flesh
+        around a hard, pointed stone. Firm but slightly giving.
+      aroma_taste: >-
+        Sweet and fruity, like a caramel apple. Gets richer and jammier when
+        simmered.
+      tcm_nature: Warm • Sweet
+    health:
+      function: >-
+        Strengthens digestion (spleen qi), nourishes blood, and calms the
+        mind. Used in nearly every tonic soup to harmonize and sweeten.
+      interactions: >-
+        High natural sugar: count it if you take diabetes meds or insulin.
+        Few drug interactions at food amounts.
+      avoid_when: >-
+        Bloating, dampness or phlegm (heavy body, thick tongue coat),
+        intestinal worms, or toothache from decay. Limit if blood sugar runs
+        high.
+      dosage: >-
+        3–6 dates per 2–3 L pot. 4–5× per week is fine. Avoid eating big
+        handfuls daily.
+    kitchen:
+      prep: >-
+        Rinse well. Slit the side or pit them to release flavor. Pitting is
+        said to make them less "heaty".
+      pot_timing: >-
+        Add with cold water. Simmer 1–2 h, or pressure-cook 25–30 min. For
+        tea, steep torn dates 10 min.
+      edible: eat
+      edible_note: Eat the flesh and discard the stone.
+    pairings:
+      dishes: Every clear soup, braises, congee, rice-cooker chicken, 糖水, tea.
+      synergies: >-
+        Chicken, pork, lamb, eggs, ginger, longan. Herbs: 黄芪, 枸杞, 党参,
+        当归, 桂圆.
+      storage: >-
+        Airtight, 6–12 months. Freeze for long storage to keep out insects.
+        Discard if sticky with white mold.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: gou-qi
+    hanzi: 枸杞
+    alt_hanzi: 枸杞子
+    pinyin: Gǒu Qǐ
+    english: Goji Berries / Wolfberry
+    part_used: Berry
+    image: ""
+    categories: [soups, congee, tea, sweet]
+    sensory:
+      appearance: >-
+        Small spindle-shaped berries, 1–2 cm. Orange-red, slightly wrinkled.
+        Soft and chewy with tiny pale seeds. Unnaturally bright red may mean
+        dye or sulfur.
+      aroma_taste: >-
+        Mild, fruity, and sweet, like a raisin crossed with a tomato. Faint
+        herbal finish.
+      tcm_nature: Neutral • Sweet
+    health:
+      function: >-
+        Nourishes liver and kidney yin and blood. Traditionally "brightens the
+        eyes" and is used for fatigue, dry eyes, and sore lower back.
+      interactions: >-
+        Warfarin: documented cases of raised INR and bleeding risk. Avoid
+        regular use or ask your doctor. May also add to diabetes and
+        blood-pressure meds.
+      avoid_when: >-
+        Loose stools or diarrhea (spleen dampness), acute cold or flu with
+        fever, or active inflammation or heat signs.
+      dosage: >-
+        10–15 g (1–2 Tbsp) per pot or mug. 3–5× per week. Keep to about 20 g
+        per day or less.
+    kitchen:
+      prep: Quick rinse, or soak 5 min to plump. Drain.
+      pot_timing: >-
+        Add in the LAST 10–15 min. Long boiling makes them mushy and sour.
+        For tea, steep 5–8 min.
+      edible: eat
+      edible_note: Eat whole. They are soft and sweet.
+    pairings:
+      dishes: Clear soups (as garnish), congee, steamed eggs, herbal tea, 糖水.
+      synergies: >-
+        Chicken, fish, pork liver, eggs, chrysanthemum (菊花枸杞茶). Herbs: 红枣,
+        黄芪, 淮山, 菊花.
+      storage: >-
+        Airtight in the fridge, up to 1 year. Clumping is normal. Discard if
+        dark brown or moldy.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: huai-shan
+    hanzi: 淮山
+    alt_hanzi: 山药
+    pinyin: Huái Shān
+    english: Dried Chinese Yam
+    part_used: Rhizome
+    image: ""
+    categories: [soups, braises, congee]
+    sensory:
+      appearance: >-
+        Chalky white round or oval slices, 2–5 cm. Powdery, starchy cut face.
+        Hard and brittle. Snaps cleanly. Stark bleached white may mean sulfur.
+      aroma_taste: >-
+        Almost no smell. Bland, faintly sweet, and slightly sticky or starchy
+        when chewed.
+      tcm_nature: Neutral • Sweet
+    health:
+      function: >-
+        Gentle tonic for spleen, lung, and kidney. Helps weak digestion, loose
+        stools, fatigue, and dry cough. Safe enough for everyday cooking.
+      interactions: >-
+        No major interactions at food amounts. It is starchy, so count carbs
+        on diabetes meds. Contains diosgenin. Ask a doctor if you have a
+        hormone-sensitive condition.
+      avoid_when: >-
+        Constipation or dry stools (it is astringent), strong bloating or food
+        stagnation, or damp-heat.
+      dosage: >-
+        15–30 g (about 6–10 slices) per 2–3 L pot. Up to 3–4× per week.
+    kitchen:
+      prep: >-
+        Rinse. Soak 20–30 min to rehydrate. Discard the soak water, especially
+        if the slices look bleached.
+      pot_timing: >-
+        Add with cold water at the start. Simmer 1–2 h, or pressure-cook
+        25–30 min, until soft.
+      edible: eat
+      edible_note: Turns soft and potato-like. Eat it.
+    pairings:
+      dishes: Pork-bone soup, chicken soup, congee, slow-cooked stews.
+      synergies: >-
+        Pork ribs, chicken, lean pork, barley, lotus seeds. Herbs: 枸杞, 红枣,
+        芡实, 莲子 (as 四神汤).
+      storage: >-
+        Airtight, cool and dry, about 1 year. It is prone to weevils, so
+        freeze for 48 h after buying.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: yu-zhu
+    hanzi: 玉竹
+    alt_hanzi: 葳蕤
+    pinyin: Yù Zhú
+    english: Solomon's Seal Rhizome
+    part_used: Rhizome
+    image: ""
+    categories: [soups, congee, sweet]
+    sensory:
+      appearance: >-
+        Long oval strips or slices. Translucent yellow-white, waxy, almost
+        horn-like. Pliable when fresh, hard when very dry. Fine dots on the
+        cut face.
+      aroma_taste: >-
+        Faint smell. Mildly sweet and noticeably sticky or mucilaginous when
+        chewed.
+      tcm_nature: Slightly Cold • Sweet
+    health:
+      function: >-
+        Nourishes yin and moistens dryness of the lung and stomach. Helps dry
+        cough, dry throat, and thirst. Common in autumn soups.
+      interactions: >-
+        May lower blood sugar, so watch with diabetes meds. Has mild
+        heart-glycoside activity. Ask your doctor if you take digoxin or
+        other heart medication.
+      avoid_when: >-
+        Weak, cold digestion with loose stools, phlegm-damp (lots of mucus,
+        greasy tongue coat), or bloating.
+      dosage: >-
+        10–15 g per 2–3 L pot. 1–3× per week, mostly in dry seasons.
+    kitchen:
+      prep: Rinse. Soak 10–15 min if very hard.
+      pot_timing: >-
+        Add with cold water at the start. Simmer 1–2 h, or pressure-cook
+        about 30 min.
+      edible: optional
+      edible_note: Soft and edible, but texture is slippery. Eat or discard.
+    pairings:
+      dishes: Pork or duck soup, 清补凉 sweet soup, congee.
+      synergies: >-
+        Lean pork, duck, pork lung, pear, snow fungus. Herbs: 沙参, 麦冬,
+        百合, 淮山 (as 沙参玉竹汤).
+      storage: >-
+        Airtight, cool and dry, 1 year. It absorbs moisture and molds easily,
+        so refrigerate in summer.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: chen-pi
+    hanzi: 陈皮
+    alt_hanzi: 新会陈皮
+    pinyin: Chén Pí
+    english: Aged Tangerine Peel
+    part_used: Peel
+    image: ""
+    categories: [soups, braises, congee, tea, sweet]
+    sensory:
+      appearance: >-
+        Dried curled peel pieces, often 3-petal. Outside is dark red-brown
+        with oil dots. Inside is whitish pith. Brittle, and it darkens with
+        age.
+      aroma_taste: >-
+        Strong, sweet citrus. Older peel smells mellow and woody. Pungent,
+        then pleasantly bitter.
+      tcm_nature: Warm • Pungent • Bitter
+    health:
+      function: >-
+        Moves qi and dries dampness. Eases bloating, poor appetite, and nausea.
+        Transforms phlegm. Cuts grease and fishiness in rich dishes.
+      interactions: >-
+        At food amounts, few concerns. Its flavonoids may mildly affect drug
+        metabolism (much weaker than grapefruit). Avoid large medicinal
+        amounts with narrow-margin drugs.
+      avoid_when: >-
+        Dry cough with no phlegm, yin deficiency (dry mouth, night sweats),
+        coughing blood, or strong internal heat.
+      dosage: >-
+        3–6 g (about ¼–½ a peel) per pot. 2–3× per week. A little goes a long
+        way.
+    kitchen:
+      prep: >-
+        Soak 15–20 min in warm water. Scraping off the pith reduces
+        bitterness but is optional for well-aged peel.
+      pot_timing: >-
+        Soups: add at the start for depth, or in the last 30 min for
+        brightness. Braises: add at the start. Tea: steep 10 min.
+      edible: optional
+      edible_note: Discard soup pieces. Finely shredded peel can be eaten.
+    pairings:
+      dishes: Duck or pork soup, red-braised beef, steamed fish, 红豆沙, tea.
+      synergies: >-
+        Duck, beef, pork ribs, fish, red beans, mung beans. Herbs: 红枣, 生姜,
+        山楂, 茯苓.
+      storage: >-
+        Airtight and dry. It keeps for YEARS and improves with age. Air or
+        sun it on dry days. Do not refrigerate.
+      notes: ""
