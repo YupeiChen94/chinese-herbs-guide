@@ -7,3 +7,5 @@ Chinese_Herbs_Guide.pdf
 preview.html
 # Color previews from `prep_sketch.py --preview` (regenerable)
 photos/previews/
+# Recipe site build output: regenerate with `make recipes`
+site/

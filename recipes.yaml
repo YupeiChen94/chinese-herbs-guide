@@ -1,0 +1,74 @@
+# =============================================================================
+#  Recipes: data file for build_recipes.py (→ site/recipes/<id>.html)
+# =============================================================================
+#  Each recipe becomes one web page with schema.org Recipe markup (JSON-LD),
+#  which recipe importers such as Cozyla's "Import Recipe" read.
+#
+#  Keep `id` STABLE once a recipe has been imported: it is the page's URL.
+#  Cozyla copies a recipe on import, so after editing here, delete the recipe
+#  in Cozyla and import the same URL again.
+#
+#  Fields:
+#    id            URL slug: site/recipes/<id>.html
+#    name          English title (what Cozyla shows)
+#    name_zh       Chinese title (shown on the page, appended to the description)
+#    description   one or two sentences
+#    category      Soup, Congee, Main, Dessert, Tea, …
+#    cuisine       e.g. Chinese, Cantonese
+#    yield         e.g. "4 servings"
+#    prep_minutes, cook_minutes   integers
+#    herbs         herb ids from herbs.yaml; the page shows their nature and
+#                  cautions, and the build checks the ids exist
+#    ingredients   list of strings, one per line as you'd read it
+#    steps         list of strings, one per step
+#    notes         optional tips
+#    image         optional path to a photo (e.g. photos/dishes/<id>.jpg) or a
+#                  full https URL. Many importers show it as the recipe picture.
+# =============================================================================
+
+recipes:
+  # ---------------------------------------------------------------------------
+  - id: astragalus-red-date-goji-chicken-soup
+    name: Astragalus, Red Date & Goji Chicken Soup
+    name_zh: 黄芪红枣枸杞鸡汤
+    description: >-
+      A clear, gently sweet Cantonese-style tonic soup. Astragalus and red
+      dates simmer slowly with chicken, and goji goes in at the end.
+    category: Soup
+    cuisine: Chinese
+    yield: 4 servings
+    prep_minutes: 15
+    cook_minutes: 120
+    herbs: [huang-qi, hong-zao, gou-qi, sheng-jiang]
+    ingredients:
+      - 1 kg bone-in chicken pieces (thighs and drumsticks), or 1 small whole chicken cut up
+      - 15 g astragalus root slices (黄芪), about 8 slices
+      - 6 red dates (红枣), slit or pitted
+      - 15 g goji berries (枸杞), about 2 tablespoons
+      - 3 slices fresh ginger (生姜), plus 2 more for blanching
+      - 1 tablespoon Shaoxing wine, for blanching (optional)
+      - 2.5 L cold water
+      - Salt to taste
+    steps:
+      - >-
+        Blanch the chicken: put it in a pot of cold water with 2 ginger slices
+        and the Shaoxing wine. Bring to a boil, boil 3 minutes, then drain and
+        rinse off the scum.
+      - >-
+        Rinse the astragalus slices. Rinse the red dates and slit or pit them.
+        Rinse the goji berries and soak them 5 minutes, then drain.
+      - >-
+        Put the chicken, astragalus, red dates and 3 ginger slices in a clean
+        pot with 2.5 L cold water. Bring to a boil and skim any foam.
+      - >-
+        Cover and simmer on low for 1½–2 hours (or pressure-cook 35 minutes,
+        then release naturally).
+      - Add the goji berries for the last 10–15 minutes.
+      - >-
+        Remove the astragalus slices and ginger (they are woody). Season with
+        salt and serve the soup with the chicken, dates and goji.
+    notes: >-
+      Skip this soup during an active cold, flu or fever. Goji can interact
+      with warfarin; check the herb cautions below. Leftovers keep 3 days in
+      the fridge.
+    image: ""

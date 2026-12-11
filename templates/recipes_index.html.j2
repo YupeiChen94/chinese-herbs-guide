@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Herbal Kitchen Recipes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="recipe">
+  <h1>Herbal Kitchen Recipes</h1>
+  <p class="desc">Copy a recipe's link into Cozyla → Meals → Import Recipe.</p>
+  <ul class="index">
+    {% for r in recipes %}
+    <li>
+      <a href="recipes/{{ r.id }}.html">{{ r.name }}</a>
+      {% if r.name_zh %}<span class="zh">{{ r.name_zh }}</span>{% endif %}
+      <span class="meta">{{ r.category }} · {{ r.yield }} · {{ r.total_label }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="disclaimer">Updated {{ updated }}</p>
+</main>
+</body>
+</html>

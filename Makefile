@@ -1,7 +1,7 @@
 # Chinese Culinary Herbs: Kindle PDF builder
 PY := .venv/bin/python
 
-.PHONY: setup fonts pdf preview strict sketch sketches clean
+.PHONY: setup fonts pdf preview strict sketch sketches recipes serve clean
 
 setup:            ## create venv + install Python deps (+ Pango via Homebrew)
 	brew list pango >/dev/null 2>&1 || brew install pango
@@ -30,5 +30,16 @@ sketches:
 sketch:
 	$(PY) prep_sketch.py $(ID) --preview
 
+# Recipe web pages (for Cozyla "Import Recipe"). BASE_URL = where the site is reached.
+LAN_IP := $(shell ipconfig getifaddr en0 2>/dev/null)
+BASE_URL ?= http://$(LAN_IP):8000/
+recipes:
+	$(PY) build_recipes.py --strict --base-url "$(BASE_URL)"
+
+# Serve site/ on your home Wi-Fi so the Cozyla tablet can import from this Mac.
+serve: recipes
+	@echo "Cozyla → Meals → Import Recipe → paste a URL above. Ctrl-C to stop."
+	$(PY) -m http.server 8000 --bind 0.0.0.0 --directory site
+
 clean:
-	rm -f Chinese_Herbs_Guide.pdf preview.html
+	rm -rf Chinese_Herbs_Guide.pdf preview.html site

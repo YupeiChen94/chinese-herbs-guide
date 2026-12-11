@@ -1,0 +1,42 @@
+/* Recipe pages: plain, readable on phones and the Cozyla screen. */
+:root {
+  --ink: #1a1a1a;
+  --muted: #5c5c5c;
+  --rule: #d9d4cc;
+  --paper: #fffdf9;
+  --accent: #8a2c1d;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #eee9e2; --muted: #b3ada5; --rule: #4a4640; --paper: #1d1b19; --accent: #e08a72; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 -apple-system, "Segoe UI", "Noto Sans", "PingFang SC", sans-serif;
+}
+main.recipe { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; }
+a { color: var(--accent); }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0.2em 0 0.1em; }
+h2 { font-size: 1.15rem; margin: 1.8em 0 0.5em; padding-bottom: 0.25em; border-bottom: 1px solid var(--rule); }
+.zh { font-size: 1.2rem; color: var(--muted); margin: 0; }
+.desc { margin: 0.6em 0; }
+.meta { color: var(--muted); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.4em 1.2em; margin: 0.4em 0; }
+.crumb { font-size: 0.9rem; margin: 0; }
+.hero { width: 100%; height: auto; border-radius: 8px; margin-top: 1em; }
+.ingredients li, .steps li { margin: 0.35em 0; }
+.steps li { padding-left: 0.2em; }
+.herbs { list-style: none; padding: 0; }
+.herbs li { border-top: 1px solid var(--rule); padding: 0.7em 0; }
+.herbs li:first-child { border-top: none; padding-top: 0.2em; }
+.herbs p { margin: 0.2em 0; font-size: 0.95rem; }
+.herb-name { font-weight: 600; }
+.hz { font-size: 1.1rem; }
+.nature { font-weight: 400; color: var(--muted); margin-left: 0.4em; }
+.disclaimer { color: var(--muted); font-size: 0.85rem; margin-top: 1.5em; }
+.index { list-style: none; padding: 0; }
+.index li { padding: 0.8em 0; border-bottom: 1px solid var(--rule); }
+.index a { font-size: 1.1rem; font-weight: 600; text-decoration: none; }
+.index .zh { display: inline; font-size: 1rem; margin-left: 0.4em; }
+.index .meta { margin: 0.2em 0 0; }

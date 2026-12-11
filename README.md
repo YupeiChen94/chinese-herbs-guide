@@ -96,12 +96,35 @@ go missing), and `--no-shadow` (keep gray areas that were removed as shadow).
 Leave a little plain background around the herb when cropping: the
 background color is sampled from the crop's edges.
 
+## Recipes → Cozyla calendar
+
+Cozyla has no API. Its Meals app can only **Import Recipe** from a web page
+URL (research: `docs/cozyla-integration.md`). So recipes live in
+`recipes.yaml`, and `build_recipes.py` turns each one into a web page with
+schema.org Recipe markup that recipe importers read.
+
+```bash
+make serve        # build site/ and serve it on your Wi-Fi at http://<this-mac>:8000/
+```
+
+On the Cozyla: **Meals → Recipe → Import Recipe**, paste the printed URL,
+then **Import**. Notes:
+
+- Each recipe's URL comes from its `id`. Keep ids stable.
+- Cozyla copies a recipe when it imports it. After editing `recipes.yaml`,
+  delete the recipe in Cozyla and import the same URL again.
+- `image:` (optional) adds a dish photo. Photos are resized and their
+  metadata (including GPS) is stripped before they go into `site/`.
+- For permanent hosting (e.g. GitHub Pages), build with
+  `make recipes BASE_URL=https://<user>.github.io/<repo>/` and publish `site/`.
+
 ## Project layout
 
 ```
 build_guide.py         YAML → HTML → PDF, with validation + one-page auto-fit
 prep_sketch.py         photos/ + sketches.yaml → 1-bit line/stipple sketches
-herbs.yaml             your data (6 starter herbs)
+herbs.yaml             herb data
+recipes.yaml           recipe data → build_recipes.py → site/
 sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts

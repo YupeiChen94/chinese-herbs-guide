@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ r.name }}</title>
+  <meta name="description" content="{{ r.description }}">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ r.name }}">
+  <meta property="og:description" content="{{ r.description }}">
+  {% if r.image_url %}<meta property="og:image" content="{{ r.image_url }}">{% endif %}
+  {# schema.org Recipe: what recipe importers (e.g. Cozyla "Import Recipe") read #}
+  <script type="application/ld+json">
+{{ r.jsonld | safe }}
+  </script>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="recipe">
+  <p class="crumb"><a href="../index.html">← All recipes</a></p>
+
+  <header>
+    <h1>{{ r.name }}</h1>
+    {% if r.name_zh %}<p class="zh">{{ r.name_zh }}</p>{% endif %}
+    <p class="desc">{{ r.description }}</p>
+    <p class="meta">
+      <span>{{ r.yield }}</span>
+      <span>Prep {{ r.prep_minutes }} min</span>
+      <span>Cook {{ r.cook_label }}</span>
+      <span>{{ r.category }}</span>
+    </p>
+  </header>
+
+  {% if r.image_url %}<img class="hero" src="{{ r.image_url }}" alt="{{ r.name }}">{% endif %}
+
+  <section>
+    <h2>Ingredients</h2>
+    <ul class="ingredients">
+      {% for i in r.ingredients %}<li>{{ i }}</li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Steps</h2>
+    <ol class="steps">
+      {% for s in r.steps %}<li>{{ s }}</li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  {% if r.notes %}
+  <section>
+    <h2>Notes</h2>
+    <p>{{ r.notes }}</p>
+  </section>
+  {% endif %}
+
+  {% if r.herb_info %}
+  <section>
+    <h2>Herbs in this recipe</h2>
+    <ul class="herbs">
+      {% for h in r.herb_info %}
+      <li>
+        <p class="herb-name"><span class="hz">{{ h.hanzi }}</span> {{ h.pinyin }}: {{ h.english }}
+          <span class="nature">{{ h.sensory.tcm_nature }}</span></p>
+        <p><b>Avoid when:</b> {{ h.health.avoid_when }}</p>
+        <p><b>Interactions:</b> {{ h.health.interactions }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="disclaimer">Traditional culinary reference, not medical advice.</p>
+  </section>
+  {% endif %}
+</main>
+</body>
+</html>
