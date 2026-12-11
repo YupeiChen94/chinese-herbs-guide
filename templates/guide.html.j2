@@ -134,5 +134,18 @@
 </section>
 {% endfor %}
 
+{#- ======================================================================
+    CLOSING PAGE: Kindle's "next page" tap on the last herb otherwise just
+    redraws it, which looks like a new herb that never comes.
+    ====================================================================== #}
+<section id="end" class="end-page">
+  <p class="end-mark">完</p>
+  <h1>End of Guide</h1>
+  <p class="end-sub">You've reached the last of {{ herbs | length }} herbs.</p>
+  <a class="end-link" href="#index">← A–Z Index</a>
+  <a class="end-link" href="#by-dish">← By Dish &amp; Use</a>
+  <p class="end-updated">Updated {{ updated }}</p>
+</section>
+
 </body>
 </html>

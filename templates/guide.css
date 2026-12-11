@@ -230,3 +230,24 @@ a { color: var(--ink); text-decoration: none; }
 .herb.tight   { font-size: 6pt; line-height: 1.18; }
 .herb.tight .visual { height: 0.95in; }
 .herb.tight .hanzi  { font-size: 16pt; }
+
+/* ==========================================================================
+   CLOSING PAGE
+   ========================================================================== */
+.end-page {
+  page-break-before: always;
+  text-align: center;
+  padding-top: 0.9in;
+}
+.end-mark { font: 900 40pt/1 "Noto Serif CJK SC", "Songti SC", "STSong", serif; margin: 0 0 6pt; }
+.end-page h1 { font: 900 14pt/1.2 "Noto Serif CJK SC", "Songti SC", "STSong", serif; margin: 0; }
+.end-sub { font: 400 7pt/1.4 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; margin: 4pt 0 14pt; }
+/* Big, full-width tap targets for the Kindle. */
+.end-link {
+  display: block;
+  margin: 0 0.3in 8pt;
+  padding: 7pt 0;
+  border: 1.5pt solid var(--ink);
+  font: 700 9pt/1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif;
+}
+.end-updated { font: 400 6pt/1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; margin-top: 12pt; }

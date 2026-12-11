@@ -154,13 +154,13 @@ def render_html(data: dict, compact: set[str], tight: set[str]) -> str:
 
 
 def find_overflows(document, herb_ids: list[str]) -> list[str]:
-    """A herb overflows if the next herb (or end of doc) starts >1 page later."""
+    """A herb overflows if the next herb (or the closing page) starts >1 page later."""
     start = {}
     for page_no, page in enumerate(document.pages):
         for anchor in page.anchors:
-            if anchor in herb_ids and anchor not in start:
+            if anchor in herb_ids + ["end"] and anchor not in start:
                 start[anchor] = page_no
-    total = len(document.pages)
+    total = start.get("end", len(document.pages))
     over = []
     for i, hid in enumerate(herb_ids):
         nxt = start.get(herb_ids[i + 1], total) if i + 1 < len(herb_ids) else total
