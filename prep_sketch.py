@@ -181,6 +181,7 @@ def subject_mask(rgb: Image.Image, shadow: bool, cutoff: float) -> Image.Image:
         m[shade & ~core] = cv2.GC_BGD
     m[ring] = cv2.GC_BGD
     bgd, fgd = np.zeros((1, 65)), np.zeros((1, 65))
+    cv2.setRNGSeed(0)   # GrabCut is randomized; fixed seed = same sketch every run
     cv2.grabCut(bgr, m, None, bgd, fgd, 5, cv2.GC_INIT_WITH_MASK)
     fg = np.isin(m, (cv2.GC_FGD, cv2.GC_PR_FGD))
     fg &= cv2.dilate(rough.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
