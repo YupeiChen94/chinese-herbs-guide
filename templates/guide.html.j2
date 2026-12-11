@@ -10,13 +10,41 @@
 <body>
 
 {#- ======================================================================
-    PAGE 1: clickable master index, grouped by dish / purpose
+    PAGE 1: A–Z index (alphabetical by pinyin)
     ====================================================================== #}
 <section id="index" class="index-page">
+  <a class="corner-link" href="#by-dish">By Dish →</a>
   <header class="index-header">
     <h1>{{ title }}</h1>
     <p class="subtitle">{{ subtitle }}</p>
     <p class="updated">Updated {{ updated }}</p>
+  </header>
+
+  <h2 class="bar"><span>A–Z Index</span><span class="bar-cjk">拼音索引</span></h2>
+  {# One herb per row; the whole row is a tap target. #}
+  <table class="index-list az-list">
+    {% for h in herbs %}
+    <tr>
+      <td><a href="#{{ h.id }}"><span class="ix-hanzi">{{ h.hanzi }}</span><span class="ix-pinyin">{{ h.pinyin }}</span><span class="ix-english">{{ h.english }}</span><span class="ix-page" data-target="#{{ h.id }}"></span></a></td>
+    </tr>
+    {% endfor %}
+  </table>
+
+  <p class="disclaimer">
+    Traditional culinary reference, not medical advice. If you take prescription
+    drugs, are pregnant or nursing, or have a chronic condition, check with your
+    doctor or a licensed TCM practitioner. Tap any name to jump to its page.
+  </p>
+</section>
+
+{#- ======================================================================
+    PAGE 2: secondary index, grouped by dish / application
+    ====================================================================== #}
+<section id="by-dish" class="index-page">
+  <a class="corner-link" href="#index">← A–Z</a>
+  <header class="index-header">
+    <h1>By Dish &amp; Use</h1>
+    <p class="subtitle">按用途分类</p>
   </header>
 
   {% for group in index_groups %}
@@ -35,16 +63,10 @@
     </table>
   </div>
   {% endfor %}
-
-  <p class="disclaimer">
-    Traditional culinary reference, not medical advice. If you take prescription
-    drugs, are pregnant or nursing, or have a chronic condition, check with your
-    doctor or a licensed TCM practitioner. Tap any name to jump to its page.
-  </p>
 </section>
 
 {#- ======================================================================
-    ONE PAGE PER HERB
+    ONE PAGE PER HERB (same A–Z order as page 1)
     ====================================================================== #}
 {% for h in herbs %}
 <section id="{{ h.id }}" class="herb{% if h.id in compact %} compact{% endif %}{% if h.id in tight %} tight{% endif %}">

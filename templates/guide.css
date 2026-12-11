@@ -60,7 +60,8 @@ a { color: var(--ink); text-decoration: none; }
 /* ==========================================================================
    INDEX PAGE
    ========================================================================== */
-.index-page { page-break-after: always; }
+.index-page { page-break-after: always; position: relative; }
+.index-page .index-header { padding-top: 12pt; }   /* clear the corner link */
 .index-header {
   text-align: center;
   border-bottom: 1.5pt solid var(--ink);
@@ -102,6 +103,10 @@ a { color: var(--ink); text-decoration: none; }
 }
 .ix-hanzi  { font: 700 9.5pt/1.1 "Noto Serif CJK SC", "Songti SC", "STSong", serif; margin-right: 3pt; }
 .ix-pinyin { font: 700 6.6pt/1.1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; }
+.ix-english { font: 400 6.4pt/1.1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; margin-left: 4pt; }
+/* A–Z list: one herb per full-width row, a little taller for easy tapping. */
+.az-list td { width: 100%; }
+.az-list a { padding: 3.4pt 3pt; }
 /* Page number pulled from the link target (WeasyPrint target-counter). */
 .ix-page { float: right; font: 700 6.4pt/1.7 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif; }
 .ix-page::after { content: target-counter(attr(data-target), page); }
@@ -121,7 +126,8 @@ a { color: var(--ink); text-decoration: none; }
   page-break-before: always;
   position: relative;
 }
-.back-link {
+/* Small boxed jump links in the top-right corner of every page. */
+.back-link, .corner-link {
   position: absolute;
   top: 0; right: 0;
   font: 700 6.4pt/1 "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "STHeiti", sans-serif;

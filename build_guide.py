@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -112,6 +113,13 @@ def validate(data: dict, base_dir: Path) -> list[str]:
     return problems
 
 
+def pinyin_sort_key(herb: dict) -> tuple[str, str]:
+    """Alphabetical by pinyin, ignoring tone marks (Chén Pí → "chen pi")."""
+    plain = "".join(c for c in unicodedata.normalize("NFD", herb["pinyin"])
+                    if not unicodedata.combining(c))
+    return plain.casefold(), herb["id"]
+
+
 def build_index_groups(data: dict) -> list[dict]:
     """Group herbs under each category (YAML order). Uncategorized → 'Other'."""
     groups = []
@@ -184,6 +192,8 @@ def main() -> int:
     if problems and args.strict:
         return 1
 
+    # Herb pages, the A–Z index and each by-dish group all follow pinyin order.
+    data["herbs"].sort(key=pinyin_sort_key)
     herb_ids = [h["id"] for h in data["herbs"]]
     compact: set[str] = set()
     tight: set[str] = set()

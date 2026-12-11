@@ -4,7 +4,8 @@ A small pipeline that turns `herbs.yaml` into **`Chinese_Herbs_Guide.pdf`**, an
 e-ink-optimized reference built for the **Kindle Paperwhite 6.8" (11th gen)**.
 
 - One herb per page. The page is 4.1 × 5.8 in with 0.25 in margins, so you never zoom or pan.
-- Page 1 is a clickable index grouped by dish type. Every herb page has a "← Index" link back.
+- Page 1 is a clickable A–Z index (by pinyin). Page 2 groups the herbs by dish type. Every herb page has a "← Index" link back to page 1.
+- Herb pages follow the same A–Z order, whatever order they have in `herbs.yaml`.
 - The design is pure black on pure white with 1 pt rules, using Noto Serif/Sans CJK for sharp hanzi and pinyin tones.
 
 ```
@@ -50,8 +51,8 @@ style, and tells you. If it still overflows, trim that entry's text.
 - **USB (recommended):** copy `Chinese_Herbs_Guide.pdf` into the Kindle's `documents/` folder.
 - **Send to Kindle:** email or upload it as a PDF, and don't choose "convert". Converting re-flows the text and breaks the one-page layout.
 
-On the Kindle, open the PDF and tap a herb name on page 1 to jump to its page.
-Tap "← Index" in the top-right corner to go back.
+On the Kindle, open the PDF and tap a herb name on page 1 (A–Z) or page 2 (by dish)
+to jump to its page. Tap "← Index" in the top-right corner to go back.
 
 ## Editing herbs
 
