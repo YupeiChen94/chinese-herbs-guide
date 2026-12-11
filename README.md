@@ -67,12 +67,20 @@ lists them all. Notes:
 
 ## Making herb sketches (optional)
 
-Photograph the dried herb on plain white paper in soft daylight, then:
+Photograph the dried herb on plain white paper in soft daylight. Save each
+photo in `photos/` named after the herb's `id` (`.jpg`, `.png` or iPhone
+`.heic`), then convert them all and rebuild:
 
 ```bash
-.venv/bin/python prep_sketch.py photos/huangqi.jpg huang-qi              # line sketch
-.venv/bin/python prep_sketch.py photos/hongzao.jpg hong-zao --mode stipple
-make sketch PHOTO=photos/gouqi.jpg ID=gou-qi MODE=stipple                # same via make
+photos/huang-qi.heic           # → line sketch (default)
+photos/gou-qi.stipple.jpg      # ".stipple" in the name → dotted style
+make sketches                  # converts everything in photos/, then rebuilds the PDF
+```
+
+To redo a single herb with different settings:
+
+```bash
+.venv/bin/python prep_sketch.py photos/hong-zao.jpg hong-zao --mode stipple --strength 1.4
 make pdf
 ```
 

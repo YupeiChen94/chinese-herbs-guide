@@ -26,6 +26,13 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageFilter, ImageOps
 
+# iPhone photos are HEIC by default; pillow-heif teaches Pillow to open them.
+try:
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
+
 ROOT = Path(__file__).resolve().parent
 
 # Visual ID box in the PDF: about 1.38 × 1.25 in inside its border.
@@ -104,7 +111,7 @@ def sketch_stipple(gray: Image.Image, mask: Image.Image, strength: float) -> Ima
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Photo → e-ink sketch for the herb guide")
-    ap.add_argument("photo", type=Path, help="input photo (jpg/png/heic*)")
+    ap.add_argument("photo", type=Path, help="input photo (jpg/png/heic)")
     ap.add_argument("herb_id", help="herb id from herbs.yaml, e.g. huang-qi")
     ap.add_argument("--mode", choices=["line", "stipple"], default="line")
     ap.add_argument("--strength", type=float, default=1.0,

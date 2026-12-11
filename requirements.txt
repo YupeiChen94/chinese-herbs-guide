@@ -6,3 +6,4 @@ Jinja2>=3.1
 # Photo-to-sketch helper (prep_sketch.py, optional)
 Pillow>=11.0
 numpy>=2.0
+pillow-heif>=0.18   # open iPhone .heic photos
