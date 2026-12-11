@@ -1,0 +1,25 @@
+# Notes for Claude
+
+## Personal context (local only)
+If `private/nutrition-profile.md` exists, read it before designing or
+changing recipes, portions, grocery lists or batch-prep plans: it has the
+user's training schedule and daily protein/carb/hydration targets. It is
+git-ignored on purpose. **This repo is public:** never commit it, quote its
+personal details in tracked files, commits, PRs or the published site.
+
+## Recipes (recipes.yaml → GitHub Pages → Cozyla)
+- Format is documented at the top of `recipes.yaml`. Tag guide herbs as
+  `herb: <id>` (never plain text); the build warns otherwise.
+- Every recipe gets a `photo:` block (for `make dish-prompt ID=…`).
+- Cozyla imports only title, picture, ingredients (from the visible page) and
+  steps (from JSON-LD); notes and herb cautions travel as extra final steps.
+  It caches each URL: give the user the `?v=` import link printed by
+  `make recipes` / shown on the recipe list after every change.
+- After pushing, wait for the Pages run and confirm the live page updated.
+
+## Photos
+- The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings
+  live in `sketches.yaml`; originals in `photos/` are never edited.
+
+## Herb guide PDF
+- `make strict` must pass: every herb fits one Kindle page.

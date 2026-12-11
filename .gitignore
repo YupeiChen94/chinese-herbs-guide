@@ -9,3 +9,5 @@ preview.html
 photos/previews/
 # Recipe site build output: regenerate with `make recipes`
 site/
+# Personal notes (nutrition/training profile): local only, never published
+private/
