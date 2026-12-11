@@ -550,3 +550,126 @@ recipes:
       garnish: a small spoonful of chili crisp on the plate
       sides: a banana, a fresh whole orange, and a small dish of extra chili crisp
       steam: false
+
+  # ---------------------------------------------------------------------------
+  - id: jiuniang-tangyuan-egg-soup
+    name: Sweet Rice Wine Soup with Tangyuan & Egg
+    name_zh: 酒酿圆子蛋花汤
+    description: >-
+      The quintessential way to use tian jiuniang (sweet fermented rice):
+      a warming sweet soup with mini glutinous rice balls, red dates, goji
+      and silky egg ribbons. Perfect on a cold evening.
+    category: Dessert
+    cuisine: Chinese
+    yield: 2 small bowls
+    prep_minutes: 5
+    cook_minutes: 10
+    ingredients:
+      - 2½ cups water
+      - herb: hong-zao
+        amount: 3–4
+        note: pitted and sliced
+      - 1–2 tbsp rock sugar or brown sugar, to taste
+      - 1 cup frozen mini glutinous rice balls (xiao yuanxiao or sesame tangyuan), or skip them for a plain egg-drop soup
+      - 4–5 heaping tbsp tian jiuniang (sweet fermented rice, e.g. Havista), grains and liquid
+      - herb: gou-qi
+        amount: 1 tbsp
+      - 1–2 large eggs, lightly beaten
+      - 1 tbsp cornstarch mixed with 2 tbsp cold water (optional, for a silkier broth)
+      - Pinch of dried osmanthus flowers (桂花, optional)
+    steps:
+      - >-
+        Bring the water, sliced red dates and sugar to a boil.
+      - >-
+        Add the frozen rice balls and cook until they float, plus about 1
+        minute more.
+      - >-
+        Add the jiuniang (rice grains and liquid) and the goji berries.
+        Simmer for just 1 minute; boiling it longer turns the jiuniang sour.
+      - >-
+        Swirl in the cornstarch slurry if using and stir until the soup turns
+        slightly silky.
+      - >-
+        Turn off the heat. Slowly drizzle in the beaten egg while stirring
+        gently, so it sets into soft ribbons.
+      - Sprinkle with osmanthus flowers if using, and serve hot.
+    notes: >-
+      Jiuniang contains a little alcohol, and a 1-minute simmer doesn't cook
+      it all off. Keep opened jiuniang in the fridge.
+    photo:
+      vessel: a small white porcelain bowl
+      contents: >-
+        A light, slightly cloudy sweet soup with soft white mini glutinous
+        rice balls, floating grains of fermented rice, delicate wispy yellow
+        egg ribbons, a few slices of red jujube date and bright orange-red
+        goji berries.
+      garnish: a pinch of tiny golden dried osmanthus flowers on top
+      sides: a white ceramic soup spoon and a small jar of fermented rice
+      steam: true
+
+  # ---------------------------------------------------------------------------
+  - id: jiuniang-braised-pork
+    name: Fermented Rice Wine Braised Pork or Ribs
+    name_zh: 酒酿红烧肉
+    description: >-
+      Red-braised pork belly or spare ribs made with jiuniang (sweet
+      fermented rice). Its natural enzymes and sugars tenderize the pork and
+      give the glaze a deep, complex sweetness without much added sugar.
+    category: Main
+    cuisine: Chinese
+    yield: 4 servings
+    prep_minutes: 15
+    cook_minutes: 80      # blanch + brown + 45–60 min simmer + reduce
+    ingredients:
+      - 1.5 lb pork belly or pork spare ribs, cut into 1½-inch chunks
+      - 1 tsp neutral oil
+      - herb: sheng-jiang
+        amount: 3 slices
+        note: plus 2 more for blanching
+      - 2 scallions, cut into 2-inch pieces
+      - 1–2 star anise pods
+      - 2 tbsp light soy sauce
+      - 1 tbsp dark soy sauce
+      - 3–4 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), with the rice grains
+      - Hot water, enough to just cover the meat (about 2 cups)
+      - group: To serve (per serving)
+        items:
+          - 2 cups cooked rice
+          - A handful of blanched greens, such as bok choy or choy sum
+    steps:
+      - >-
+        Blanch the pork: cover with cold water, add 2 ginger slices, bring to
+        a boil and cook 3–4 minutes until the foam rises. Drain, rinse and pat
+        dry.
+      - >-
+        Brown the pork: heat the oil in a wok or Dutch oven over medium-high
+        and brown the pork 5–6 minutes until golden on several sides (pork
+        belly will render some fat; pour off all but 1 tbsp).
+      - >-
+        Add the aromatics: add the remaining ginger, the scallions and star
+        anise and stir 30 seconds until fragrant.
+      - >-
+        Braise: add both soy sauces, the jiuniang with its grains, and hot
+        water to just cover. Bring to a boil, then cover and simmer on low
+        45 minutes for ribs or 60 for belly, until tender.
+      - >-
+        Glaze: uncover, turn the heat to high and reduce 8–10 minutes,
+        stirring often, until the sauce is thick and glossy and coats the
+        pork. Remove the star anise, ginger and scallion pieces.
+      - >-
+        Serve over rice with the greens, spooning the glaze over the top.
+    notes: >-
+      Spare ribs are leaner than pork belly. Pressure cooker option: after
+      step 3, cook on High Pressure 20 minutes with only 1 cup water, release
+      naturally, then reduce on Sauté. Keeps 4 days in the fridge.
+    photo:
+      vessel: a shallow dark ceramic bowl
+      contents: >-
+        Glossy mahogany-red braised pork belly chunks with distinct layers of
+        fat and meat, coated in a thick, shiny caramelized soy glaze, served
+        next to a mound of fluffy white rice and a few bright green blanched
+        bok choy leaves.
+      garnish: a few slices of green scallion
+      sides: wooden chopsticks
+      steam: true
+      exclude: no star anise or ginger slices visible
