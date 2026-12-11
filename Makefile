@@ -1,13 +1,14 @@
 # Chinese Culinary Herbs: Kindle PDF builder
 PY := .venv/bin/python
 
-.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt clean
+.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt gps-check clean
 
 setup:            ## create venv + install Python deps (+ Pango via Homebrew)
 	brew list pango >/dev/null 2>&1 || brew install pango
 	python3 -m venv .venv
 	$(PY) -m pip install -q --upgrade pip
 	$(PY) -m pip install -q -r requirements.txt
+	git config core.hooksPath .githooks   # pre-commit: strip GPS from photos
 
 fonts:            ## install Noto Serif/Sans CJK SC (sharp hanzi + pinyin tones)
 	brew install --cask font-noto-serif-cjk-sc font-noto-sans-cjk-sc
@@ -40,6 +41,10 @@ recipes:
 # Save the result as photos/dishes/<id>.jpg, e.g.  make dish-prompt ID=daikon-beef-rib-soup
 dish-prompt:
 	$(PY) dish_prompt.py $(ID)
+
+# Report any tracked photo that still carries GPS/location metadata.
+gps-check:
+	$(PY) strip_gps.py --check
 
 # Local preview only. Cozyla imports from GitHub Pages (its importer runs in
 # Cozyla's cloud and can't reach this Mac). Ctrl-C to stop.

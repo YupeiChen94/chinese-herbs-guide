@@ -25,8 +25,10 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      # Only what build_recipes.py needs (the PDF build isn't run here).
-      - run: pip install pyyaml jinja2 pillow
+      # Only what build_recipes.py / strip_gps.py need (no PDF build here).
+      - run: pip install pyyaml jinja2 pillow pillow-heif
+      # Safety net for the pre-commit hook: never publish a photo with GPS.
+      - run: python strip_gps.py --check
       - id: pages
         uses: actions/configure-pages@v5
       - run: python build_recipes.py --strict --base-url "${{ steps.pages.outputs.base_url }}/"

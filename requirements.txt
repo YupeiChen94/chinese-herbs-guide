@@ -8,3 +8,4 @@ Pillow>=11.0
 numpy>=2.0
 opencv-python-headless>=4.10   # separates the herb from the background
 pillow-heif>=0.18   # open iPhone .heic photos
+piexif>=1.1         # pre-commit hook: remove GPS from JPEGs without re-encoding

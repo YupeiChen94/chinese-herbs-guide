@@ -1,0 +1,27 @@
+#!/bin/sh
+# Pre-commit: remove GPS/location metadata from staged photos, re-stage them,
+# and block the commit if any can't be cleaned. Enabled by `make setup`
+# (git config core.hooksPath .githooks). Bypass at your own risk: --no-verify.
+set -e
+ROOT=$(git rev-parse --show-toplevel)
+
+# Staged images (added/copied/modified), NUL-safe.
+FILES=$(git diff --cached --name-only --diff-filter=ACM -z |
+  tr '\0' '\n' | grep -iE '\.(jpe?g|png|heic|heif|webp|tiff?)$' || true)
+[ -z "$FILES" ] && exit 0
+
+PY="$ROOT/.venv/bin/python"
+[ -x "$PY" ] || PY=python3
+if ! "$PY" -c "import PIL, piexif" 2>/dev/null; then
+  echo "pre-commit: photos are staged but Pillow/piexif aren't installed." >&2
+  echo "            Run 'make setup' (or commit with --no-verify at your own risk)." >&2
+  exit 1
+fi
+
+echo "$FILES" | while IFS= read -r f; do printf '%s\0' "$ROOT/$f"; done |
+  xargs -0 "$PY" "$ROOT/strip_gps.py" --fix || {
+  echo "pre-commit: commit blocked; a staged photo still has location data." >&2
+  exit 1
+}
+# Re-stage anything that was cleaned so the commit gets the clean version.
+echo "$FILES" | while IFS= read -r f; do git add -- "$ROOT/$f"; done

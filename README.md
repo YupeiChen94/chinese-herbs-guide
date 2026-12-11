@@ -148,6 +148,16 @@ the new link from the recipe list.
 - `make serve` previews the pages on this Mac at http://localhost:8000/. Cozyla
   can't import from it: its importer runs on Cozyla's servers.
 
+## Photo privacy (GPS)
+
+Phone photos usually record where they were taken. A **pre-commit hook**
+(`.githooks/pre-commit`, enabled by `make setup`) removes GPS/location
+metadata from every photo you commit and re-stages the cleaned file. For JPEGs
+only the metadata is rewritten, so the picture is unchanged. HEIC/WebP files
+with location data are refused; convert them to JPEG or PNG first. The publish
+workflow also runs `strip_gps.py --check` and won't publish if any tracked
+photo still has location data. Run `make gps-check` to check by hand.
+
 ## Project layout
 
 ```
@@ -156,6 +166,7 @@ prep_sketch.py         photos/ + sketches.yaml → 1-bit line/stipple sketches
 herbs.yaml             herb data
 recipes.yaml           recipe data → build_recipes.py → site/
 dish_prompt.py         recipe → picture prompt (templates/dish_photo_prompt.txt.j2)
+strip_gps.py           find / remove GPS metadata in photos (pre-commit hook + CI)
 sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts
