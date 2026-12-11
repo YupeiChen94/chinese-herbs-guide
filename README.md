@@ -65,40 +65,48 @@ lists them all. Notes:
 - **`image`**: optional. If empty, the build uses `images/<id>.png` when that file exists. Otherwise it draws a placeholder.
 - Keep text short. Each field should be 1–3 lines on the page.
 
-## Making herb sketches (optional)
+## Making herb sketches
 
-Photograph the dried herb on plain white paper in soft daylight. Save each
-photo in `photos/` named after the herb's `id` (`.jpg`, `.png` or iPhone
-`.heic`), then convert them all and rebuild:
+Photograph each herb on a plain surface in soft daylight. Save the originals
+in `photos/` named after the herb's `id` (`.jpg`, `.png` or `.heic`, e.g.
+`photos/huang-qi.jpg`). **The photos are never edited.** All adjustments live
+in `sketches.yaml` (tracked in git) and are re-applied on every run:
 
-```bash
-photos/huang-qi.heic           # → line sketch (default)
-photos/gou-qi.stipple.jpg      # ".stipple" in the name → dotted style
-make sketches                  # converts everything in photos/, then rebuilds the PDF
+```yaml
+huang-qi:
+  crop: [0.15, 0.31, 0.97, 0.7]   # left, top, right, bottom (fractions of the photo)
+  rotate: -4                      # degrees; + counter-clockwise, − clockwise
+  strength: 1.5                   # ink amount 0.5 (light) – 2.0 (heavy)
+  mode: line                      # line | stipple
 ```
 
-To redo a single herb with different settings:
-
 ```bash
-.venv/bin/python prep_sketch.py photos/hong-zao.jpg hong-zao --mode stipple --strength 1.4
-make pdf
+make sketches                    # regenerate every images/<id>.png from photos/, then rebuild PDF
+make sketch ID=hong-zao          # one herb, plus a color preview in photos/previews/
+
+# Try a setting without saving it…
+.venv/bin/python prep_sketch.py hong-zao --strength 1.3
+# …then keep it (writes sketches.yaml):
+.venv/bin/python prep_sketch.py hong-zao --strength 1.3 --save
 ```
 
-The script crops to the subject, sizes it for the Visual ID box (414×375 px at
-300 dpi), and saves a 1-bit PNG. Use `--strength 0.5–2.0` to adjust ink
-density. Use `--no-crop` if background detection cuts off part of the herb.
-The `photos/` folder is git-ignored. Only the processed sketches in `images/`
-are committed.
+Other options: `--crop L T R B`, `--rotate DEG`, `--mode line|stipple`,
+`--cutoff 1.3` (if bits of table show up) or `0.7` (if pale parts of the herb
+go missing), and `--no-shadow` (keep gray areas that were removed as shadow).
+Leave a little plain background around the herb when cropping: the
+background color is sampled from the crop's edges.
 
 ## Project layout
 
 ```
 build_guide.py         YAML → HTML → PDF, with validation + one-page auto-fit
-prep_sketch.py         photo → 1-bit line/stipple sketch
+prep_sketch.py         photos/ + sketches.yaml → 1-bit line/stipple sketches
 herbs.yaml             your data (6 starter herbs)
+sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts
-images/                processed sketches (<id>.png)
+images/                generated sketches (<id>.png)
+photos/                original photos (git-ignored)
 ```
 
 > Traditional culinary reference only, not medical advice. If you take

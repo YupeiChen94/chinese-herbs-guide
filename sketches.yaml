@@ -1,0 +1,60 @@
+# =============================================================================
+#  Photo → sketch settings (read by prep_sketch.py / `make sketches`)
+# =============================================================================
+#  One entry per herb id. The original photo is photos/<id>.jpg|.png|.heic
+#  (or set `photo:`). The photo itself is never edited. These settings are
+#  re-applied every time, so sketches can always be regenerated from scratch.
+#
+#    crop:      [left, top, right, bottom] as fractions of the original photo
+#               (0 = left/top edge, 1 = right/bottom edge). Applied first.
+#    rotate:    degrees after cropping; + counter-clockwise, − clockwise.
+#    mode:      line (pencil outline) | stipple (dotted shading)
+#    strength:  ink amount, 0.5 (light) – 2.0 (heavy). Default 1.0.
+#    shadow:    true = try to drop soft gray shadows (default). false if the
+#               herb itself is gray and parts go missing.
+#    cutoff:    how different from the background a pixel must be to count as
+#               herb. Default 1.0. Raise (1.3) if bits of table show up in the
+#               sketch; lower (0.7) if pale parts of the herb go missing.
+#
+#  Crops work best with a little plain background around the herb on every
+#  side: the background color is sampled from the crop's edges.
+#
+#  Tip: try a value with  `python prep_sketch.py <id> --strength 1.3`,
+#  then add --save to write it here.
+# =============================================================================
+
+chen-pi:
+  crop: [0.21, 0, 0.74, 0.96]
+  mode: stipple
+
+dang-shen:
+  crop: [0.26, 0, 0.69, 0.94]
+  rotate: -85
+  strength: 1.5
+
+gou-qi:
+  crop: [0.38, 0.36, 0.69, 0.66]
+  mode: stipple
+
+hong-zao:
+  crop: [0.34, 0.25, 0.74, 0.63]
+  mode: stipple
+
+huai-shan:
+  crop: [0.21, 0.24, 0.89, 0.74]
+
+huang-qi:
+  crop: [0.15, 0.31, 0.97, 0.7]
+  rotate: -4
+  strength: 1.5
+
+lian-zi:
+  crop: [0.32, 0.34, 0.69, 0.65]
+  strength: 1.5
+
+sheng-jiang:
+  crop: [0.26, 0.12, 0.78, 0.82]
+
+yu-zhu:
+  crop: [0.31, 0.31, 0.7, 0.63]
+  strength: 2
