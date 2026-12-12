@@ -233,6 +233,10 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                         r"[\d½⅓⅔¼¾⅛]", it["text"]):
                     problems.append(f"{label}: \"{it['text']}\" is optional with a vague "
                                     f"amount; Cozyla dropped such lines. Give a number")
+                if re.match(r"(about\s+)?[\d–-]+\s*(g|kg|ml)\b", it["text"]):
+                    problems.append(f"{label}: \"{it['text']}\" starts with a metric "
+                                    f"amount; Cozyla converts it to odd ounces "
+                                    f"(15 g → \"529/1000 oz\"). Use cups/pieces")
                 if re.search(r"\([^)]*\d+\s*(tsp|tbsp|cup)", it["text"]):
                     problems.append(f"{label}: \"{it['text']}\" has a tsp/tbsp/cup amount "
                                     f"in parentheses; Cozyla may use it as the quantity")

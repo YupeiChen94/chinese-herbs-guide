@@ -718,13 +718,14 @@ recipes:
       - 10 oz jasmine rice, about a cup and a half, rinsed until the water runs mostly clear
       - 4 tsp neutral oil, 1 tbsp for the rice and 1 tsp for the pork
       - 1 tsp salt, ½ tsp for the rice and ½ tsp for the pork, plus more to taste
-      - 10 cups half water and half low-sodium chicken broth
+      - 5 cups water
+      - 5 cups low-sodium chicken broth
       - herb: sheng-jiang
         amount: 5 slices
         note: plus 1 tbsp finely shredded to garnish
       - herb: bai-he
-        amount: 15–20 g
-        note: soaked 20–30 min, soak water discarded
+        amount: ⅓ cup
+        note: about 15–20 g, soaked 20–30 min, soak water discarded
       - group: Pork
         items:
           - 1 lb pork loin or tenderloin, cut into thin strips
@@ -866,7 +867,8 @@ recipes:
         amount: 20–30
         note: green germ removed
       - herb: bai-he
-        amount: 20 g
+        amount: ⅓ cup
+        note: about 20 g
       - herb: hong-zao
         amount: 6
         note: pitted and halved
@@ -939,7 +941,8 @@ recipes:
         amount: 3 roots
         note: cut into 2-inch pieces
       - herb: yu-zhu
-        amount: 10–15 g
+        amount: 5–6 pieces
+        note: about 10–15 g
       - herb: huai-shan
         amount: 6–8 pieces
         note: soaked 20–30 min
