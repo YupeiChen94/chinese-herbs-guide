@@ -39,6 +39,13 @@ personal details in tracked files, commits, PRs or the published site.
   names, a name inside another ("scallion" / "scallion pancake") and even
   synonyms ("green onion" / "scallion pancake"). It also strips words it
   takes for adjectives ("chili crisp" → "chili", "red dates" → "dates").
+- Cozyla units: oz lb g kg · tsp Tbsp cup fl oz pt qt gal ml L · each can
+  jar packet cube pack box bag sack pouch bottle tub tray roll bundle sleeve
+  case carton · clove head bunch sprig stalk bulb loaf root pod cluster crown
+  ear · piece slice pinch dash handful drop stick scoop portion serving wedge
+  strip fillet sheet patty. Use these (or a bare count) after the amount, not
+  "small handful", "heaping tbsp", "round". On save Cozyla may also remap
+  names to its catalog (lily bulb → fennel!), so check saved recipes.
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings

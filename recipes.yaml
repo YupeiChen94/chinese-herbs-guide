@@ -317,7 +317,7 @@ recipes:
       - herb: ba-jiao
         amount: 2 whole
       - herb: chen-pi
-        amount: 1 small piece
+        amount: 1 piece
         note: rinsed (optional; cuts the richness)
       - 2 tbsp Shaoxing wine, plus 1 tbsp for blanching
       - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
@@ -391,7 +391,7 @@ recipes:
       - Pinch of white pepper
       - About 2 tbsp neutral oil, 1½ tbsp for the ginger scallion oil and 1 tsp for the salmon
       - 2 cups cooked rice
-      - 1 mug bone broth, chicken, pork or beef, about a cup and a half (or broth from this week's soup)
+      - 1 cup bone broth, chicken, pork or beef (or broth from this week's soup)
       - group: Ginger scallion oil
         items:
           - herb: sheng-jiang
@@ -597,7 +597,7 @@ recipes:
         amount: 6–8 pieces
       - 1 tbsp rock sugar or brown sugar, more to taste (the longan is sweet)
       - 1 cup frozen mini glutinous rice balls (xiao yuanxiao or sesame tangyuan), or skip them for a plain egg-drop soup
-      - 4–5 heaping tbsp tian jiuniang (sweet fermented rice, e.g. Havista), grains and liquid
+      - 5 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), grains and liquid
       - herb: gou-qi
         amount: 1 tbsp
       - 1–2 large eggs, lightly beaten
@@ -862,7 +862,8 @@ recipes:
     cook_minutes: 60
     ingredients:
       - herb: yin-er
-        amount: 1 small head (about 10 g)
+        amount: 1 head
+        note: small, about 10 g
       - herb: lian-zi
         amount: 20–30
         note: green germ removed
@@ -1058,7 +1059,7 @@ recipes:
     prep_minutes: 3
     cook_minutes: 7
     ingredients:
-      - 1 round dried laver seaweed (紫菜, about 5–8 g), torn into pieces
+      - 1 sheet dried laver seaweed (紫菜), torn into pieces
       - 7 oz soft or silken tofu, cut into small cubes
       - 2 large eggs, beaten
       - 3 cups low-sodium chicken broth (or water plus ½ tsp chicken bouillon powder)
@@ -1066,7 +1067,7 @@ recipes:
       - Pinch of salt and white pepper, to taste
       - 1 scallion, thinly sliced
       - A few drops toasted sesame oil
-      - 1 small handful fresh cilantro (optional)
+      - 1 handful fresh cilantro (optional)
     steps:
       - >-
         Bring the broth to a boil. Add the tofu and simmer 2 minutes.
