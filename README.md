@@ -148,6 +148,8 @@ the new link from the recipe list.
   `templates/dish_photo_prompt.txt.j2` (lighting, angle, 4:3, no text) with
   the recipe's `photo:` details in `recipes.yaml`. Paste it into the Gemini
   app, then save the result as `photos/dishes/<recipe-id>.jpg` (or `.png`).
+  `make dish-prompts` prints the prompts for every recipe still missing a
+  picture.
   The build uses that file automatically: resized, metadata (including GPS)
   stripped. Cozyla imports it as the recipe picture.
 - `make serve` previews the pages on this Mac at http://localhost:8000/. Cozyla

@@ -1,7 +1,7 @@
 # Chinese Culinary Herbs: Kindle PDF builder
 PY := .venv/bin/python
 
-.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt gps-check missing-photos urls clean
+.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt dish-prompts gps-check missing-photos urls clean
 
 setup:            ## create venv + install Python deps (+ Pango via Homebrew)
 	brew list pango >/dev/null 2>&1 || brew install pango
@@ -41,6 +41,10 @@ recipes:
 # Save the result as photos/dishes/<id>.jpg, e.g.  make dish-prompt ID=daikon-beef-rib-soup
 dish-prompt:
 	$(PY) dish_prompt.py $(ID)
+
+# Prompts for every recipe that has no dish picture yet.
+dish-prompts:
+	@$(PY) dish_prompt.py --missing
 
 # Every recipe's Cozyla import link (as published on GitHub Pages), flagging
 # any whose latest change isn't live yet.
