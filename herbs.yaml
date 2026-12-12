@@ -12,7 +12,8 @@
 #    alt_hanzi     optional alternate name(s), shown small beside the main one
 #    pinyin        with tone marks (Huáng Qí)
 #    english       common English name
-#    ingredient_name  name used in recipe ingredient lines ("red dates")
+#    ingredient_name  name used in recipe ingredient lines ("red jujubes"); pick
+#                     one that still makes sense after Cozyla strips adjectives
 #    part_used     badge text: Root, Rhizome, Berry, Fruit, Peel, Seed…
 #    image         optional path to a B&W sketch, e.g. images/huang-qi.png
 #                  (make one with prep_sketch.py). Leave empty for placeholder.
@@ -106,7 +107,7 @@ herbs:
     alt_hanzi: 大枣
     pinyin: Hóng Zǎo
     english: Red Dates / Jujube
-    ingredient_name: red dates
+    ingredient_name: red jujubes
     part_used: Fruit
     image: ""
     categories: [soups, braises, congee, tea, sweet]
@@ -209,7 +210,7 @@ herbs:
     alt_hanzi: 山药
     pinyin: Huái Shān
     english: Dried Chinese Yam
-    ingredient_name: dried Chinese yam
+    ingredient_name: huai shan (dried Chinese yam)
     part_used: Rhizome
     image: ""
     categories: [soups, braises, congee]
@@ -310,7 +311,7 @@ herbs:
     alt_hanzi: 新会陈皮
     pinyin: Chén Pí
     english: Aged Tangerine Peel
-    ingredient_name: dried tangerine peel
+    ingredient_name: chen pi (dried tangerine peel)
     part_used: Peel
     image: ""
     categories: [soups, braises, congee, tea, sweet]
