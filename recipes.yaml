@@ -163,7 +163,7 @@ recipes:
     name_zh: 溏心卤蛋配咸粥
     description: >-
       A high-protein Chinese breakfast: jammy soy-marinated eggs and softly
-      scrambled egg whites over a bowl of savory oat or rice porridge with
+      scrambled eggs over a bowl of savory oat or rice porridge with
       scallions. Marinate the eggs the night before.
     category: Breakfast
     cuisine: Chinese
@@ -171,8 +171,8 @@ recipes:
     prep_minutes: 10      # plus at least 4 hours (or overnight) for the eggs to marinate
     cook_minutes: 25
     ingredients:
-      - 3 large eggs, straight from the fridge
-      - ½ cup liquid egg whites (from a carton)
+      - 3 large eggs, straight from the fridge (for marinating)
+      - 2 large eggs, beaten with a pinch of salt (for scrambling)
       - 1 tsp neutral oil
       - group: Soy marinade
         items:
@@ -211,12 +211,12 @@ recipes:
         cooked rice in the liquid for 15–20 minutes, stirring often, until
         it breaks down. Season with salt and white pepper.
       - >-
-        Scramble the egg whites: heat the oil in a nonstick pan over
-        medium-low, add the whites and stir gently for 1–2 minutes until just
-        set and still soft.
+        Scramble the eggs: heat the oil in a nonstick pan over medium-low,
+        add the beaten eggs and stir gently for 1–2 minutes until just set
+        and still soft.
       - >-
-        Serve: spoon the porridge into a bowl, top with the egg whites and the
-        halved marinated eggs, and finish with sliced scallion, a spoonful of
+        Serve: spoon the porridge into a bowl, top with the scrambled eggs and
+        the halved marinated eggs, and finish with sliced scallion, a spoonful of
         the marinade and a few drops of sesame oil. Have the banana on the side.
     notes: >-
       Make a double batch of marinated eggs for the week; reuse the marinade
@@ -224,8 +224,8 @@ recipes:
     photo:
       vessel: a deep white ceramic bowl
       contents: >-
-        Creamy, savory oat porridge topped with a mound of soft white
-        scrambled egg whites and three halved soy-marinated eggs with amber-
+        Creamy, savory oat porridge topped with a mound of soft yellow
+        scrambled eggs and three halved soy-marinated eggs with amber-
         brown whites and glossy, jammy orange yolks, with a little dark soy
         marinade drizzled over.
       garnish: thinly sliced green scallion and a few drops of sesame oil
@@ -508,7 +508,7 @@ recipes:
     name: Scallion Egg Wrap with Chili Crisp
     name_zh: 葱花鸡蛋卷饼
     description: >-
-      A quick high-protein breakfast wrap: eggs and egg whites with scallion,
+      A quick high-protein breakfast wrap: eggs with scallion,
       pan-fried right onto a large flatbread, swiped with chili crisp and
       rolled up. Served with two pieces of fruit.
     category: Breakfast
@@ -517,8 +517,7 @@ recipes:
     prep_minutes: 5
     cook_minutes: 8
     ingredients:
-      - 3 large eggs
-      - ¼ cup liquid egg whites (from a carton)
+      - 4 large eggs
       - 2 scallions, thinly sliced
       - Pinch of salt and white pepper
       - 1 tsp neutral oil
@@ -527,7 +526,7 @@ recipes:
       - 2 pieces of fruit, such as a banana and an orange
     steps:
       - >-
-        Beat the eggs, egg whites, scallions, salt and white pepper together.
+        Beat the eggs, scallions, salt and white pepper together.
       - >-
         Heat the oil in a large nonstick pan over medium. Pour in the eggs and
         swirl to cover the pan in a thin, even layer.
