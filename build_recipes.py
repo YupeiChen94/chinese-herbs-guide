@@ -211,6 +211,10 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                                     f"\"{it['text']}\" (both read as \"{n}\"); combine "
                                     f"them into one line")
                 names.setdefault(n, it["text"])
+                if re.match(r"(about\s+)?[\d–-]*\d\.\d", it["text"], re.I):
+                    problems.append(f"{label}: \"{it['text']}\" starts with a mixed "
+                                    f"number; Cozyla shows 2.5 as \"21/2\". Use a whole "
+                                    f"number (round it, or switch unit: oz, fl oz)")
                 if nested_parens(it["text"]):
                     problems.append(f"{label}: nested parentheses in \"{it['text']}\" "
                                     f"(Cozyla imports a stray \")\"); reword it")
