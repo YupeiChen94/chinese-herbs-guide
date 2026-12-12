@@ -1011,8 +1011,8 @@ recipes:
     name: Seaweed, Tofu & Egg Drop Soup
     name_zh: 紫菜豆腐蛋花汤
     description: >-
-      A five-minute savory soup of dried laver seaweed, tiny dried shrimp,
-      soft tofu and egg ribbons. The quickest way to add a soup to any meal.
+      A five-minute savory soup of dried laver seaweed, soft tofu and egg
+      ribbons. The quickest way to add a soup to any meal.
     category: Soup
     cuisine: Chinese
     yield: 2 bowls
@@ -1020,36 +1020,34 @@ recipes:
     cook_minutes: 7
     ingredients:
       - 1 round dried laver seaweed (紫菜, about 5–8 g), torn into pieces
-      - 1 tbsp tiny dried shrimp (虾皮), rinsed
       - 7 oz soft or silken tofu, cut into small cubes
       - 2 large eggs, beaten
-      - 3 cups water or low-sodium chicken broth
-      - ½ tsp light soy sauce
+      - 3 cups low-sodium chicken broth (or water plus ½ tsp chicken bouillon powder)
+      - 1 tsp light soy sauce
       - Salt and white pepper, to taste
       - 1 scallion, thinly sliced
       - A few drops toasted sesame oil
       - Fresh cilantro (optional)
     steps:
       - >-
-        Bring the water or broth to a boil with the dried shrimp. Add the
-        tofu and simmer 2 minutes.
+        Bring the broth to a boil. Add the tofu and simmer 2 minutes.
       - >-
         Add the seaweed (it softens in seconds) and season with the soy
-        sauce, salt and white pepper. The dried shrimp are already salty, so
-        taste first.
+        sauce, salt and white pepper. Taste first if the broth is already
+        salted.
       - >-
         Turn the heat to low and drizzle in the beaten egg while stirring
         gently, so it sets into soft ribbons. Turn off the heat.
       - Finish with scallion, sesame oil and cilantro if using.
     notes: >-
-      Best fresh. Keep dried laver and dried shrimp sealed in the pantry so
-      this soup is always five minutes away.
+      Best fresh. Keep dried laver sealed in the pantry so this soup is
+      always five minutes away.
     photo:
       vessel: a white ceramic bowl
       contents: >-
         A clear, light golden broth with dark green-purple silky pieces of
-        laver seaweed, small white cubes of soft tofu, tiny pink dried
-        shrimp and soft yellow egg ribbons.
+        laver seaweed, small white cubes of soft tofu and soft yellow egg
+        ribbons.
       garnish: thinly sliced scallion and a few cilantro leaves
       sides: a white ceramic soup spoon
       steam: true
@@ -1122,19 +1120,19 @@ recipes:
       steam: true
 
   # ---------------------------------------------------------------------------
-  - id: shrimp-egg-fried-rice
-    name: Shrimp & Egg Fried Rice
-    name_zh: 虾仁蛋炒饭
+  - id: chicken-egg-fried-rice
+    name: Chicken & Egg Fried Rice
+    name_zh: 鸡丁蛋炒饭
     description: >-
-      Quick wok fried rice with juicy shrimp, egg, peas and carrots and
-      scallion. The best use for day-old rice.
+      Quick wok fried rice with juicy diced chicken thigh, egg, peas and
+      carrots and scallion. The best use for day-old rice.
     category: Main
     cuisine: Chinese
     yield: 1 serving
     prep_minutes: 10
-    cook_minutes: 10
+    cook_minutes: 12
     ingredients:
-      - 5 oz peeled and deveined shrimp
+      - 5 oz boneless, skinless chicken thigh, cut into ½-inch dice
       - 2 large eggs, beaten with a pinch of salt
       - 2½ cups cold cooked rice (day-old is best), grains broken up
       - ½ cup frozen peas and carrots
@@ -1147,17 +1145,21 @@ recipes:
       - 1 tbsp light soy sauce
       - ¼ tsp salt and a pinch of white pepper
       - A few drops toasted sesame oil
-      - group: Shrimp marinade
+      - group: Chicken marinade
         items:
-          - Pinch of salt and white pepper
+          - 1 tsp light soy sauce
+          - 1 tsp Shaoxing wine (optional)
           - ½ tsp cornstarch
+          - Pinch of white pepper
     steps:
       - >-
-        Marinate the shrimp: pat them dry and toss with the salt, white
-        pepper and cornstarch.
+        Marinate the chicken: toss the diced chicken with the soy sauce,
+        Shaoxing wine, cornstarch and white pepper. Let it sit while you
+        prep everything else.
       - >-
-        Cook the shrimp: heat 1 tsp oil in a wok over high heat. Sear the
-        shrimp 1 minute per side until just pink, then remove.
+        Cook the chicken: heat 1 tsp oil in a wok over high heat. Spread the
+        chicken out and sear 1 minute without moving, then stir-fry 2–3
+        minutes more until browned and cooked through (165°F). Remove.
       - >-
         Scramble the eggs: add 1 tsp oil, pour in the eggs and scramble into
         soft curds, about 30 seconds. Remove.
@@ -1168,17 +1170,18 @@ recipes:
         starts to toast.
       - >-
         Season and finish: drizzle the soy sauce around the edge of the wok,
-        add the salt and white pepper and toss. Return the shrimp and eggs,
+        add the salt and white pepper and toss. Return the chicken and eggs,
         add the scallion greens and sesame oil, and toss 30 seconds.
     notes: >-
       Freshly cooked rice turns mushy; if that's all you have, spread it on
-      a tray and refrigerate it uncovered for an hour first.
+      a tray and refrigerate it uncovered for an hour first. Leftover braised
+      beef or diced char siu also works in place of the chicken.
     photo:
       vessel: a shallow white bowl
       contents: >-
-        Golden, separate grains of fried rice with plump pink seared shrimp,
-        soft yellow egg pieces, bright green peas and small orange carrot
-        cubes.
+        Golden, separate grains of fried rice with browned, juicy diced
+        chicken, soft yellow egg pieces, bright green peas and small orange
+        carrot cubes.
       garnish: sliced green scallion
       sides: a white ceramic spoon
       steam: true
