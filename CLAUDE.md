@@ -21,8 +21,8 @@ personal details in tracked files, commits, PRs or the published site.
 - Cozyla's ingredient parser quirks (handled in build_recipes.py): nested
   parentheses leave a stray ")"; Cozyla displays any mixed amount ("2½",
   "2 1/2", even "2.5") as "21/2", so an ingredient line must START with a
-  whole number or a simple fraction (round, or use oz / fl oz); the build
-  fails otherwise. Mixed numbers later in the line are fine. Keep ingredient notes short and avoid
+  whole number or a simple fraction (prefer rounding to a whole cup/lb over
+  switching units); the build fails otherwise. Mixed numbers later in the line are fine. Keep ingredient notes short and avoid
   a long comma-filled "(…)" followed by another "(…)".
 - Cozyla also merges ingredient lines with the same base name (light + dark
   soy sauce → one "soy sauce"), keeping one amount. The build fails on such

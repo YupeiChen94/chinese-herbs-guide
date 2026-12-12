@@ -322,7 +322,7 @@ recipes:
       - 2 tbsp Shaoxing wine, plus 1 tbsp for blanching
       - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
       - 1 tbsp rock sugar or brown sugar
-      - 12 fl oz water, about a cup and a half
+      - 1 cup water
       - group: To serve (per serving)
         items:
           - 2 cups cooked rice
@@ -648,7 +648,7 @@ recipes:
     prep_minutes: 15
     cook_minutes: 80      # blanch + brown + 45–60 min simmer + reduce
     ingredients:
-      - 24 oz pork belly or pork spare ribs (1½ lb), cut into 1½-inch chunks
+      - 2 lb pork spare ribs or pork belly, cut into 1½-inch chunks
       - 1 tsp neutral oil
       - herb: sheng-jiang
         amount: 3 slices
@@ -929,7 +929,7 @@ recipes:
     prep_minutes: 25      # soak yam + blanch
     cook_minutes: 70      # come to pressure + 35 min + ~15 min release + finish
     ingredients:
-      - 40 oz bone-in chicken drumsticks and thighs (2½ lb), some skin removed
+      - 2 lb bone-in chicken drumsticks and thighs, some skin removed
       - ¾ lb chicken wings (flats and drumettes; optional, for a richer broth)
       - 2 ears corn, each cut into 3 pieces
       - 2 carrots, roll-cut into chunks
