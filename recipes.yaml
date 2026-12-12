@@ -116,7 +116,7 @@ recipes:
         browned bits.
       - >-
         Load the pot: add the galbi, remaining ginger, scallion segments,
-        astragalus, Chinese yam, red dates, star anise and chen pi, holding
+        astragalus, huai shan, jujubes, star anise and chen pi, holding
         back the daikon for now.
       - >-
         Salt early: pour in about 6 cups cold water, just enough to barely
@@ -132,8 +132,8 @@ recipes:
         soup).
       - >-
         Remove the spent aromatics: fish out the astragalus slices, star
-        anise, ginger coins, scallion segments, and chen pi. Keep the red
-        dates and Chinese yam; they're good to eat.
+        anise, ginger coins, scallion segments, and chen pi. Keep the
+        jujubes and huai shan; they're good to eat.
       - >-
         Finish: stir in the goji berries and let them steep 4–5 minutes to
         plump.
@@ -581,7 +581,7 @@ recipes:
     name_zh: 酒酿圆子蛋花汤
     description: >-
       The quintessential way to use tian jiuniang (sweet fermented rice):
-      a warming sweet soup with mini glutinous rice balls, red dates,
+      a warming sweet soup with mini glutinous rice balls, jujubes,
       longan, goji and silky egg ribbons. Perfect on a cold evening.
     category: Dessert
     cuisine: Chinese
@@ -605,7 +605,7 @@ recipes:
       - 1 pinch dried osmanthus flowers (桂花), if you have them
     steps:
       - >-
-        Bring the water, sliced red dates, longan and sugar to a boil, then
+        Bring the water, sliced jujubes, longan and sugar to a boil, then
         simmer 3 minutes so the longan plumps and sweetens the soup.
       - >-
         Add the frozen rice balls and cook until they float, plus about 1
@@ -789,7 +789,7 @@ recipes:
     name_zh: 八宝粥
     description: >-
       A sweet, warming porridge of glutinous rice, beans, lotus seeds, fox
-      nuts, red dates and longan, cooked in the pressure cooker. A dessert,
+      nuts, jujubes and longan, cooked in the pressure cooker. A dessert,
       a breakfast, or a carb-rich snack before a long workout.
     category: Dessert
     cuisine: Chinese
@@ -822,7 +822,7 @@ recipes:
         Rinse the glutinous and black rice. Drain everything.
       - >-
         Pressure cook: put the rice, beans, peanuts, lotus seeds, fox nuts and
-        red dates in the pressure cooker with the 10 cups water.
+        jujubes in the pressure cooker with the 10 cups water.
       - >-
         Cook on High Pressure (or Porridge) for 25 minutes, then let the
         pressure release naturally, at least 20 minutes.
@@ -852,7 +852,7 @@ recipes:
     name_zh: 银耳莲子百合糖水
     description: >-
       A light, silky Cantonese sweet soup (tong sui) of snow fungus, lotus
-      seeds, lily bulb, red dates and goji, sweetened with rock sugar. Good
+      seeds, lily bulb, jujubes and goji, sweetened with rock sugar. Good
       warm or chilled.
     category: Dessert
     cuisine: Cantonese
@@ -887,7 +887,7 @@ recipes:
         tear the fungus into small pieces. Smaller pieces make a silkier
         soup.
       - >-
-        Simmer: bring the water, snow fungus, lotus seeds and red dates to a
+        Simmer: bring the water, snow fungus, lotus seeds and jujubes to a
         boil, then cover and simmer on low 45–60 minutes, until the lotus
         seeds are soft and the liquid turns slightly thick and silky.
       - >-
@@ -919,7 +919,7 @@ recipes:
     name_zh: 党参玉竹鸡汤
     description: >-
       A nourishing pressure-cooker chicken soup with codonopsis, Solomon's
-      seal, Chinese yam, red dates, corn and carrot. Chicken wings give the
+      seal, huai shan, jujubes, corn and carrot. Chicken wings give the
       broth extra body.
     category: Soup
     cuisine: Chinese
@@ -960,7 +960,7 @@ recipes:
         well.
       - >-
         Load: put the chicken, wings, corn, carrots, remaining ginger,
-        scallions, codonopsis, Solomon's seal, Chinese yam and red dates in
+        scallions, codonopsis, Solomon's seal, huai shan and jujubes in
         the pressure cooker. Add the cold water and 1 tsp salt.
       - >-
         Pressure cook: seal and cook on High Pressure for 35 minutes. Let the
