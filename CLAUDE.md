@@ -15,7 +15,8 @@ personal details in tracked files, commits, PRs or the published site.
 - Cozyla imports only title, picture, ingredients (from the visible page) and
   steps (from JSON-LD); notes and herb cautions travel as extra final steps.
   It caches each URL: give the user the `?v=` import link printed by
-  `make recipes` / shown on the recipe list after every change.
+  `make urls` (matches the live site; flags links not deployed yet) after
+  every change.
 - After pushing, wait for the Pages run and confirm the live page updated.
 
 ## Photos

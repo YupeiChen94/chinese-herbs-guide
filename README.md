@@ -173,6 +173,7 @@ recipes.yaml           recipe data → build_recipes.py → site/
 dish_prompt.py         recipe → picture prompt (templates/dish_photo_prompt.txt.j2)
 strip_gps.py           find / remove GPS metadata in photos (pre-commit hook + CI)
 missing_photos.py      `make missing-photos`: herbs/recipes still needing pictures
+list_recipe_urls.py    `make urls`: every Cozyla import link, flags ones not live yet
 sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts
