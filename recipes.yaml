@@ -162,19 +162,17 @@ recipes:
     name: Soy-Marinated Eggs & Savory Congee or Oats
     name_zh: 溏心卤蛋配咸粥
     description: >-
-      A high-protein Chinese breakfast: jammy soy-marinated eggs and softly
-      scrambled eggs over a bowl of savory oat or rice porridge with
-      scallions. Marinate the eggs the night before.
+      A high-protein Chinese breakfast: jammy soy-marinated eggs over a bowl
+      of savory oats cooked in soy milk (or rice porridge with a glass of
+      soy milk), with scallions. Marinate the eggs the night before.
     category: Breakfast
     cuisine: Chinese
     yield: 1 serving
     prep_minutes: 10      # plus at least 4 hours (or overnight) for the eggs to marinate
-    cook_minutes: 25
+    cook_minutes: 20
     ingredients:
-      - 3 large eggs, straight from the fridge (for marinating)
-      - 2 large eggs, beaten with a pinch of salt (for scrambling)
-      - 1 tsp neutral oil
-      - group: Soy marinade
+      - 2 large eggs, straight from the fridge (make 4–6 at a time for the week)
+      - group: Soy marinade (enough for up to 6 eggs)
         items:
           - 3 tbsp light soy sauce
           - 1 tbsp dark soy sauce
@@ -187,8 +185,9 @@ recipes:
       - group: Porridge
         items:
           - 1 cup rolled oats, or 1½ cups cooked rice for rice porridge
-          - 2 cups water or low-sodium chicken broth (2½ cups for rice)
+          - 2 cups unsweetened soy milk for oats (for rice porridge, 2½ cups water or broth, plus 1½ cups soy milk to drink)
           - Pinch of salt and white pepper
+          - ½ tsp light soy sauce
           - 1 scallion, thinly sliced
           - A few drops toasted sesame oil
       - 1 banana, on the side
@@ -206,28 +205,26 @@ recipes:
         marinade so they're covered. Refrigerate at least 4 hours or
         overnight. They keep 3–4 days in the fridge.
       - >-
-        Cook the porridge: oats with the water or broth over medium heat for
-        5–6 minutes, stirring, until creamy. For rice porridge, simmer the
-        cooked rice in the liquid for 15–20 minutes, stirring often, until
-        it breaks down. Season with salt and white pepper.
+        Cook the porridge: simmer the oats in the soy milk over medium-low
+        heat for 5–6 minutes, stirring often so it doesn't catch, until
+        creamy. For rice porridge, simmer the cooked rice in the water or
+        broth for 15–20 minutes, stirring often, until it breaks down.
+        Season with the salt, white pepper and soy sauce.
       - >-
-        Scramble the eggs: heat the oil in a nonstick pan over medium-low,
-        add the beaten eggs and stir gently for 1–2 minutes until just set
-        and still soft.
-      - >-
-        Serve: spoon the porridge into a bowl, top with the scrambled eggs and
-        the halved marinated eggs, and finish with sliced scallion, a spoonful of
-        the marinade and a few drops of sesame oil. Have the banana on the side.
+        Serve: spoon the porridge into a bowl, top with the halved marinated
+        eggs, and finish with sliced scallion, a spoonful of the marinade and
+        a few drops of sesame oil. Have the banana on the side (and the glass
+        of soy milk, for rice porridge).
     notes: >-
-      Make a double batch of marinated eggs for the week; reuse the marinade
-      once within a few days by bringing it back to a boil and cooling it.
+      Savory soy milk is a classic Chinese breakfast; use unsweetened soy
+      milk so the porridge stays savory. Reuse the marinade once within a few
+      days by bringing it back to a boil and cooling it.
     photo:
       vessel: a deep white ceramic bowl
       contents: >-
-        Creamy, savory oat porridge topped with a mound of soft yellow
-        scrambled eggs and three halved soy-marinated eggs with amber-
-        brown whites and glossy, jammy orange yolks, with a little dark soy
-        marinade drizzled over.
+        Creamy, savory oat porridge topped with two soy-marinated eggs, halved,
+        with amber-brown whites and glossy, jammy orange yolks, and a little
+        dark soy marinade drizzled over.
       garnish: thinly sliced green scallion and a few drops of sesame oil
       sides: a white ceramic soup spoon, a small dish of extra marinade, and a ripe banana
       steam: true
@@ -505,19 +502,21 @@ recipes:
 
   # ---------------------------------------------------------------------------
   - id: scallion-egg-wrap
-    name: Scallion Egg Wrap with Chili Crisp
-    name_zh: 葱花鸡蛋卷饼
+    name: Pork & Scallion Egg Wrap with Chili Crisp
+    name_zh: 肉末葱花鸡蛋卷饼
     description: >-
-      A quick high-protein breakfast wrap: eggs with scallion,
-      pan-fried right onto a large flatbread, swiped with chili crisp and
-      rolled up. Served with two pieces of fruit.
+      A quick high-protein breakfast wrap: savory ground pork and scallion
+      set in egg, pan-fried right onto a large flatbread, swiped with chili
+      crisp and rolled up. Served with two pieces of fruit.
     category: Breakfast
     cuisine: Chinese
     yield: 1 serving
     prep_minutes: 5
-    cook_minutes: 8
+    cook_minutes: 10
     ingredients:
-      - 4 large eggs
+      - 3 oz lean ground pork
+      - ½ tsp light soy sauce
+      - 2 large eggs
       - 2 scallions, thinly sliced
       - Pinch of salt and white pepper
       - 1 tsp neutral oil
@@ -526,10 +525,16 @@ recipes:
       - 2 pieces of fruit, such as a banana and an orange
     steps:
       - >-
-        Beat the eggs, scallions, salt and white pepper together.
+        Brown the pork: heat the oil in a large nonstick pan over
+        medium-high. Add the pork and cook 2–3 minutes, breaking it into
+        small crumbles, until browned. Stir in the soy sauce and a pinch of
+        white pepper.
       - >-
-        Heat the oil in a large nonstick pan over medium. Pour in the eggs and
-        swirl to cover the pan in a thin, even layer.
+        Beat the eggs with the scallions and a pinch of salt and white
+        pepper.
+      - >-
+        Turn the heat to medium. Spread the pork evenly over the pan, pour
+        the eggs over it and swirl to cover the pan in a thin, even layer.
       - >-
         When the eggs are mostly set but still a little wet on top (about 1
         minute), press the tortilla or pancake on top so it sticks to the egg.
@@ -540,15 +545,16 @@ recipes:
         Slide it onto a board egg side up, spread the chili crisp over the egg,
         roll it up tightly and cut in half. Serve with the fruit.
     notes: >-
-      Add a slice of cheese, lettuce or leftover stir-fry before rolling for
-      variety. Tortillas larger than your pan can be folded over the egg.
+      Brown a larger batch of the pork (with the soy sauce) and keep it in
+      the fridge up to 4 days, so the wrap takes 5 minutes on a weekday.
+      Tortillas larger than your pan can be folded over the egg.
     photo:
       vessel: a white plate
       contents: >-
         A large rolled egg wrap cut in half on the diagonal to show the
         layers: a golden toasted flatbread wrapped around a thin layer of
-        fluffy scrambled egg flecked with green scallion and streaked with
-        red chili crisp.
+        egg studded with browned crumbles of ground pork, flecked with green
+        scallion and streaked with red chili crisp.
       garnish: a small spoonful of chili crisp on the plate
       sides: a banana, a fresh whole orange, and a small dish of extra chili crisp
       steam: false
@@ -740,7 +746,7 @@ recipes:
       Keeps 4 days in the fridge; store the eggs separately and add them
       cold or at room temperature so the yolks stay jammy. Congee thickens
       as it cools: loosen each portion with a splash of water when
-      reheating. Use 2 eggs per bowl for more protein.
+      reheating.
     photo:
       vessel: a deep white ceramic bowl
       contents: >-
