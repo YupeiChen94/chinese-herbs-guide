@@ -376,11 +376,11 @@ recipes:
 
   # ---------------------------------------------------------------------------
   - id: ginger-scallion-salmon-bone-broth
-    name: Ginger Scallion Salmon with Rice & Bone Broth
-    name_zh: 姜葱三文鱼配骨汤
+    name: Ginger Scallion Salmon with Rice
+    name_zh: 姜葱三文鱼饭
     description: >-
       Crispy-skinned pan-seared salmon topped with sizzling ginger scallion
-      oil, served with rice and a mug of rich pork or beef bone broth.
+      oil, served over rice with a mug of this week's soup alongside.
     category: Main
     cuisine: Chinese
     yield: 1 serving
@@ -391,7 +391,6 @@ recipes:
       - Salt and white pepper
       - 1 tsp neutral oil
       - 2 cups cooked rice
-      - 1 cup bone broth, chicken, pork or beef (or broth from this week's soup)
       - group: Ginger scallion oil
         items:
           - herb: sheng-jiang
@@ -419,11 +418,8 @@ recipes:
         Flip and cook 1–2 minutes more, until the center just flakes (125°F
         for medium; 145°F is the USDA guideline).
       - >-
-        Heat the broth until steaming and season with a pinch of salt and
-        white pepper; add a little scallion if you like.
-      - >-
         Serve the salmon over the rice, spoon the ginger scallion oil on top,
-        and serve the broth in a mug alongside.
+        and have a mug of this week's soup alongside.
     notes: >-
       The ginger scallion oil keeps 1 week in the fridge and is great on
       rice, noodles and eggs, so make a larger batch.
@@ -435,7 +431,7 @@ recipes:
         ginger scallion oil glistening on top.
       garnish: extra chopped scallion
       sides: >-
-        a ceramic mug of clear, golden pork bone broth with a few scallion
+        a ceramic mug of clear, golden soup with a few scallion
         rings floating, and wooden chopsticks
       steam: true
 
