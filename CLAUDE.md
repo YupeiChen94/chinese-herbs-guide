@@ -28,6 +28,9 @@ personal details in tracked files, commits, PRs or the published site.
   soy sauce → one "soy sauce"), keeping one amount. The build fails on such
   pairs: combine them into one line ("4 tbsp soy sauce, 3 light and 1 dark")
   and put per-step amounts in the steps.
+- Cozyla splits a long step (past ~240 chars) into one step per sentence.
+  Each step must be one sentence or ≤200 chars (STEP_LIMIT; the build fails
+  otherwise). Generated Note / Herb note steps are split automatically.
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings

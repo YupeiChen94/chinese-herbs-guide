@@ -218,6 +218,13 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                 if nested_parens(it["text"]):
                     problems.append(f"{label}: nested parentheses in \"{it['text']}\" "
                                     f"(Cozyla imports a stray \")\"); reword it")
+        for n, st in enumerate(r.get("steps") or [], 1):
+            st = " ".join(str(st).split())
+            if too_long_step(st):
+                problems.append(f"{label}: step {n} is {len(st)} characters with "
+                                f"{len(sentences(st))} sentences; Cozyla will split it "
+                                f"mid-thought. Make it one sentence or ≤{STEP_LIMIT} "
+                                f"characters (split it into separate steps)")
         img = find_dish_photo(r)
         if img and not img.startswith(("http://", "https://")) and not (ROOT / img).is_file():
             problems.append(f"{label}: image not found: {img}")
@@ -266,21 +273,44 @@ def recipe_jsonld(r: dict, page_url: str | None, image_url: str | None) -> str:
     return json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
+# Cozyla splits a long step (somewhere past ~240 characters) into one step per
+# sentence, which strands half-sentences like "Let it cool completely." Keep
+# every step either one sentence or at most this long.
+STEP_LIMIT = 200
+
+
+def sentences(text: str) -> list[str]:
+    return [t for t in re.split(r"(?<=[.!?])\s+", text.strip()) if t]
+
+
+def too_long_step(text: str) -> bool:
+    return len(text) > STEP_LIMIT and len(sentences(text)) > 1
+
+
+def packed(prefix: str, text: str) -> list[str]:
+    """`prefix + text` as one or more steps, split at sentence ends so each
+    stays within STEP_LIMIT (a single long sentence is left whole)."""
+    chunks: list[str] = []
+    for sent in sentences(text):
+        if chunks and len(chunks[-1]) + 1 + len(sent) <= STEP_LIMIT:
+            chunks[-1] += " " + sent
+        else:
+            chunks.append(prefix + sent)
+    return chunks
+
+
 def importer_steps(r: dict) -> list[str]:
     """Steps as sent to importers. Cozyla imports only the title, picture,
-    ingredients and steps, so notes and herb cautions ride along as two
-    extra final steps (the web page shows them in their own sections)."""
-    steps = [str(s).strip() for s in r["steps"]]
+    ingredients and steps, so notes and herb cautions ride along as extra
+    final steps (the web page shows them in their own sections)."""
+    steps = [" ".join(str(s).split()) for s in r["steps"]]
     if r.get("notes"):
-        steps.append("Notes: " + str(r["notes"]).strip())
-    if r.get("herb_info"):
-        parts = []
-        for h in r["herb_info"]:
-            caution = h["health"].get("caution_short") or h["health"]["avoid_when"]
-            parts.append(f"{h['hanzi']} {h.get('ingredient_name') or h['english']}: "
-                         f"{caution.strip()}")
+        steps += packed("Note: ", " ".join(str(r["notes"]).split()))
+    for h in r.get("herb_info") or []:
+        caution = h["health"].get("caution_short") or h["health"]["avoid_when"]
         # No link: Cozyla shows URLs as plain, unclickable text.
-        steps.append("Herb notes: " + " • ".join(parts))
+        steps += packed(f"Herb note, {h['hanzi']} {h.get('ingredient_name') or h['english']}: ",
+                        " ".join(caution.split()))
     return steps
 
 
