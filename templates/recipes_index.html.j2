@@ -12,8 +12,13 @@
   <p class="desc">To add a recipe to Cozyla, copy its import link into
     Meals → Import Recipe. After a recipe changes, its link changes too: delete
     the old copy in Cozyla and import the new link.</p>
+  {% set order = ["Breakfast", "Main", "Soup", "Dessert"] %}
+  {% set cats = order | select("in", recipes | map(attribute="category") | list) | list
+       + (recipes | map(attribute="category") | unique | reject("in", order) | list) %}
+  {% for cat in cats %}
+  <h2>{{ cat }}{% if not cat.endswith("s") %}s{% endif %}</h2>
   <ul class="index">
-    {% for r in recipes %}
+    {% for r in recipes if r.category == cat %}
     <li>
       <a href="recipes/{{ r.id }}.html">{{ r.name }}</a>
       {% if r.name_zh %}<span class="zh">{{ r.name_zh }}</span>{% endif %}
@@ -22,6 +27,7 @@
     </li>
     {% endfor %}
   </ul>
+  {% endfor %}
   <p class="disclaimer">Updated {{ updated }}</p>
 </main>
 </body>

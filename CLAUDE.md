@@ -4,7 +4,8 @@
 If `private/nutrition-profile.md` exists, read it before designing or
 changing recipes, portions, grocery lists or batch-prep plans: it has the
 user's training schedule and daily protein/carb/hydration targets. It is
-git-ignored on purpose. **This repo is public:** never commit it, quote its
+git-ignored on purpose. The current week plan (grid, prep sessions, grocery
+list) is `private/meal-plan-week.md`; keep it in sync when recipes change. **This repo is public:** never commit it, quote its
 personal details in tracked files, commits, PRs or the published site.
 
 ## Recipes (recipes.yaml → GitHub Pages → Cozyla)

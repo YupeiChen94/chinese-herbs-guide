@@ -677,3 +677,508 @@ recipes:
       sides: wooden chopsticks
       steam: true
       exclude: no star anise or ginger slices visible
+
+  # ---------------------------------------------------------------------------
+  - id: century-egg-pork-congee
+    name: Century Egg & Pork Congee
+    name_zh: 皮蛋瘦肉粥
+    description: >-
+      The Cantonese breakfast classic, batch-cooked in the pressure cooker:
+      silky rice porridge with velvety pork and creamy century egg. One pot
+      covers four breakfasts.
+    category: Breakfast
+    cuisine: Cantonese
+    yield: 4 servings
+    prep_minutes: 15      # plus 15 min for the pork to marinate
+    cook_minutes: 55      # come to pressure + 20 min + natural release + finish
+    ingredients:
+      - 1½ cups jasmine rice, rinsed until the water runs mostly clear
+      - 1 tbsp neutral oil, plus ½ tsp salt (for the rice)
+      - 10 cups water, or half water and half low-sodium chicken broth
+      - herb: sheng-jiang
+        amount: 4 slices
+        note: plus 1 tbsp finely shredded to garnish
+      - 4 century eggs (皮蛋), peeled and chopped
+      - group: Pork
+        items:
+          - 1 lb pork loin or tenderloin, cut into thin strips
+          - ½ tsp salt
+          - 1 tsp cornstarch
+          - ¼ tsp white pepper
+          - 1 tsp neutral oil
+      - group: To finish
+        items:
+          - Salt and white pepper, to taste
+          - 2 scallions, thinly sliced
+          - Fresh cilantro, chopped
+          - Toasted sesame oil, a few drops per bowl
+          - Fried shallots (optional)
+      - 1 banana per serving, on the side
+    steps:
+      - >-
+        Marinate the pork: toss the pork strips with the salt, cornstarch and
+        white pepper, then the oil. Refrigerate while the rice cooks (at
+        least 15 minutes).
+      - >-
+        Start the congee: put the rinsed rice in the pressure cooker and
+        stir in the 1 tbsp oil and ½ tsp salt (this helps the grains break
+        down). Add the water, the ginger slices and half the chopped century
+        eggs.
+      - >-
+        Pressure cook: seal and cook on High Pressure (or Porridge) for 20
+        minutes. Let the pressure release naturally, at least 20 minutes;
+        quick release will spray porridge out of the valve.
+      - >-
+        Cook the pork: open the lid, set to Sauté and stir well until silky.
+        Add the pork a few strips at a time, stirring so they separate, and
+        simmer 3–4 minutes until just cooked through. Stir in the rest of
+        the century eggs and remove the ginger slices.
+      - >-
+        Season with salt and white pepper. Serve topped with scallion,
+        cilantro, shredded ginger, a few drops of sesame oil and fried
+        shallots if using, with a banana on the side.
+    notes: >-
+      Keeps 4 days in the fridge. Congee thickens as it cools: loosen each
+      portion with a splash of water when reheating. For more protein, add
+      a soy-marinated egg to the bowl.
+    photo:
+      vessel: a deep white ceramic bowl
+      contents: >-
+        Thick, silky white rice congee with tender strips of pale pork and
+        wedges of century egg with translucent dark amber whites and dark
+        green-gray creamy yolks.
+      garnish: >-
+        thinly sliced green scallion, cilantro leaves, fine shreds of ginger
+        and crispy fried shallots
+      sides: a white ceramic soup spoon and a ripe banana
+      steam: true
+
+  # ---------------------------------------------------------------------------
+  - id: sweet-eight-treasure-congee
+    name: Sweet Eight-Treasure Rice Porridge
+    name_zh: 八宝粥
+    description: >-
+      A sweet, warming porridge of glutinous rice, beans, lotus seeds, fox
+      nuts, red dates and longan, cooked in the pressure cooker. A dessert,
+      a breakfast, or a carb-rich snack before a long workout.
+    category: Dessert
+    cuisine: Chinese
+    yield: 6 servings
+    prep_minutes: 15      # plus soaking overnight (or at least 2 hours)
+    cook_minutes: 60      # come to pressure + 25 min + natural release + finish
+    ingredients:
+      - ½ cup glutinous (sweet) rice
+      - ¼ cup black rice, or more glutinous rice
+      - ¼ cup dried red (adzuki) beans
+      - ¼ cup raw peanuts
+      - herb: lian-zi
+        amount: 20–30
+        note: green germ removed
+      - herb: qian-shi
+        amount: 2 tbsp (about 20 g)
+      - herb: hong-zao
+        amount: 8
+        note: pitted and halved
+      - herb: gui-yuan
+        amount: 10–12 pieces
+      - herb: gou-qi
+        amount: 1 tbsp
+      - 10 cups water
+      - 3–4 tbsp rock sugar or brown sugar, to taste
+    steps:
+      - >-
+        Soak: the night before (or at least 2 hours), soak the red beans,
+        peanuts, lotus seeds and fox nuts together in plenty of water.
+        Rinse the glutinous and black rice. Drain everything.
+      - >-
+        Pressure cook: put the rice, beans, peanuts, lotus seeds, fox nuts
+        and red dates in the pressure cooker with the 10 cups water. Seal and
+        cook on High Pressure (or Porridge) for 25 minutes. Let the pressure
+        release naturally, at least 20 minutes.
+      - >-
+        Finish: set to Sauté, add the longan and the rock sugar, and simmer
+        15 minutes, stirring often so it doesn't catch on the bottom, until
+        thick and creamy. Stir in the goji berries for the last 3 minutes.
+      - Serve warm, or chilled on a hot day.
+    notes: >-
+      Keeps 4 days in the fridge and thickens as it cools; loosen with a
+      little hot water. As a pre-workout snack, have a small bowl 45–60
+      minutes before training. It is low in protein on its own, so pair it
+      with eggs when it's breakfast.
+    photo:
+      vessel: a small dark ceramic bowl
+      contents: >-
+        Thick, creamy purple-tinged sweet rice porridge with visible whole
+        adzuki beans, pale lotus seeds, peanuts, round fox nuts, plump red
+        jujube dates and soft brown longan.
+      garnish: a few bright orange-red goji berries on top
+      sides: a white ceramic spoon
+      steam: true
+
+  # ---------------------------------------------------------------------------
+  - id: snow-fungus-lotus-seed-soup
+    name: Snow Fungus, Lotus Seed & Lily Bulb Sweet Soup
+    name_zh: 银耳莲子百合糖水
+    description: >-
+      A light, silky Cantonese sweet soup (tong sui) of snow fungus, lotus
+      seeds, lily bulb, red dates and goji, sweetened with rock sugar. Good
+      warm or chilled.
+    category: Dessert
+    cuisine: Cantonese
+    yield: 4 bowls
+    prep_minutes: 15      # plus 1–2 hours soaking
+    cook_minutes: 60
+    ingredients:
+      - herb: yin-er
+        amount: 1 small head (about 10 g)
+      - herb: lian-zi
+        amount: 20–30
+        note: green germ removed
+      - herb: bai-he
+        amount: 20 g
+      - herb: hong-zao
+        amount: 6
+        note: pitted and halved
+      - herb: gou-qi
+        amount: 1 tbsp
+      - 8 cups water
+      - 3–4 tbsp rock sugar, to taste
+    steps:
+      - >-
+        Soak: soak the snow fungus and lotus seeds in cool water for 1–2
+        hours (no longer at room temperature; soak in the fridge if you need
+        more time). Soak the lily bulb separately for 20–30 minutes, then
+        discard its soak water.
+      - >-
+        Prepare the fungus: cut off and discard the hard yellow base, then
+        tear the fungus into small pieces. Smaller pieces make a silkier
+        soup.
+      - >-
+        Simmer: bring the water, snow fungus, lotus seeds and red dates to a
+        boil, then cover and simmer on low for 45–60 minutes, until the
+        lotus seeds are soft and the liquid turns slightly thick and silky.
+        Add the lily bulb for the last 30 minutes. (Pressure cooker: cook
+        everything on High Pressure 20 minutes, then release naturally.)
+      - >-
+        Sweeten: stir in the rock sugar until dissolved, then add the goji
+        berries and simmer 3–5 minutes more.
+      - Serve warm, or refrigerate and serve chilled.
+    notes: >-
+      Cook the snow fungus on the same day you soak it, and throw it out if
+      it smells sour or feels slimy. The finished soup keeps 3 days in the
+      fridge.
+    photo:
+      vessel: a small white porcelain bowl
+      contents: >-
+        A clear, slightly thick and glossy sweet soup with soft, frilly,
+        translucent pieces of white snow fungus, pale round lotus seeds,
+        ivory lily bulb petals and two red jujube dates.
+      garnish: a few bright orange-red goji berries floating on top
+      sides: a white ceramic spoon
+      steam: false
+
+  # ---------------------------------------------------------------------------
+  - id: codonopsis-chicken-soup
+    name: Codonopsis & Solomon's Seal Chicken Soup
+    name_zh: 党参玉竹鸡汤
+    description: >-
+      A nourishing pressure-cooker chicken soup with codonopsis, Solomon's
+      seal, Chinese yam, red dates, corn and carrot. Chicken feet make the
+      broth rich in gelatin.
+    category: Soup
+    cuisine: Chinese
+    yield: 6 bowls
+    prep_minutes: 25      # soak yam + blanch
+    cook_minutes: 70      # come to pressure + 35 min + ~15 min release + finish
+    ingredients:
+      - 2.5 lb bone-in chicken drumsticks and thighs, some skin removed
+      - ¾ lb chicken feet, nails trimmed (optional, for a gelatin-rich broth)
+      - 2 ears corn, each cut into 3 pieces
+      - 2 carrots, roll-cut into chunks
+      - herb: sheng-jiang
+        amount: 5 slices
+        note: plus 2 more for blanching
+      - 2 scallions, cut into 2-inch pieces
+      - herb: dang-shen
+        amount: 3 roots
+        note: cut into 2-inch pieces
+      - herb: yu-zhu
+        amount: 10–15 g
+      - herb: huai-shan
+        amount: 6–8 pieces
+        note: soaked 20–30 min
+      - herb: hong-zao
+        amount: 6
+        note: scored with a knife
+      - herb: gou-qi
+        amount: 1 tbsp
+      - 1 tbsp Shaoxing wine, for blanching
+      - 8 cups cold water (no higher than the cooker's max line)
+      - 1½–2 tsp kosher salt, to taste
+      - ¼ tsp white pepper
+    steps:
+      - >-
+        Blanch: put the chicken and chicken feet in a pot (or the pressure
+        cooker on Sauté), cover with cold water, and add 2 ginger slices and
+        the Shaoxing wine. Boil 3–4 minutes until the foam rises. Drain and
+        rinse well.
+      - >-
+        Load: put the chicken, feet, corn, carrots, remaining ginger,
+        scallions, codonopsis, Solomon's seal, Chinese yam and red dates in
+        the pressure cooker. Add the cold water and 1 tsp salt.
+      - >-
+        Pressure cook: seal and cook on High Pressure for 35 minutes. Let the
+        pressure release naturally for about 15 minutes, then release the
+        rest.
+      - >-
+        Finish: remove the ginger and scallion pieces (and the Solomon's seal
+        if you don't like its texture). Skim off excess fat. Stir in the goji
+        berries and simmer 4–5 minutes on Sauté. Season with the remaining
+        salt and white pepper.
+      - >-
+        Serve each bowl with a piece of chicken, corn, carrot, yam and a red
+        date.
+    notes: >-
+      Keeps 4 days in the fridge or 3 months frozen. Once chilled, lift off
+      the fat cap; a firmly jellied broth means plenty of gelatin. A mug of
+      the broth also goes with the Ginger Scallion Salmon.
+    photo:
+      vessel: a wide white ceramic bowl
+      contents: >-
+        Clear golden chicken broth with a tender bone-in chicken drumstick,
+        a round of yellow corn on the cob, orange carrot chunks, soft white
+        slices of Chinese yam, a red jujube date and a pale, chewy piece of
+        codonopsis root.
+      garnish: a few bright goji berries and a little sliced scallion
+      sides: a white ceramic soup spoon and wooden chopsticks
+      steam: true
+      exclude: no chicken feet visible
+
+  # ---------------------------------------------------------------------------
+  - id: tomato-egg-drop-soup
+    name: Tomato Egg Drop Soup
+    name_zh: 番茄蛋花汤
+    description: >-
+      A ten-minute home-style soup: tomatoes cooked down until juicy, then
+      silky egg ribbons. Tangy, light and good next to any rice dish.
+    category: Soup
+    cuisine: Chinese
+    yield: 2 bowls
+    prep_minutes: 5
+    cook_minutes: 10
+    ingredients:
+      - 2 medium ripe tomatoes, cut into small wedges
+      - 2 large eggs, beaten
+      - 1 tsp neutral oil
+      - 3 cups water or low-sodium chicken broth
+      - ½ tsp salt, to taste
+      - ¼ tsp sugar
+      - Pinch of white pepper
+      - 1 tbsp cornstarch mixed with 2 tbsp cold water
+      - 1 scallion, thinly sliced
+      - A few drops toasted sesame oil
+    steps:
+      - >-
+        Cook the tomatoes: heat the oil in a pot over medium-high, add the
+        tomatoes and stir 2–3 minutes, pressing a few, until they soften and
+        release their juice.
+      - >-
+        Simmer: add the water or broth, bring to a boil and simmer 3 minutes.
+        Season with the salt, sugar and white pepper.
+      - >-
+        Thicken: stir in the cornstarch slurry and simmer until the soup
+        turns slightly glossy, about 30 seconds.
+      - >-
+        Add the egg: turn the heat to low, then slowly drizzle in the beaten
+        egg while stirring gently in one direction so it forms soft ribbons.
+        Turn off the heat.
+      - Finish with the scallion and a few drops of sesame oil.
+    notes: >-
+      Keeps 2 days in the fridge and reheats well for a packed lunch. Add a
+      handful of spinach or cubed soft tofu with the water for a fuller
+      bowl.
+    photo:
+      vessel: a white ceramic bowl
+      contents: >-
+        A glossy light red-orange tomato broth with soft pieces of cooked
+        tomato and delicate, wispy yellow egg ribbons swirled through it.
+      garnish: thinly sliced green scallion and a few drops of sesame oil
+      sides: a white ceramic soup spoon
+      steam: true
+
+  # ---------------------------------------------------------------------------
+  - id: seaweed-egg-drop-soup
+    name: Seaweed, Tofu & Egg Drop Soup
+    name_zh: 紫菜豆腐蛋花汤
+    description: >-
+      A five-minute savory soup of dried laver seaweed, tiny dried shrimp,
+      soft tofu and egg ribbons. The quickest way to add a soup to any meal.
+    category: Soup
+    cuisine: Chinese
+    yield: 2 bowls
+    prep_minutes: 3
+    cook_minutes: 7
+    ingredients:
+      - 1 round dried laver seaweed (紫菜, about 5–8 g), torn into pieces
+      - 1 tbsp tiny dried shrimp (虾皮), rinsed
+      - 7 oz soft or silken tofu, cut into small cubes
+      - 2 large eggs, beaten
+      - 3 cups water or low-sodium chicken broth
+      - ½ tsp light soy sauce
+      - Salt and white pepper, to taste
+      - 1 scallion, thinly sliced
+      - A few drops toasted sesame oil
+      - Fresh cilantro (optional)
+    steps:
+      - >-
+        Bring the water or broth to a boil with the dried shrimp. Add the
+        tofu and simmer 2 minutes.
+      - >-
+        Add the seaweed (it softens in seconds) and season with the soy
+        sauce, salt and white pepper. The dried shrimp are already salty, so
+        taste first.
+      - >-
+        Turn the heat to low and drizzle in the beaten egg while stirring
+        gently, so it sets into soft ribbons. Turn off the heat.
+      - Finish with scallion, sesame oil and cilantro if using.
+    notes: >-
+      Best fresh. Keep dried laver and dried shrimp sealed in the pantry so
+      this soup is always five minutes away.
+    photo:
+      vessel: a white ceramic bowl
+      contents: >-
+        A clear, light golden broth with dark green-purple silky pieces of
+        laver seaweed, small white cubes of soft tofu, tiny pink dried
+        shrimp and soft yellow egg ribbons.
+      garnish: thinly sliced scallion and a few cilantro leaves
+      sides: a white ceramic soup spoon
+      steam: true
+
+  # ---------------------------------------------------------------------------
+  - id: mapo-tofu-pork
+    name: Mapo Tofu with Ground Pork
+    name_zh: 肉末麻婆豆腐
+    description: >-
+      Soft tofu and ground pork simmered in a spicy, numbing Sichuan bean
+      sauce. A fast, high-protein weeknight dinner over rice.
+    category: Main
+    cuisine: Sichuan
+    yield: 1 serving
+    prep_minutes: 10
+    cook_minutes: 15
+    ingredients:
+      - 7 oz (half a block) firm or medium tofu, cut into ¾-inch cubes
+      - 4 oz lean ground pork
+      - 1 tbsp Pixian chili bean paste (doubanjiang)
+      - 1 tsp fermented black beans, rinsed and chopped (optional)
+      - 1 garlic clove, minced
+      - herb: sheng-jiang
+        amount: 1 tsp
+        note: minced
+      - 1 scallion, white and green parts separated, sliced
+      - 2 tsp neutral oil
+      - ½ cup water or chicken broth
+      - 1 tsp light soy sauce
+      - ½ tsp sugar
+      - 1 tsp cornstarch mixed with 1 tbsp cold water
+      - ¼–½ tsp ground roasted Sichuan peppercorn
+      - 1 tsp chili oil (optional)
+      - 2 cups cooked rice
+    steps:
+      - >-
+        Firm up the tofu: slide the cubes into lightly salted simmering water
+        for 2 minutes, then drain gently. This seasons them and keeps them
+        from breaking.
+      - >-
+        Brown the pork: heat the oil in a wok over medium-high, add the pork
+        and cook 2–3 minutes, breaking it up, until browned and a little
+        crisp.
+      - >-
+        Fry the sauce base: lower the heat to medium, add the chili bean
+        paste and black beans and stir 1 minute until the oil turns red. Add
+        the garlic, ginger and scallion whites and stir 30 seconds.
+      - >-
+        Simmer: add the water, soy sauce and sugar, then the tofu. Push the
+        tofu gently with the back of a spatula (don't stir hard) and simmer
+        3–4 minutes.
+      - >-
+        Thicken: add the cornstarch slurry in two or three additions, gently
+        shaking the wok, until the sauce clings to the tofu.
+      - >-
+        Finish with the Sichuan peppercorn, scallion greens and chili oil if
+        using. Serve over the rice.
+    notes: >-
+      The other half of the tofu block goes into the Seaweed, Tofu & Egg
+      Drop Soup. For milder heat, use half the chili bean paste.
+    photo:
+      vessel: a shallow white bowl
+      contents: >-
+        Fluffy white rice next to glossy mapo tofu: soft white tofu cubes and
+        browned crumbles of ground pork in a bright red, oily, spicy bean
+        sauce.
+      garnish: >-
+        sliced green scallion and a dusting of ground Sichuan peppercorn
+      sides: a white ceramic spoon and wooden chopsticks
+      steam: true
+
+  # ---------------------------------------------------------------------------
+  - id: shrimp-egg-fried-rice
+    name: Shrimp & Egg Fried Rice
+    name_zh: 虾仁蛋炒饭
+    description: >-
+      Quick wok fried rice with juicy shrimp, egg, peas and carrots and
+      scallion. The best use for day-old rice.
+    category: Main
+    cuisine: Chinese
+    yield: 1 serving
+    prep_minutes: 10
+    cook_minutes: 10
+    ingredients:
+      - 5 oz peeled and deveined shrimp
+      - 2 large eggs, beaten with a pinch of salt
+      - 2½ cups cold cooked rice (day-old is best), grains broken up
+      - ½ cup frozen peas and carrots
+      - 2 scallions, white and green parts separated, sliced
+      - 1 garlic clove, minced
+      - herb: sheng-jiang
+        amount: ½ tsp
+        note: minced
+      - 1 tbsp neutral oil, divided
+      - 1 tbsp light soy sauce
+      - ¼ tsp salt and a pinch of white pepper
+      - A few drops toasted sesame oil
+      - group: Shrimp marinade
+        items:
+          - Pinch of salt and white pepper
+          - ½ tsp cornstarch
+    steps:
+      - >-
+        Marinate the shrimp: pat them dry and toss with the salt, white
+        pepper and cornstarch.
+      - >-
+        Cook the shrimp: heat 1 tsp oil in a wok over high heat. Sear the
+        shrimp 1 minute per side until just pink, then remove.
+      - >-
+        Scramble the eggs: add 1 tsp oil, pour in the eggs and scramble into
+        soft curds, about 30 seconds. Remove.
+      - >-
+        Fry the rice: add the remaining oil, the scallion whites, garlic and
+        ginger and stir 15 seconds. Add the rice and the peas and carrots and
+        stir-fry 3–4 minutes, pressing out clumps, until the rice is hot and
+        starts to toast.
+      - >-
+        Season and finish: drizzle the soy sauce around the edge of the wok,
+        add the salt and white pepper and toss. Return the shrimp and eggs,
+        add the scallion greens and sesame oil, and toss 30 seconds.
+    notes: >-
+      Freshly cooked rice turns mushy; if that's all you have, spread it on
+      a tray and refrigerate it uncovered for an hour first.
+    photo:
+      vessel: a shallow white bowl
+      contents: >-
+        Golden, separate grains of fried rice with plump pink seared shrimp,
+        soft yellow egg pieces, bright green peas and small orange carrot
+        cubes.
+      garnish: sliced green scallion
+      sides: a white ceramic spoon
+      steam: true
