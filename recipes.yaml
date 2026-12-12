@@ -1130,18 +1130,20 @@ recipes:
 
   # ---------------------------------------------------------------------------
   - id: chicken-egg-fried-rice
-    name: Chicken & Egg Fried Rice
-    name_zh: 鸡丁蛋炒饭
+    name: Chicken & Chinese Sausage Fried Rice
+    name_zh: 腊肠鸡丁蛋炒饭
     description: >-
-      Quick wok fried rice with juicy diced chicken thigh, egg, fresh
-      carrot, sweet corn and scallion. The best use for day-old rice.
+      Quick wok fried rice with juicy diced chicken thigh, sweet-savory
+      Chinese sausage, egg, fresh carrot, corn and scallion. The best use
+      for day-old rice.
     category: Main
     cuisine: Chinese
     yield: 1 serving
     prep_minutes: 10
-    cook_minutes: 12
+    cook_minutes: 14
     ingredients:
       - 5 oz boneless, skinless chicken thigh, cut into ½-inch dice
+      - 1 link Chinese sausage (腊肠, lap cheong), cut into small dice
       - 2 large eggs, beaten with a pinch of salt
       - 2½ cups cold cooked rice (day-old is best), grains broken up
       - ½ small carrot, finely diced (about ¼ cup)
@@ -1151,9 +1153,9 @@ recipes:
       - herb: sheng-jiang
         amount: ½ tsp
         note: minced
-      - 1 tbsp neutral oil, divided
-      - 1 tbsp light soy sauce
-      - ¼ tsp salt and a pinch of white pepper
+      - 2 tsp neutral oil, divided
+      - 2 tsp light soy sauce
+      - Salt (taste first; the sausage is salty) and a pinch of white pepper
       - A few drops toasted sesame oil
       - group: Chicken marinade
         items:
@@ -1167,8 +1169,12 @@ recipes:
         Shaoxing wine, cornstarch and white pepper. Let it sit while you
         prep everything else.
       - >-
-        Cook the chicken: heat 1 tsp oil in a wok over high heat. Spread the
-        chicken out and sear 1 minute without moving, then stir-fry 2–3
+        Render the sausage: put the diced sausage in a cold wok, turn the
+        heat to medium and stir 2–3 minutes until the fat runs and the edges
+        crisp. Scoop out the sausage, leaving the fat in the wok.
+      - >-
+        Cook the chicken: turn the heat to high. Spread the chicken out in
+        the sausage fat and sear 1 minute without moving, then stir-fry 2–3
         minutes more until browned and cooked through (165°F). Remove.
       - >-
         Scramble the eggs: add 1 tsp oil, pour in the eggs and scramble into
@@ -1176,21 +1182,24 @@ recipes:
       - >-
         Fry the rice: add the remaining oil and the diced carrot and stir-fry
         1 minute. Add the scallion whites, garlic and ginger and stir 15
-        seconds. Add the corn and the rice and stir-fry 3–4 minutes, pressing out clumps, until the rice is hot and
-        starts to toast.
+        seconds. Add the corn and the rice and stir-fry 3–4 minutes,
+        pressing out clumps, until the rice is hot and starts to toast.
       - >-
-        Season and finish: drizzle the soy sauce around the edge of the wok,
-        add the salt and white pepper and toss. Return the chicken and eggs,
-        add the scallion greens and sesame oil, and toss 30 seconds.
+        Season and finish: drizzle the soy sauce around the edge of the wok
+        and toss. Return the sausage, chicken and eggs, add the scallion
+        greens and sesame oil, and toss 30 seconds. Taste, then add salt and
+        white pepper only if needed.
     notes: >-
       Freshly cooked rice turns mushy; if that's all you have, spread it on
-      a tray and refrigerate it uncovered for an hour first. Leftover braised
-      beef or diced char siu also works in place of the chicken.
+      a tray and refrigerate it uncovered for an hour first. Chinese sausage
+      keeps for weeks in the fridge and months in the freezer; dice it
+      straight from frozen.
     photo:
       vessel: a shallow white bowl
       contents: >-
         Golden, separate grains of fried rice with browned, juicy diced
-        chicken, soft yellow egg pieces, sweet yellow corn kernels and small
+        chicken, glossy reddish-brown diced Chinese sausage, soft yellow egg
+        pieces, sweet yellow corn kernels and small
         orange carrot cubes.
       garnish: sliced green scallion
       sides: a white ceramic spoon
