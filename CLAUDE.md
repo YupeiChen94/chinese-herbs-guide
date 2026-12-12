@@ -18,6 +18,10 @@ personal details in tracked files, commits, PRs or the published site.
   `make urls` (matches the live site; flags links not deployed yet) after
   every change.
 - After pushing, wait for the Pages run and confirm the live page updated.
+- Cozyla's ingredient parser quirks (handled in build_recipes.py): nested
+  parentheses leave a stray ")"; mixed numbers ("2½", "2 1/2") import as
+  "21/2", so ingredients use decimals. Keep ingredient notes short and avoid
+  a long comma-filled "(…)" followed by another "(…)".
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings
