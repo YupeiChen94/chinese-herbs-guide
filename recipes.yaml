@@ -311,24 +311,24 @@ recipes:
       - 1 lb Yukon Gold potatoes, peeled and cut into 2-inch chunks
       - 1 tbsp neutral oil
       - herb: sheng-jiang
-        amount: 5 slices
-        note: plus 2 more for blanching
+        amount: 7 slices
+        note: 2 for blanching and 5 for the braise
       - 3 scallions, cut into 2-inch pieces
       - herb: ba-jiao
         amount: 2 whole
       - herb: chen-pi
         amount: 1 piece
         note: rinsed (optional; cuts the richness)
-      - 2 tbsp Shaoxing wine, plus 1 tbsp for blanching
+      - 3 tbsp Shaoxing wine, 1 tbsp for blanching and 2 tbsp for the braise
       - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
       - 1 tbsp rock sugar or brown sugar
       - 1 cup water
-      - group: To serve (per serving)
+      - group: To serve
         items:
-          - 2 cups cooked rice
-          - 2 heads baby bok choy, halved lengthwise
+          - 8 cups cooked rice, 2 cups per serving
+          - 8 heads baby bok choy, 2 per serving, halved lengthwise
           - Pinch of salt
-          - 3 drops toasted sesame oil
+          - 1 tsp toasted sesame oil
     steps:
       - >-
         Blanch the beef: cover it with cold water in the pressure cooker (on
@@ -651,18 +651,18 @@ recipes:
       - 2 lb pork spare ribs or pork belly, cut into 1½-inch chunks
       - 1 tsp neutral oil
       - herb: sheng-jiang
-        amount: 3 slices
-        note: plus 2 more for blanching
+        amount: 5 slices
+        note: 2 for blanching and 3 for the braise
       - 2 scallions, cut into 2-inch pieces
       - herb: ba-jiao
         amount: 1–2 whole
       - 3 tbsp soy sauce, 2 tbsp light and 1 tbsp dark
       - 3–4 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), with the rice grains
       - 2 cups hot water, enough to just cover the meat
-      - group: To serve (per serving)
+      - group: To serve
         items:
-          - 2 cups cooked rice
-          - 1 handful blanched greens, such as bok choy or choy sum
+          - 8 cups cooked rice, 2 cups per serving
+          - 4 handfuls blanched greens, such as bok choy or choy sum
     steps:
       - >-
         Blanch the pork: cover with cold water, add 2 ginger slices, bring to
@@ -721,8 +721,8 @@ recipes:
       - 5 cups water
       - 5 cups low-sodium chicken broth
       - herb: sheng-jiang
-        amount: 5 slices
-        note: plus 1 tbsp finely shredded to garnish
+        amount: 6 slices
+        note: 5 for the pot and 1 cut into fine shreds to garnish
       - herb: bai-he
         amount: ⅓ cup
         note: about 15–20 g, soaked 20–30 min, soak water discarded
@@ -736,9 +736,9 @@ recipes:
           - 4 soy-marinated eggs (see Soy-Marinated Eggs & Savory Congee), halved, plus a spoonful of their marinade
           - 2 scallions, thinly sliced
           - 1 small handful fresh cilantro, chopped
-          - 3 drops toasted sesame oil, per bowl
-          - 1 tbsp fried shallots (optional), per bowl
-      - 1 banana per serving, on the side
+          - 1 tsp toasted sesame oil, a few drops per bowl
+          - 4 tbsp fried shallots (optional), 1 tbsp per bowl
+      - 4 bananas, 1 per serving, on the side
     steps:
       - >-
         Marinate the pork: toss the pork strips with ½ tsp salt, the
@@ -935,8 +935,8 @@ recipes:
       - 2 ears corn, each cut into 3 pieces
       - 2 carrots, roll-cut into chunks
       - herb: sheng-jiang
-        amount: 5 slices
-        note: plus 2 more for blanching
+        amount: 7 slices
+        note: 2 for blanching and 5 for the soup
       - 2 scallions, cut into 2-inch pieces
       - herb: dang-shen
         amount: 3 roots

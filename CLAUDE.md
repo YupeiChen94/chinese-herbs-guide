@@ -46,6 +46,10 @@ personal details in tracked files, commits, PRs or the published site.
   strip fillet sheet patty. Use these (or a bare count) after the amount, not
   "small handful", "heaping tbsp", "round". On save Cozyla may also remap
   names to its catalog (lily bulb → fennel!), so check saved recipes.
+- Lead every ingredient with the recipe TOTAL: Cozyla drops "plus 2 more for
+  blanching" and "per serving" detail after the first number (build fails on
+  those). Write "7 slices ginger, 2 for blanching and 5 for the braise",
+  "8 cups cooked rice, 2 cups per serving".
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings

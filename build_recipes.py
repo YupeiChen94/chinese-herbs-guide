@@ -233,6 +233,13 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                         r"[\d½⅓⅔¼¾⅛]", it["text"]):
                     problems.append(f"{label}: \"{it['text']}\" is optional with a vague "
                                     f"amount; Cozyla dropped such lines. Give a number")
+                lead = re.sub(r"\([^()]*\)", "", it["text"]).split(",")[0]
+                if (re.search(r",.*\bplus \d+ (more )?\w*\s*for\b", it["text"])
+                        or re.search(r"\bper (serving|bowl)\b", lead)) \
+                        and not re.match(r"1 serving\b", str(r.get("yield", ""))):
+                    problems.append(f"{label}: \"{it['text']}\" gives a per-serving or "
+                                    f"\"plus N for …\" amount; Cozyla keeps only the first "
+                                    f"number. Lead with the recipe total")
                 if re.match(r"(about\s+)?[\d–-]+\s*(g|kg|ml)\b", it["text"]):
                     problems.append(f"{label}: \"{it['text']}\" starts with a metric "
                                     f"amount; Cozyla converts it to odd ounces "
