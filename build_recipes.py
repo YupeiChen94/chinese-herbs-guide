@@ -23,6 +23,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import sys
 from datetime import date
@@ -111,12 +112,26 @@ def normalize_ingredients(raw: list, herbs: dict[str, dict], label: str,
                 add(sub, g)
             # Cozyla reads ingredients from the visible page as one flat list,
             # so each grouped line carries its group: "… (for dipping sauce)".
+            # Cozyla's parser can't handle nested parentheses (it leaves a stray
+            # ")"), so "Name (note)" becomes "name, note" in the suffix.
+            short = re.sub(r"\s*\(([^()]*)\)", r", \1", g["name"]).strip()
+            short = short[0].lower() + short[1:]
+            suffix = f" ({short})" if short.startswith("to ") else f" (for {short})"
             for it in g["items"]:
-                it["text"] += f" (for {g['name'][0].lower() + g['name'][1:]})"
+                it["text"] += suffix
             groups.append(g)
         else:
             add(item, groups[0])
     return [g for g in groups if g["items"]]
+
+
+def nested_parens(text: str) -> bool:
+    depth = 0
+    for c in text:
+        depth += (c == "(") - (c == ")")
+        if depth > 1:
+            return True
+    return False
 
 
 def mentions_herb(text: str, herbs: dict[str, dict]) -> str | None:
@@ -158,6 +173,11 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                             f"ingredients with `herb: <id>` instead")
         r["ingredient_groups"] = normalize_ingredients(
             r.get("ingredients"), herbs, label, problems)
+        for g in r["ingredient_groups"]:
+            for it in g["items"]:
+                if nested_parens(it["text"]):
+                    problems.append(f"{label}: nested parentheses in \"{it['text']}\" "
+                                    f"(Cozyla imports a stray \")\"); reword it")
         img = find_dish_photo(r)
         if img and not img.startswith(("http://", "https://")) and not (ROOT / img).is_file():
             problems.append(f"{label}: image not found: {img}")
