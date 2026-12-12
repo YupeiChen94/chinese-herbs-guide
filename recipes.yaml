@@ -503,58 +503,61 @@ recipes:
   # ---------------------------------------------------------------------------
   - id: scallion-egg-wrap
     name: Pork & Scallion Egg Wrap with Chili Crisp
-    name_zh: 肉末葱花鸡蛋卷饼
+    name_zh: 肉末鸡蛋葱油饼
     description: >-
       A quick high-protein breakfast wrap: savory ground pork and scallion
-      set in egg, pan-fried right onto a large flatbread, swiped with chili
-      crisp and rolled up. Served with two pieces of fruit.
+      set in egg, pressed onto a flaky pan-fried scallion pancake, swiped
+      with chili crisp and folded up. Served with two pieces of fruit.
     category: Breakfast
     cuisine: Chinese
     yield: 1 serving
     prep_minutes: 5
-    cook_minutes: 10
+    cook_minutes: 12
     ingredients:
+      - 1 frozen scallion pancake (葱油饼, about 8 inches), straight from the freezer
       - 3 oz lean ground pork
       - ½ tsp light soy sauce
       - 2 large eggs
-      - 2 scallions, thinly sliced
+      - 1 scallion, thinly sliced
       - Pinch of salt and white pepper
       - 1 tsp neutral oil
-      - 1 burrito-size flour tortilla (12 inches) or large Chinese pancake
       - 1–2 tsp chili crisp
       - 2 pieces of fruit, such as a banana and an orange
     steps:
       - >-
-        Brown the pork: heat the oil in a large nonstick pan over
-        medium-high. Add the pork and cook 2–3 minutes, breaking it into
-        small crumbles, until browned. Stir in the soy sauce and a pinch of
-        white pepper.
+        Crisp the pancake: put the frozen pancake in a dry nonstick pan (no
+        oil; it has plenty) over medium heat. Cook 2–3 minutes per side,
+        pressing it down, until golden and flaky. Fluff the edges with a
+        spatula to separate the layers, then remove to a plate.
       - >-
-        Beat the eggs with the scallions and a pinch of salt and white
-        pepper.
+        Brown the pork: add the oil and the pork to the same pan over
+        medium-high. Cook 2–3 minutes, breaking it into small crumbles,
+        until browned. Stir in the soy sauce and a pinch of white pepper.
       - >-
-        Turn the heat to medium. Spread the pork evenly over the pan, pour
-        the eggs over it and swirl to cover the pan in a thin, even layer.
+        Beat the eggs with the scallion and a pinch of salt and white pepper.
+      - >-
+        Turn the heat to medium. Gather the pork into a circle about the size
+        of the pancake, pour the eggs over it and let it spread into an even
+        layer.
       - >-
         When the eggs are mostly set but still a little wet on top (about 1
-        minute), press the tortilla or pancake on top so it sticks to the egg.
-      - >-
-        Flip and cook 30–60 seconds until the wrap is warm and lightly
-        toasted.
+        minute), press the pancake on top so it sticks to the egg. Flip and
+        cook 30 seconds more.
       - >-
         Slide it onto a board egg side up, spread the chili crisp over the egg,
-        roll it up tightly and cut in half. Serve with the fruit.
+        fold or roll it up and cut in half. Serve with the fruit.
     notes: >-
-      Brown a larger batch of the pork (with the soy sauce) and keep it in
-      the fridge up to 4 days, so the wrap takes 5 minutes on a weekday.
-      Tortillas larger than your pan can be folded over the egg.
+      Frozen scallion pancakes are sold in the freezer aisle of Asian grocery
+      stores (or try 手抓饼, shou zhua bing, the flakier kind). Brown a
+      larger batch of the pork (with the soy sauce) and keep it in the
+      fridge up to 4 days, so the wrap is quicker on a weekday.
     photo:
       vessel: a white plate
       contents: >-
-        A large rolled egg wrap cut in half on the diagonal to show the
-        layers: a golden toasted flatbread wrapped around a thin layer of
-        egg studded with browned crumbles of ground pork, flecked with green
-        scallion and streaked with red chili crisp.
+        A golden, flaky, pan-fried scallion pancake with visible layers and
+        green scallion flecks, folded around a layer of egg studded with
+        browned crumbles of ground pork and streaked with red chili crisp,
+        cut in half to show the filling.
       garnish: a small spoonful of chili crisp on the plate
       sides: a banana, a fresh whole orange, and a small dish of extra chili crisp
       steam: false
