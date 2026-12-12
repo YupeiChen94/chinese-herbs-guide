@@ -35,6 +35,10 @@ personal details in tracked files, commits, PRs or the published site.
   "Pinch of…"); Cozyla dropped vague "(optional)" lines. Don't put a
   tsp/tbsp/cup amount in parentheses (Cozyla used "(1 tsp …)" as the
   quantity) and avoid ", or …" alternatives that could become the name.
+- Cozyla merges ingredients it considers the same thing, by meaning: exact
+  names, a name inside another ("scallion" / "scallion pancake") and even
+  synonyms ("green onion" / "scallion pancake"). It also strips words it
+  takes for adjectives ("chili crisp" → "chili", "red dates" → "dates").
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings
