@@ -215,6 +215,17 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                     problems.append(f"{label}: \"{it['text']}\" starts with a mixed "
                                     f"number; Cozyla shows 2.5 as \"21/2\". Use a whole "
                                     f"number (round it, or switch unit: oz, fl oz)")
+                if not re.match(r"(about |pinch|a few |[\d½⅓⅔¼¾⅛])", it["text"], re.I):
+                    problems.append(f"{label}: \"{it['text']}\" has no amount up front; "
+                                    f"Cozyla may drop it. Start with a number "
+                                    f"(\"1 small handful …\", \"3 drops …\")")
+                elif "optional" in it["text"].lower() and not re.match(
+                        r"[\d½⅓⅔¼¾⅛]", it["text"]):
+                    problems.append(f"{label}: \"{it['text']}\" is optional with a vague "
+                                    f"amount; Cozyla dropped such lines. Give a number")
+                if re.search(r"\([^)]*\d+\s*(tsp|tbsp|cup)", it["text"]):
+                    problems.append(f"{label}: \"{it['text']}\" has a tsp/tbsp/cup amount "
+                                    f"in parentheses; Cozyla may use it as the quantity")
                 if nested_parens(it["text"]):
                     problems.append(f"{label}: nested parentheses in \"{it['text']}\" "
                                     f"(Cozyla imports a stray \")\"); reword it")

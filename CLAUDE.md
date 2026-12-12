@@ -31,6 +31,10 @@ personal details in tracked files, commits, PRs or the published site.
 - Cozyla splits a long step (past ~240 chars) into one step per sentence.
   Each step must be one sentence or ≤200 chars (STEP_LIMIT; the build fails
   otherwise). Generated Note / Herb note steps are split automatically.
+- Every ingredient line starts with an amount ("1 small handful…", "3 drops…",
+  "Pinch of…"); Cozyla dropped vague "(optional)" lines. Don't put a
+  tsp/tbsp/cup amount in parentheses (Cozyla used "(1 tsp …)" as the
+  quantity) and avoid ", or …" alternatives that could become the name.
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings

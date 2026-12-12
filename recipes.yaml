@@ -62,10 +62,10 @@ recipes:
       - 1 tbsp neutral cooking oil, for searing
       - 1 medium daikon radish (1–1.25 lb), peeled and roll-cut into 1.5-inch chunks
       - herb: sheng-jiang
-        amount: 1 thumb-sized piece
+        amount: 1-inch piece
         note: sliced into coins
       - 2–3 scallions, cut into 2-inch segments, plus extra thinly sliced for garnish
-      - Fresh cilantro, chopped, for garnish (optional)
+      - 1 small handful fresh cilantro, chopped, for garnish
       - herb: huang-qi
         amount: 3–4 slices
       - herb: huai-shan
@@ -83,11 +83,11 @@ recipes:
         amount: 1 whole
         note: just one; more overpowers the herbs
       - 1–2 tbsp Shaoxing wine
-      - 2 tsp kosher salt, divided (1 tsp for cooking, about 1 tsp to finish)
+      - 2 tsp kosher salt, divided
       - ½ tsp white pepper, plus more to taste
       - ½ tsp chicken bouillon powder (鸡精, optional)
-      - A few drops toasted sesame oil (optional)
-      - 6 cups cold water, or just enough to barely cover
+      - 3 drops toasted sesame oil, to finish
+      - 6 cups cold water (just enough to barely cover)
       - group: Dipping sauce
         items:
           - 2 tbsp light soy sauce
@@ -321,12 +321,13 @@ recipes:
       - 2 tbsp Shaoxing wine, plus 1 tbsp for blanching
       - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
       - 1 tbsp rock sugar or brown sugar
-      - 12 fl oz water (1½ cups)
+      - 12 fl oz water, about a cup and a half
       - group: To serve (per serving)
         items:
           - 2 cups cooked rice
           - 2 heads baby bok choy, halved lengthwise
-          - Pinch of salt and a few drops of sesame oil
+          - Pinch of salt
+          - 3 drops toasted sesame oil
     steps:
       - >-
         Blanch the beef: cover it with cold water in the pressure cooker (on
@@ -385,10 +386,10 @@ recipes:
     cook_minutes: 15
     ingredients:
       - 5 oz salmon fillet, skin on
-      - Salt and white pepper
+      - Pinch of salt and white pepper
       - About 2 tbsp neutral oil, 1½ tbsp for the ginger scallion oil and 1 tsp for the salmon
       - 2 cups cooked rice
-      - 1 mug (about 1½ cups) pork or beef bone broth (or broth from the Daikon Beef Rib Soup)
+      - 1 mug bone broth, chicken, pork or beef, about a cup and a half (or broth from this week's soup)
       - group: Ginger scallion oil
         items:
           - herb: sheng-jiang
@@ -601,7 +602,7 @@ recipes:
         amount: 1 tbsp
       - 1–2 large eggs, lightly beaten
       - 1 tbsp cornstarch mixed with 2 tbsp cold water (optional, for a silkier broth)
-      - Pinch of dried osmanthus flowers (桂花, optional)
+      - 1 pinch dried osmanthus flowers (桂花), if you have them
     steps:
       - >-
         Bring the water, sliced red dates, longan and sugar to a boil, then
@@ -657,11 +658,11 @@ recipes:
         amount: 1–2 whole
       - 3 tbsp soy sauce, 2 tbsp light and 1 tbsp dark
       - 3–4 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), with the rice grains
-      - Hot water, enough to just cover the meat (about 2 cups)
+      - 2 cups hot water, enough to just cover the meat
       - group: To serve (per serving)
         items:
           - 2 cups cooked rice
-          - A handful of blanched greens, such as bok choy or choy sum
+          - 1 handful blanched greens, such as bok choy or choy sum
     steps:
       - >-
         Blanch the pork: cover with cold water, add 2 ginger slices, bring to
@@ -714,7 +715,7 @@ recipes:
     prep_minutes: 15      # plus 15 min for the pork to marinate
     cook_minutes: 55      # come to pressure + 20 min + natural release + finish
     ingredients:
-      - 10 oz jasmine rice (about 1½ cups), rinsed until the water runs mostly clear
+      - 10 oz jasmine rice, about a cup and a half, rinsed until the water runs mostly clear
       - 4 tsp neutral oil, 1 tbsp for the rice and 1 tsp for the pork
       - 1 tsp salt, ½ tsp for the rice and ½ tsp for the pork, plus more to taste
       - 10 cups half water and half low-sodium chicken broth
@@ -730,12 +731,12 @@ recipes:
           - 1 tsp cornstarch
       - group: To finish
         items:
-          - White pepper, ¼ tsp for the pork plus more to taste
+          - ¼ tsp white pepper for the pork, plus more to taste
           - 4 soy-marinated eggs (see Soy-Marinated Eggs & Savory Congee), halved, plus a spoonful of their marinade
           - 2 scallions, thinly sliced
-          - Fresh cilantro, chopped
-          - Toasted sesame oil, a few drops per bowl
-          - Fried shallots (optional)
+          - 1 small handful fresh cilantro, chopped
+          - 3 drops toasted sesame oil per bowl
+          - 1 tbsp fried shallots per bowl, if you like
       - 1 banana per serving, on the side
     steps:
       - >-
@@ -1059,10 +1060,10 @@ recipes:
       - 2 large eggs, beaten
       - 3 cups low-sodium chicken broth (or water plus ½ tsp chicken bouillon powder)
       - 1 tsp light soy sauce
-      - Salt and white pepper, to taste
+      - Pinch of salt and white pepper, to taste
       - 1 scallion, thinly sliced
       - A few drops toasted sesame oil
-      - Fresh cilantro (optional)
+      - 1 small handful fresh cilantro, if you like
     steps:
       - >-
         Bring the broth to a boil. Add the tofu and simmer 2 minutes.
@@ -1173,7 +1174,7 @@ recipes:
       - 2 large eggs, beaten with a pinch of salt
       - 3 cups cold cooked rice (day-old is best), grains broken up
       - ½ small carrot, finely diced (about ¼ cup)
-      - Kernels cut from ½ ear of fresh corn (about ⅓ cup)
+      - ⅓ cup fresh corn kernels, cut from ½ ear
       - 2 scallions, white and green parts separated, sliced
       - 1 garlic clove, minced
       - herb: sheng-jiang
@@ -1181,7 +1182,7 @@ recipes:
         note: minced
       - 2 tsp neutral oil, divided
       - 1 tbsp light soy sauce, 1 tsp for the chicken and 2 tsp for the rice
-      - Salt (taste first; the sausage is salty) and a pinch of white pepper
+      - Pinch of salt and white pepper, to taste (the sausage is salty)
       - A few drops toasted sesame oil
       - group: Chicken marinade
         items:
