@@ -893,8 +893,8 @@ recipes:
     name_zh: 党参玉竹鸡汤
     description: >-
       A nourishing pressure-cooker chicken soup with codonopsis, Solomon's
-      seal, Chinese yam, red dates, corn and carrot. Chicken feet make the
-      broth rich in gelatin.
+      seal, Chinese yam, red dates, corn and carrot. Chicken wings give the
+      broth extra body.
     category: Soup
     cuisine: Chinese
     yield: 6 bowls
@@ -902,7 +902,7 @@ recipes:
     cook_minutes: 70      # come to pressure + 35 min + ~15 min release + finish
     ingredients:
       - 2.5 lb bone-in chicken drumsticks and thighs, some skin removed
-      - ¾ lb chicken feet, nails trimmed (optional, for a gelatin-rich broth)
+      - ¾ lb chicken wings (flats and drumettes; optional, for a richer broth)
       - 2 ears corn, each cut into 3 pieces
       - 2 carrots, roll-cut into chunks
       - herb: sheng-jiang
@@ -928,12 +928,12 @@ recipes:
       - ¼ tsp white pepper
     steps:
       - >-
-        Blanch: put the chicken and chicken feet in a pot (or the pressure
+        Blanch: put the chicken and wings in a pot (or the pressure
         cooker on Sauté), cover with cold water, and add 2 ginger slices and
         the Shaoxing wine. Boil 3–4 minutes until the foam rises. Drain and
         rinse well.
       - >-
-        Load: put the chicken, feet, corn, carrots, remaining ginger,
+        Load: put the chicken, wings, corn, carrots, remaining ginger,
         scallions, codonopsis, Solomon's seal, Chinese yam and red dates in
         the pressure cooker. Add the cold water and 1 tsp salt.
       - >-
@@ -962,7 +962,6 @@ recipes:
       garnish: a few bright goji berries and a little sliced scallion
       sides: a white ceramic soup spoon and wooden chopsticks
       steam: true
-      exclude: no chicken feet visible
 
   # ---------------------------------------------------------------------------
   - id: tomato-egg-drop-soup
