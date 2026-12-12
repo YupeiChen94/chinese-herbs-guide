@@ -9,9 +9,8 @@
 <body>
 <main class="recipe">
   <h1>Herbal Kitchen Recipes</h1>
-  <p class="desc">To add a recipe to Cozyla, copy its import link into
-    Meals → Import Recipe. After a recipe changes, its link changes too: delete
-    the old copy in Cozyla and import the new link.</p>
+  <p class="desc">Home-style Chinese recipes with the herbs from the herb guide.
+    Each recipe page notes how to handle every herb and who should skip it.</p>
   {% set order = ["Breakfast", "Main", "Soup", "Dessert"] %}
   {% set cats = order | select("in", recipes | map(attribute="category") | list) | list
        + (recipes | map(attribute="category") | unique | reject("in", order) | list) %}
@@ -23,7 +22,6 @@
       <a href="recipes/{{ r.id }}.html">{{ r.name }}</a>
       {% if r.name_zh %}<span class="zh">{{ r.name_zh }}</span>{% endif %}
       <span class="meta">{{ r.category }} · {{ r.yield }} · {{ r.total_label }}</span>
-      <span class="import">Cozyla import link: <code>{{ r.import_url }}</code></span>
     </li>
     {% endfor %}
   </ul>

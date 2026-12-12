@@ -101,18 +101,18 @@ go missing), and `--no-shadow` (keep gray areas that were removed as shadow).
 Leave a little plain background around the herb when cropping: the
 background color is sampled from the crop's edges.
 
-## Recipes → Cozyla calendar
+## Recipes
 
-Cozyla has no API. Its Meals app can only **Import Recipe** from a public web
-page (details and test results: `docs/cozyla-integration.md`). So recipes
-live in `recipes.yaml`, and `build_recipes.py` turns each one into a web page
-with schema.org Recipe markup, which Cozyla's importer reads (tested: title,
-ingredients and steps all come through).
-
-Pushing to `main` republishes the pages to GitHub Pages in about a minute:
+Recipes live in `recipes.yaml`; `build_recipes.py` turns each one into a web
+page (with schema.org Recipe markup). Pushing to `main` republishes the pages
+to GitHub Pages in about a minute:
 
 - Recipe list: https://yupeichen94.github.io/chinese-herbs-guide/
 - One recipe: `https://yupeichen94.github.io/chinese-herbs-guide/recipes/<id>.html`
+
+Recipes are entered into the Cozyla calendar's Meals app by hand from these
+pages (its URL importer mangled amounts and merged ingredients; see
+`docs/cozyla-integration.md`).
 
 **Recipe format** (full reference at the top of `recipes.yaml`): ingredients
 are plain text, or a tagged guide herb, or a named group:
@@ -128,19 +128,8 @@ ingredients:
 
 The page's "Herbs in this recipe" notes (nature, cautions, eat or remove) are
 built from the tagged herbs, so editing `herbs.yaml` updates every recipe on
-the next push. Cozyla imports only the title, picture, ingredients and steps,
-so the imported version gets two extra final steps: the recipe's notes, and
-each herb's one-line `caution_short`. `make recipes` warns if a plain-text ingredient mentions a
-guide herb without tagging it.
-
-**Add a recipe:** add it to `recipes.yaml`, commit and push. Open the recipe
-list (link above), copy the recipe's **Cozyla import link**, and paste it in
-Cozyla → **Meals → Recipe → Import Recipe**.
-
-**Update a recipe:** edit `recipes.yaml` (or a herb it uses) and push. Its
-import link gets a new `?v=` code: Cozyla caches each URL, so the old link
-would return the old recipe. In Cozyla, **delete the old copy**, then import
-the new link from the recipe list.
+the next push. `make recipes` warns if a plain-text ingredient mentions a
+guide herb without tagging it. Write ingredient amounts as recipe totals.
 
 - Keep each recipe's `id` (its URL) and `name` stable.
 - **Dish pictures:** `make dish-prompt ID=<recipe-id>` copies a picture prompt
@@ -151,9 +140,8 @@ the new link from the recipe list.
   `make dish-prompts` prints the prompts for every recipe still missing a
   picture.
   The build uses that file automatically: resized, metadata (including GPS)
-  stripped. Cozyla imports it as the recipe picture.
-- `make serve` previews the pages on this Mac at http://localhost:8000/. Cozyla
-  can't import from it: its importer runs on Cozyla's servers.
+  stripped.
+- `make serve` previews the pages on this Mac at http://localhost:8000/.
 
 ## Photo privacy (GPS)
 
@@ -175,7 +163,6 @@ recipes.yaml           recipe data → build_recipes.py → site/
 dish_prompt.py         recipe → picture prompt (templates/dish_photo_prompt.txt.j2)
 strip_gps.py           find / remove GPS metadata in photos (pre-commit hook + CI)
 missing_photos.py      `make missing-photos`: herbs/recipes still needing pictures
-list_recipe_urls.py    `make urls`: every Cozyla import link, flags ones not live yet
 sketches.yaml          per-photo crop / rotate / ink settings
 templates/guide.html.j2  page structure (index + herb page grid)
 templates/guide.css      e-ink styles, page size, fonts

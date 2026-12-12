@@ -1,7 +1,7 @@
 # Chinese Culinary Herbs: Kindle PDF builder
 PY := .venv/bin/python
 
-.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt dish-prompts gps-check missing-photos urls clean
+.PHONY: setup fonts pdf preview strict sketch sketches recipes serve dish-prompt dish-prompts gps-check missing-photos clean
 
 setup:            ## create venv + install Python deps (+ Pango via Homebrew)
 	brew list pango >/dev/null 2>&1 || brew install pango
@@ -31,7 +31,7 @@ sketches:
 sketch:
 	$(PY) prep_sketch.py $(ID) --preview
 
-# Recipe web pages (for Cozyla "Import Recipe"). BASE_URL = where the site is reached.
+# Recipe web pages (site/). BASE_URL = where the site is reached.
 LAN_IP := $(shell ipconfig getifaddr en0 2>/dev/null)
 BASE_URL ?= http://$(LAN_IP):8000/
 recipes:
@@ -46,11 +46,6 @@ dish-prompt:
 dish-prompts:
 	@$(PY) dish_prompt.py --missing
 
-# Every recipe's Cozyla import link (as published on GitHub Pages), flagging
-# any whose latest change isn't live yet.
-urls:
-	@$(PY) list_recipe_urls.py
-
 # Herbs still missing a photo or sketch, and recipes missing a dish picture.
 missing-photos:
 	@$(PY) missing_photos.py
@@ -59,8 +54,7 @@ missing-photos:
 gps-check:
 	$(PY) strip_gps.py --check
 
-# Local preview only. Cozyla imports from GitHub Pages (its importer runs in
-# Cozyla's cloud and can't reach this Mac). Ctrl-C to stop.
+# Local preview of the recipe pages. Ctrl-C to stop.
 serve: recipes
 	@echo "Preview at http://localhost:8000/  (Ctrl-C to stop)"
 	$(PY) -m http.server 8000 --bind 0.0.0.0 --directory site

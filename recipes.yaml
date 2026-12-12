@@ -1,16 +1,14 @@
 # =============================================================================
 #  Recipes: data file for build_recipes.py (→ site/recipes/<id>.html)
 # =============================================================================
-#  Each recipe becomes one web page with schema.org Recipe markup (JSON-LD),
-#  which Cozyla's "Import Recipe" reads (title, ingredients, steps).
+#  Each recipe becomes one web page with schema.org Recipe markup (JSON-LD).
+#  Recipes are copied into Cozyla by hand from these pages.
 #
-#  Keep `id` and `name` STABLE once imported: the id is the page's URL.
-#  Cozyla won't re-import a recipe it already has, so after editing here and
-#  pushing, delete the recipe in Cozyla and import the same URL again.
+#  Keep `id` stable: it is the page's URL.
 #
 #  Fields:
 #    id            URL slug: recipes/<id>.html
-#    name          English title (what Cozyla shows)
+#    name          English title
 #    name_zh       Chinese title (shown on the page and in the description)
 #    description   one or two sentences
 #    category      Soup, Congee, Main, Dessert, Tea, …
@@ -30,7 +28,7 @@
 #    notes         optional tips
 #    image         optional. Leave empty to use photos/dishes/<id>.jpg (or .png)
 #                  automatically when that file exists; or give a path / https
-#                  URL. Cozyla imports it as the recipe picture. Published copies
+#                  URL. Published copies
 #                  are resized and stripped of metadata (GPS).
 #    photo         optional details for the dish-picture prompt; the shared
 #                  style lives in templates/dish_photo_prompt.txt.j2.
@@ -60,7 +58,7 @@ recipes:
     ingredients:
       - 3 lb galbi (soup ribs) and beef short rib chunks, thawed
       - 1 tbsp neutral cooking oil, for searing
-      - 1 medium daikon radish (1–1.25 lb), peeled and roll-cut into 1.5-inch chunks
+      - 1 medium daikon radish (1–1¼ lb), peeled and roll-cut into 1½-inch chunks
       - herb: sheng-jiang
         amount: 1-inch piece
         note: sliced into coins
@@ -182,20 +180,22 @@ recipes:
     cook_minutes: 20
     ingredients:
       - 2 large eggs, straight from the fridge (make 4–6 at a time for the week)
-      - 2 scallions, 1 cut into 2-inch pieces for the marinade and 1 thinly sliced to garnish
       - group: Soy marinade (enough for up to 6 eggs)
         items:
-          - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
+          - 3 tbsp light soy sauce
+          - 1 tbsp dark soy sauce
           - 1 tbsp Shaoxing wine (optional)
           - 1 tsp sugar
           - ½ cup water
           - herb: sheng-jiang
             amount: 2 slices
+          - 1 scallion, cut into 2-inch pieces
       - group: Porridge
         items:
           - 1 cup rolled oats
           - 2 cups unsweetened soy milk
           - Pinch of salt and white pepper
+          - 1 scallion, thinly sliced
           - A few drops toasted sesame oil
       - 1 banana, on the side
     steps:
@@ -320,7 +320,8 @@ recipes:
         amount: 1 piece
         note: rinsed (optional; cuts the richness)
       - 3 tbsp Shaoxing wine, 1 tbsp for blanching and 2 tbsp for the braise
-      - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
+      - 3 tbsp light soy sauce
+      - 1 tbsp dark soy sauce
       - 1 tbsp rock sugar or brown sugar
       - 1 cup water
       - group: To serve
@@ -387,9 +388,8 @@ recipes:
     cook_minutes: 15
     ingredients:
       - 5 oz salmon fillet, skin on
-      - ¼ tsp salt, plus a pinch for the salmon
-      - Pinch of white pepper
-      - About 2 tbsp neutral oil, 1½ tbsp for the ginger scallion oil and 1 tsp for the salmon
+      - Salt and white pepper
+      - 1 tsp neutral oil
       - 2 cups cooked rice
       - 1 cup bone broth, chicken, pork or beef (or broth from this week's soup)
       - group: Ginger scallion oil
@@ -398,6 +398,8 @@ recipes:
             amount: 1 tbsp
             note: very finely minced
           - 2 scallions, finely chopped
+          - ¼ tsp salt
+          - 1½ tbsp neutral oil
           - 1 tsp light soy sauce (optional)
     steps:
       - >-
@@ -458,28 +460,33 @@ recipes:
         amount: 1 tsp
         note: cut into fine shreds
       - 1 scallion, white part, sliced
-      - 4 tsp neutral oil, 1 tsp for the marinade and 1 tbsp for cooking
-      - 2 tsp light soy sauce, 1 tsp for the marinade and 1 tsp for the sauce
-      - 1 tsp cornstarch, ½ tsp for the marinade and ½ tsp for the sauce
-      - 3 tbsp water, 1 tbsp for the marinade and 2 tbsp for the sauce
+      - 1 tbsp neutral oil, divided
       - Pinch of salt
       - 2 cups cooked rice, or about 2 cups cooked lo mein noodles (4 oz dry)
       - group: Pork marinade
         items:
+          - 1 tsp light soy sauce
           - 1 tsp Shaoxing wine
+          - ½ tsp cornstarch
           - Pinch of white pepper
+          - 1 tbsp water
+          - 1 tsp neutral oil
       - group: Sauce
         items:
+          - 1 tsp light soy sauce
+          - ½ tsp dark soy sauce
           - 1 tsp oyster sauce
           - ½ tsp sugar
           - ½ tsp Chinkiang black vinegar (optional)
+          - ½ tsp cornstarch
+          - 2 tbsp water
     steps:
       - >-
         Marinate the pork: mix the pork strips with 1 tsp soy sauce, the
         Shaoxing wine, ½ tsp cornstarch, the white pepper and 1 tbsp water
         until absorbed, then stir in 1 tsp oil and let it sit 10 minutes.
       - >-
-        Mix the sauce: in a small bowl, stir together 1 tsp soy sauce, the
+        Mix the sauce: in a small bowl, stir together 1 tsp light and ½ tsp dark soy sauce, the
         oyster sauce, sugar, vinegar, ½ tsp cornstarch and 2 tbsp water.
       - >-
         Cook the pork: heat a wok over high heat until smoking, add 2 tsp oil
@@ -532,7 +539,7 @@ recipes:
       - 2 large eggs
       - Pinch of salt and white pepper
       - 1 tsp neutral oil
-      - 1–2 tsp crispy chili oil (chili crisp)
+      - 1–2 tsp chili crisp
       - 2 pieces of fruit, such as a banana and an orange
     steps:
       - >-
@@ -656,7 +663,8 @@ recipes:
       - 2 scallions, cut into 2-inch pieces
       - herb: ba-jiao
         amount: 1–2 whole
-      - 3 tbsp soy sauce, 2 tbsp light and 1 tbsp dark
+      - 2 tbsp light soy sauce
+      - 1 tbsp dark soy sauce
       - 3–4 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), with the rice grains
       - 2 cups hot water, enough to just cover the meat
       - group: To serve
@@ -715,9 +723,9 @@ recipes:
     prep_minutes: 15      # plus 15 min for the pork to marinate
     cook_minutes: 55      # come to pressure + 20 min + natural release + finish
     ingredients:
-      - 10 oz jasmine rice, about a cup and a half, rinsed until the water runs mostly clear
-      - 4 tsp neutral oil, 1 tbsp for the rice and 1 tsp for the pork
-      - 1 tsp salt, ½ tsp for the rice and ½ tsp for the pork, plus more to taste
+      - 1½ cups jasmine rice, rinsed until the water runs mostly clear
+      - 1 tbsp neutral oil
+      - ½ tsp salt
       - 5 cups water
       - 5 cups low-sodium chicken broth
       - herb: sheng-jiang
@@ -729,10 +737,13 @@ recipes:
       - group: Pork
         items:
           - 1 lb pork loin or tenderloin, cut into thin strips
+          - ½ tsp salt
           - 1 tsp cornstarch
+          - ¼ tsp white pepper
+          - 1 tsp neutral oil
       - group: To finish
         items:
-          - ¼ tsp white pepper for the pork, plus more to taste
+          - Salt and white pepper, to taste
           - 4 soy-marinated eggs (see Soy-Marinated Eggs & Savory Congee), halved, plus a spoonful of their marinade
           - 2 scallions, thinly sliced
           - 1 small handful fresh cilantro, chopped
@@ -1185,11 +1196,12 @@ recipes:
         amount: ½ tsp
         note: minced
       - 2 tsp neutral oil, divided
-      - 1 tbsp light soy sauce, 1 tsp for the chicken and 2 tsp for the rice
+      - 2 tsp light soy sauce
       - Pinch of salt and white pepper, to taste (the sausage is salty)
       - A few drops toasted sesame oil
       - group: Chicken marinade
         items:
+          - 1 tsp light soy sauce
           - 1 tsp Shaoxing wine (optional)
           - ½ tsp cornstarch
           - Pinch of white pepper

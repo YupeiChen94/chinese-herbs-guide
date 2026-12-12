@@ -1,3 +1,10 @@
+> **Status (Dec 2026): URL import abandoned.** Cozyla's importer runs each
+> recipe through its own interpretation: it merged same-meaning ingredients
+> (light + dark soy sauce, scallion + scallion pancake), dropped notes after
+> commas, showed 2½ as "21/2", converted grams to odd ounces, split long
+> steps, and remapped names on save (lily bulb → fennel). Recipes are now
+> entered by hand from the published pages. Notes below are kept for history.
+
 # Cozyla recipe integration: research notes
 
 Context handoff, researched 2026-12-11. The goal is to add and update recipes on

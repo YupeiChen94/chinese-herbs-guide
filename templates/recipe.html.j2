@@ -9,7 +9,7 @@
   <meta property="og:title" content="{{ r.name }}">
   <meta property="og:description" content="{{ r.description }}">
   {% if r.image_url %}<meta property="og:image" content="{{ r.image_url }}">{% endif %}
-  {# schema.org Recipe: what recipe importers (e.g. Cozyla "Import Recipe") read #}
+  {# schema.org Recipe: structured data for recipe apps and search engines #}
   <script type="application/ld+json">
 {{ r.jsonld | safe }}
   </script>
