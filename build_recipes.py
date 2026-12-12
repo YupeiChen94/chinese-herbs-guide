@@ -137,6 +137,23 @@ def cozyla_numbers(text: str) -> str:
     return re.sub(r"(\d)\s*([½¼¾])", lambda m: m.group(1) + FRACTIONS[m.group(2)], text)
 
 
+UNIT_WORDS = set("""
+    a an of to the about few drops drop pinch handful tsp tbsp teaspoon tablespoon
+    cup cups lb lbs oz g kg ml l inch inches slice slices piece pieces head heads
+    clove cloves link links whole small medium large thumb-sized sized plus more
+    light dark neutral fresh cold hot toasted lean optional extra
+    """.split())
+
+
+def cozyla_name(text: str) -> str:
+    """Roughly the ingredient name Cozyla keeps: no amount, unit, adjectives,
+    (notes) or anything after the first comma. It merges lines whose names
+    match, dropping all but one amount, so names must be unique per recipe."""
+    t = re.sub(r"\([^()]*\)", " ", text.lower()).split(",")[0].split(" or ")[0]
+    words = [w for w in re.findall(r"[a-z][a-z'-]*", t) if w not in UNIT_WORDS]
+    return " ".join(w[:-1] if w.endswith("s") and len(w) > 3 else w for w in words)
+
+
 def nested_parens(text: str) -> bool:
     depth = 0
     for c in text:
@@ -185,8 +202,15 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
                             f"ingredients with `herb: <id>` instead")
         r["ingredient_groups"] = normalize_ingredients(
             r.get("ingredients"), herbs, label, problems)
+        names: dict[str, str] = {}
         for g in r["ingredient_groups"]:
             for it in g["items"]:
+                n = cozyla_name(it["text"])
+                if n and n in names:
+                    problems.append(f"{label}: Cozyla would merge \"{names[n]}\" and "
+                                    f"\"{it['text']}\" (both read as \"{n}\"); combine "
+                                    f"them into one line")
+                names.setdefault(n, it["text"])
                 if nested_parens(it["text"]):
                     problems.append(f"{label}: nested parentheses in \"{it['text']}\" "
                                     f"(Cozyla imports a stray \")\"); reword it")

@@ -172,30 +172,27 @@ recipes:
     cook_minutes: 20
     ingredients:
       - 2 large eggs, straight from the fridge (make 4–6 at a time for the week)
+      - 2 scallions, 1 cut into 2-inch pieces for the marinade and 1 thinly sliced to garnish
       - group: Soy marinade (enough for up to 6 eggs)
         items:
-          - 3 tbsp light soy sauce
-          - 1 tbsp dark soy sauce
+          - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
           - 1 tbsp Shaoxing wine (optional)
           - 1 tsp sugar
           - ½ cup water
           - herb: sheng-jiang
             amount: 2 slices
-          - 1 scallion, cut into 2-inch pieces
       - group: Porridge
         items:
           - 1 cup rolled oats, or 1½ cups cooked rice for rice porridge
           - 2 cups unsweetened soy milk (drink it alongside if making rice porridge)
-          - 2½ cups water or broth, only for rice porridge
+          - 2½ cups chicken broth, only for rice porridge
           - Pinch of salt and white pepper
-          - ½ tsp light soy sauce
-          - 1 scallion, thinly sliced
           - A few drops toasted sesame oil
       - 1 banana, on the side
     steps:
       - >-
         Make the marinade (the night before): simmer the soy sauces, Shaoxing
-        wine, sugar, water, ginger and scallion for 2 minutes, then let it
+        wine, sugar, water, ginger and the scallion pieces for 2 minutes, then let it
         cool completely.
       - >-
         Soft-boil the eggs: lower the cold eggs into boiling water and cook
@@ -208,9 +205,9 @@ recipes:
       - >-
         Cook the porridge: simmer the oats in the soy milk over medium-low
         heat for 5–6 minutes, stirring often so it doesn't catch, until
-        creamy. For rice porridge, simmer the cooked rice in the water or
-        broth for 15–20 minutes, stirring often, until it breaks down.
-        Season with the salt, white pepper and soy sauce.
+        creamy. For rice porridge, simmer the cooked rice in the broth for
+        15–20 minutes, stirring often, until it breaks down.
+        Season with the salt and white pepper.
       - >-
         Serve: spoon the porridge into a bowl, top with the halved marinated
         eggs, and finish with sliced scallion, a spoonful of the marinade and
@@ -315,8 +312,7 @@ recipes:
         amount: 1 small piece
         note: rinsed (optional; cuts the richness)
       - 2 tbsp Shaoxing wine, plus 1 tbsp for blanching
-      - 3 tbsp light soy sauce
-      - 1 tbsp dark soy sauce
+      - 4 tbsp soy sauce, 3 tbsp light and 1 tbsp dark
       - 1 tbsp rock sugar or brown sugar
       - 1½ cups water
       - group: To serve (per serving)
@@ -382,7 +378,7 @@ recipes:
     ingredients:
       - 5 oz salmon fillet, skin on
       - Salt and white pepper
-      - 1 tsp neutral oil
+      - About 2 tbsp neutral oil, 1½ tbsp for the ginger scallion oil and 1 tsp for the salmon
       - 2 cups cooked rice
       - 1 mug (about 1½ cups) pork or beef bone broth (or broth from the Daikon Beef Rib Soup)
       - group: Ginger scallion oil
@@ -392,7 +388,6 @@ recipes:
             note: very finely minced
           - 2 scallions, finely chopped
           - ¼ tsp salt
-          - 1½ tbsp neutral oil
           - 1 tsp light soy sauce (optional)
     steps:
       - >-
@@ -450,32 +445,28 @@ recipes:
         amount: 1 tsp
         note: cut into fine shreds
       - 1 scallion, white part, sliced
-      - 1 tbsp neutral oil, divided
+      - 4 tsp neutral oil, 1 tsp for the marinade and 1 tbsp for cooking
+      - 2 tsp light soy sauce, 1 tsp for the marinade and 1 tsp for the sauce
+      - 1 tsp cornstarch, ½ tsp for the marinade and ½ tsp for the sauce
+      - 3 tbsp water, 1 tbsp for the marinade and 2 tbsp for the sauce
       - Pinch of salt
       - 2 cups cooked rice, or about 2 cups cooked lo mein noodles (4 oz dry)
       - group: Pork marinade
         items:
-          - 1 tsp light soy sauce
           - 1 tsp Shaoxing wine
-          - ½ tsp cornstarch
           - Pinch of white pepper
-          - 1 tbsp water
-          - 1 tsp neutral oil
       - group: Sauce
         items:
-          - 1 tsp light soy sauce
-          - ½ tsp dark soy sauce
           - 1 tsp oyster sauce
           - ½ tsp sugar
           - ½ tsp Chinkiang black vinegar (optional)
-          - ½ tsp cornstarch
-          - 2 tbsp water
     steps:
       - >-
-        Marinate the pork: mix the pork strips with the soy sauce, Shaoxing
-        wine, cornstarch, white pepper and water until the liquid is
-        absorbed, then stir in the oil. Let it sit 10 minutes. Stir the sauce
-        ingredients together in a small bowl.
+        Marinate the pork: mix the pork strips with 1 tsp soy sauce, the
+        Shaoxing wine, ½ tsp cornstarch, the white pepper and 1 tbsp water
+        until the liquid is absorbed, then stir in 1 tsp oil. Let it sit 10
+        minutes. In a small bowl, stir together the sauce: 1 tsp soy sauce,
+        the oyster sauce, sugar, vinegar, ½ tsp cornstarch and 2 tbsp water.
       - >-
         Cook the pork: heat a wok over high heat until smoking, add 2 tsp oil
         and the pork. Spread it out and stir-fry 1–2 minutes, separating the
@@ -649,8 +640,7 @@ recipes:
       - 2 scallions, cut into 2-inch pieces
       - herb: ba-jiao
         amount: 1–2 whole
-      - 2 tbsp light soy sauce
-      - 1 tbsp dark soy sauce
+      - 3 tbsp soy sauce, 2 tbsp light and 1 tbsp dark
       - 3–4 tbsp tian jiuniang (sweet fermented rice, e.g. Havista), with the rice grains
       - Hot water, enough to just cover the meat (about 2 cups)
       - group: To serve (per serving)
@@ -710,7 +700,8 @@ recipes:
     cook_minutes: 55      # come to pressure + 20 min + natural release + finish
     ingredients:
       - 1½ cups jasmine rice, rinsed until the water runs mostly clear
-      - 1 tbsp neutral oil, plus ½ tsp salt (for the rice)
+      - 4 tsp neutral oil, 1 tbsp for the rice and 1 tsp for the pork
+      - 1 tsp salt, ½ tsp for the rice and ½ tsp for the pork, plus more to taste
       - 10 cups half water and half low-sodium chicken broth
       - herb: sheng-jiang
         amount: 5 slices
@@ -721,13 +712,10 @@ recipes:
       - group: Pork
         items:
           - 1 lb pork loin or tenderloin, cut into thin strips
-          - ½ tsp salt
           - 1 tsp cornstarch
-          - ¼ tsp white pepper
-          - 1 tsp neutral oil
       - group: To finish
         items:
-          - Salt and white pepper, to taste
+          - White pepper, ¼ tsp for the pork plus more to taste
           - 4 soy-marinated eggs (see Soy-Marinated Eggs & Savory Congee), halved, plus a spoonful of their marinade
           - 2 scallions, thinly sliced
           - Fresh cilantro, chopped
@@ -736,8 +724,8 @@ recipes:
       - 1 banana per serving, on the side
     steps:
       - >-
-        Marinate the pork: toss the pork strips with the salt, cornstarch and
-        white pepper, then the oil. Refrigerate while the rice cooks (at
+        Marinate the pork: toss the pork strips with ½ tsp salt, the
+        cornstarch and ¼ tsp white pepper, then 1 tsp oil. Refrigerate while the rice cooks (at
         least 15 minutes).
       - >-
         Start the congee: put the rinsed rice in the pressure cooker and
@@ -1167,19 +1155,18 @@ recipes:
         amount: ½ tsp
         note: minced
       - 2 tsp neutral oil, divided
-      - 2 tsp light soy sauce
+      - 1 tbsp light soy sauce, 1 tsp for the chicken and 2 tsp for the rice
       - Salt (taste first; the sausage is salty) and a pinch of white pepper
       - A few drops toasted sesame oil
       - group: Chicken marinade
         items:
-          - 1 tsp light soy sauce
           - 1 tsp Shaoxing wine (optional)
           - ½ tsp cornstarch
           - Pinch of white pepper
     steps:
       - >-
-        Marinate the chicken: toss the diced chicken with the soy sauce,
-        Shaoxing wine, cornstarch and white pepper. Let it sit while you
+        Marinate the chicken: toss the diced chicken with 1 tsp soy sauce,
+        the Shaoxing wine, cornstarch and white pepper. Let it sit while you
         prep everything else.
       - >-
         Render the sausage: put the diced sausage in a cold wok, turn the
@@ -1198,7 +1185,7 @@ recipes:
         seconds. Add the corn and the rice and stir-fry 3–4 minutes,
         pressing out clumps, until the rice is hot and starts to toast.
       - >-
-        Season and finish: drizzle the soy sauce around the edge of the wok
+        Season and finish: drizzle 2 tsp soy sauce around the edge of the wok
         and toss. Return the sausage, chicken and eggs, add the scallion
         greens and sesame oil, and toss 30 seconds. Taste, then add salt and
         white pepper only if needed.

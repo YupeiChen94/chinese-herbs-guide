@@ -22,6 +22,10 @@ personal details in tracked files, commits, PRs or the published site.
   parentheses leave a stray ")"; mixed numbers ("2½", "2 1/2") import as
   "21/2", so ingredients use decimals. Keep ingredient notes short and avoid
   a long comma-filled "(…)" followed by another "(…)".
+- Cozyla also merges ingredient lines with the same base name (light + dark
+  soy sauce → one "soy sauce"), keeping one amount. The build fails on such
+  pairs: combine them into one line ("4 tbsp soy sauce, 3 light and 1 dark")
+  and put per-step amounts in the steps.
 
 ## Photos
 - The pre-commit hook strips GPS; `make gps-check` audits. Sketch settings
