@@ -679,13 +679,13 @@ recipes:
       exclude: no star anise or ginger slices visible
 
   # ---------------------------------------------------------------------------
-  - id: century-egg-pork-congee
-    name: Century Egg & Pork Congee
-    name_zh: 皮蛋瘦肉粥
+  - id: pork-congee-soy-egg
+    name: Pork & Ginger Congee with Soy-Marinated Egg
+    name_zh: 瘦肉粥配卤蛋
     description: >-
-      The Cantonese breakfast classic, batch-cooked in the pressure cooker:
-      silky rice porridge with velvety pork and creamy century egg. One pot
-      covers four breakfasts.
+      Silky Cantonese-style rice porridge with velvety pork and ginger,
+      batch-cooked in the pressure cooker and topped with a jammy
+      soy-marinated egg. One pot covers four breakfasts.
     category: Breakfast
     cuisine: Cantonese
     yield: 4 servings
@@ -694,11 +694,10 @@ recipes:
     ingredients:
       - 1½ cups jasmine rice, rinsed until the water runs mostly clear
       - 1 tbsp neutral oil, plus ½ tsp salt (for the rice)
-      - 10 cups water, or half water and half low-sodium chicken broth
+      - 10 cups half water and half low-sodium chicken broth
       - herb: sheng-jiang
-        amount: 4 slices
+        amount: 5 slices
         note: plus 1 tbsp finely shredded to garnish
-      - 4 century eggs (皮蛋), peeled and chopped
       - group: Pork
         items:
           - 1 lb pork loin or tenderloin, cut into thin strips
@@ -709,6 +708,7 @@ recipes:
       - group: To finish
         items:
           - Salt and white pepper, to taste
+          - 4 soy-marinated eggs (see Soy-Marinated Eggs & Savory Congee), halved, plus a spoonful of their marinade
           - 2 scallions, thinly sliced
           - Fresh cilantro, chopped
           - Toasted sesame oil, a few drops per bowl
@@ -722,8 +722,7 @@ recipes:
       - >-
         Start the congee: put the rinsed rice in the pressure cooker and
         stir in the 1 tbsp oil and ½ tsp salt (this helps the grains break
-        down). Add the water, the ginger slices and half the chopped century
-        eggs.
+        down). Add the water and broth and the ginger slices.
       - >-
         Pressure cook: seal and cook on High Pressure (or Porridge) for 20
         minutes. Let the pressure release naturally, at least 20 minutes;
@@ -731,22 +730,25 @@ recipes:
       - >-
         Cook the pork: open the lid, set to Sauté and stir well until silky.
         Add the pork a few strips at a time, stirring so they separate, and
-        simmer 3–4 minutes until just cooked through. Stir in the rest of
-        the century eggs and remove the ginger slices.
+        simmer 3–4 minutes until just cooked through. Remove the ginger
+        slices.
       - >-
-        Season with salt and white pepper. Serve topped with scallion,
+        Season with salt and white pepper. Serve each bowl topped with a
+        halved soy-marinated egg, a spoonful of its marinade, scallion,
         cilantro, shredded ginger, a few drops of sesame oil and fried
         shallots if using, with a banana on the side.
     notes: >-
-      Keeps 4 days in the fridge. Congee thickens as it cools: loosen each
-      portion with a splash of water when reheating. For more protein, add
-      a soy-marinated egg to the bowl.
+      Keeps 4 days in the fridge; store the eggs separately and add them
+      cold or at room temperature so the yolks stay jammy. Congee thickens
+      as it cools: loosen each portion with a splash of water when
+      reheating. Use 2 eggs per bowl for more protein.
     photo:
       vessel: a deep white ceramic bowl
       contents: >-
-        Thick, silky white rice congee with tender strips of pale pork and
-        wedges of century egg with translucent dark amber whites and dark
-        green-gray creamy yolks.
+        Thick, silky white rice congee with tender strips of pale pork,
+        topped with a halved soy-marinated egg with an amber-brown white and
+        a glossy, jammy orange yolk, and a little dark soy marinade drizzled
+        over.
       garnish: >-
         thinly sliced green scallion, cilantro leaves, fine shreds of ginger
         and crispy fried shallots
