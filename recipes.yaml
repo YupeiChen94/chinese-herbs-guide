@@ -429,74 +429,79 @@ recipes:
       steam: true
 
   # ---------------------------------------------------------------------------
-  - id: wok-seared-beef-peppers
-    name: Wok-Seared Beef with Peppers & Onions
-    name_zh: 彩椒洋葱炒牛肉
+  - id: shredded-pork-green-peppers
+    name: Shredded Pork with Green Peppers
+    name_zh: 青椒肉丝
     description: >-
-      Velvety, tender flank steak seared hard in a hot wok with bell peppers
-      and onions in a glossy oyster sauce, over rice or tossed with lo mein
-      noodles.
+      The everyday Chinese home-style stir-fry: tender, velvety strips of
+      pork with crisp green peppers in a light savory sauce, over rice or
+      tossed with lo mein noodles.
     category: Main
     cuisine: Chinese
     yield: 1 serving
-    prep_minutes: 20      # includes 15 min marinating
-    cook_minutes: 10
+    prep_minutes: 20      # includes 10 min marinating
+    cook_minutes: 8
     ingredients:
-      - 5 oz flank steak, sliced thinly against the grain
-      - 1 bell pepper (any color), cut into strips
-      - ½ onion, sliced
-      - 1 garlic clove, minced
+      - 5 oz pork loin or tenderloin, cut into thin matchstick strips
+      - 2 long green peppers (Anaheim) or 1½ green bell peppers, cut into thin strips
+      - 1 garlic clove, thinly sliced
       - herb: sheng-jiang
         amount: 1 tsp
-        note: minced
+        note: cut into fine shreds
+      - 1 scallion, white part, sliced
       - 1 tbsp neutral oil, divided
+      - Pinch of salt
       - 2 cups cooked rice, or about 2 cups cooked lo mein noodles (4 oz dry)
-      - group: Beef marinade
+      - group: Pork marinade
         items:
           - 1 tsp light soy sauce
           - 1 tsp Shaoxing wine
           - ½ tsp cornstarch
-          - ⅛ tsp baking soda (optional, makes it extra tender)
+          - Pinch of white pepper
+          - 1 tbsp water
           - 1 tsp neutral oil
       - group: Sauce
         items:
-          - 1 tbsp oyster sauce
           - 1 tsp light soy sauce
           - ½ tsp dark soy sauce
+          - 1 tsp oyster sauce
           - ½ tsp sugar
+          - ½ tsp Chinkiang black vinegar (optional)
           - ½ tsp cornstarch
           - 2 tbsp water
     steps:
       - >-
-        Marinate the beef: toss the sliced beef with the soy sauce, Shaoxing
-        wine, cornstarch and baking soda, then the oil. Let it sit 15 minutes.
-        Stir the sauce ingredients together in a small bowl.
+        Marinate the pork: mix the pork strips with the soy sauce, Shaoxing
+        wine, cornstarch, white pepper and water until the liquid is
+        absorbed, then stir in the oil. Let it sit 10 minutes. Stir the sauce
+        ingredients together in a small bowl.
       - >-
-        Sear the beef: heat a wok until smoking, add 2 tsp oil and spread the
-        beef in a single layer. Sear 1 minute without moving, flip and cook 30
-        seconds more until browned outside and pink inside. Remove to a plate.
+        Cook the pork: heat a wok over high heat until smoking, add 2 tsp oil
+        and the pork. Spread it out and stir-fry 1–2 minutes, separating the
+        strips, until they turn pale and are just cooked. Remove to a plate.
       - >-
-        Stir-fry the vegetables: add the remaining oil, the onion and peppers.
-        Stir-fry over high heat 2 minutes until crisp-tender and slightly
-        charred. Add the garlic and ginger and stir 20 seconds.
+        Stir-fry the peppers: add the remaining oil, then the garlic, ginger
+        and scallion and stir 10 seconds. Add the peppers and a pinch of salt
+        and stir-fry 1–2 minutes until bright green and crisp-tender, with a
+        few blistered spots.
       - >-
-        Finish: return the beef, stir the sauce and pour it in. Toss 30
-        seconds until glossy and thickened.
+        Finish: return the pork, stir the sauce and pour it in. Toss 30
+        seconds until glossy.
       - >-
         Serve over the rice. For lo mein, add the cooked noodles with the
         sauce and toss until coated.
     notes: >-
-      Slice the steak while it's partly frozen (20 minutes in the freezer)
-      for thin, even slices. Don't crowd the wok: sear the beef in two
-      batches if your pan is small.
+      Cut the pork while it's partly frozen (20 minutes in the freezer) for
+      thin, even strips: slice it thinly, then stack the slices and cut them
+      into matchsticks, the same width as the peppers. Anaheim peppers are
+      closest to Chinese green peppers (mild with a little bite); bell
+      peppers are sweeter.
     photo:
       vessel: a shallow white bowl
       contents: >-
-        Fluffy white rice topped with a glossy stir-fry of thin seared flank
-        steak slices with browned edges, strips of red and green bell pepper
-        with light char, and softened onion, all coated in a shiny dark brown
-        oyster sauce.
-      garnish: a few sliced scallion greens
+        Fluffy white rice topped with a glossy home-style stir-fry of thin,
+        tender matchstick strips of pale pork and bright green pepper strips
+        with a few blistered spots, lightly coated in a savory brown sauce.
       sides: wooden chopsticks
       steam: true
 
