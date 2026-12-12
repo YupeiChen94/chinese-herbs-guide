@@ -159,12 +159,12 @@ recipes:
 
   # ---------------------------------------------------------------------------
   - id: soy-marinated-eggs-congee
-    name: Soy-Marinated Eggs & Savory Congee or Oats
-    name_zh: 溏心卤蛋配咸粥
+    name: Soy-Marinated Eggs with Savory Soy-Milk Oats
+    name_zh: 溏心卤蛋配豆浆燕麦粥
     description: >-
       A high-protein Chinese breakfast: jammy soy-marinated eggs over a bowl
-      of savory oats cooked in soy milk (or rice porridge with a glass of
-      soy milk), with scallions. Marinate the eggs the night before.
+      of savory oats cooked in soy milk, with scallions. Marinate the eggs
+      the night before.
     category: Breakfast
     cuisine: Chinese
     yield: 1 serving
@@ -183,17 +183,17 @@ recipes:
             amount: 2 slices
       - group: Porridge
         items:
-          - 1 cup rolled oats, or 1½ cups cooked rice for rice porridge
-          - 2 cups unsweetened soy milk (drink it alongside if making rice porridge)
-          - 3 cups chicken broth, only for rice porridge
+          - 1 cup rolled oats
+          - 2 cups unsweetened soy milk
           - Pinch of salt and white pepper
           - A few drops toasted sesame oil
       - 1 banana, on the side
     steps:
       - >-
-        Make the marinade (the night before): simmer the soy sauces, Shaoxing
-        wine, sugar, water, ginger and the scallion pieces for 2 minutes, then let it
-        cool completely.
+        Make the marinade (the night before): simmer 3 tbsp light and 1 tbsp
+        dark soy sauce with the Shaoxing wine (optional), sugar, ½ cup water,
+        ginger and 1 scallion cut into 2-inch pieces for 2 minutes, then let
+        it cool completely.
       - >-
         Soft-boil the eggs: lower the cold eggs into boiling water and cook
         6½ minutes for jammy yolks. Move them straight into ice water for 5
@@ -205,14 +205,11 @@ recipes:
       - >-
         Cook the porridge: simmer the oats in the soy milk over medium-low
         heat for 5–6 minutes, stirring often so it doesn't catch, until
-        creamy. For rice porridge, simmer the cooked rice in the broth for
-        15–20 minutes, stirring often, until it breaks down.
-        Season with the salt and white pepper.
+        creamy. Season with the salt and white pepper.
       - >-
         Serve: spoon the porridge into a bowl, top with the halved marinated
-        eggs, and finish with sliced scallion, a spoonful of the marinade and
-        a few drops of sesame oil. Have the banana on the side (and the glass
-        of soy milk, for rice porridge).
+        eggs, and finish with the sliced scallion, a spoonful of the marinade
+        and a few drops of sesame oil. Have the banana on the side.
     notes: >-
       Savory soy milk is a classic Chinese breakfast; use unsweetened soy
       milk so the porridge stays savory. Reuse the marinade once within a few
@@ -330,7 +327,8 @@ recipes:
         the remaining ginger, the scallions and star anise for 1 minute.
         Add the beef and stir 2 minutes.
       - >-
-        Season and pressure cook: add 2 tbsp Shaoxing wine, both soy sauces,
+        Season and pressure cook: add 2 tbsp Shaoxing wine, 3 tbsp light and
+        1 tbsp dark soy sauce,
         the sugar, the chen pi and the water. Seal and cook on High Pressure
         35 minutes for chuck or 40 for shank. Release naturally for 10
         minutes, then release the rest.
@@ -660,7 +658,8 @@ recipes:
         Add the aromatics: add the remaining ginger, the scallions and star
         anise and stir 30 seconds until fragrant.
       - >-
-        Braise: add both soy sauces, the jiuniang with its grains, and hot
+        Braise: add 2 tbsp light and 1 tbsp dark soy sauce, the jiuniang
+        with its grains, and hot
         water to just cover. Bring to a boil, then cover and simmer on low
         45 minutes for ribs or 60 for belly, until tender.
       - >-
