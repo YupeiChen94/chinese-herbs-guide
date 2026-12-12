@@ -122,7 +122,19 @@ def normalize_ingredients(raw: list, herbs: dict[str, dict], label: str,
             groups.append(g)
         else:
             add(item, groups[0])
+    for g in groups:
+        for it in g["items"]:
+            it["text"] = cozyla_numbers(it["text"])
     return [g for g in groups if g["items"]]
+
+
+FRACTIONS = {"½": "1/2", "⅓": "1/3", "⅔": "2/3", "¼": "1/4", "¾": "3/4", "⅛": "1/8"}
+
+
+def cozyla_numbers(text: str) -> str:
+    """Cozyla turns "2½" into "21/2", so write mixed numbers as "2 1/2"."""
+    return re.sub(r"(\d)\s*([½⅓⅔¼¾⅛])",
+                  lambda m: f"{m.group(1)} {FRACTIONS[m.group(2)]}", text)
 
 
 def nested_parens(text: str) -> bool:
