@@ -1134,8 +1134,8 @@ recipes:
     name: Chicken & Egg Fried Rice
     name_zh: 鸡丁蛋炒饭
     description: >-
-      Quick wok fried rice with juicy diced chicken thigh, egg, peas and
-      carrots and scallion. The best use for day-old rice.
+      Quick wok fried rice with juicy diced chicken thigh, egg, fresh
+      carrot, sweet corn and scallion. The best use for day-old rice.
     category: Main
     cuisine: Chinese
     yield: 1 serving
@@ -1145,7 +1145,8 @@ recipes:
       - 5 oz boneless, skinless chicken thigh, cut into ½-inch dice
       - 2 large eggs, beaten with a pinch of salt
       - 2½ cups cold cooked rice (day-old is best), grains broken up
-      - ½ cup frozen peas and carrots
+      - ½ small carrot, finely diced (about ¼ cup)
+      - Kernels cut from ½ ear of fresh corn (about ⅓ cup)
       - 2 scallions, white and green parts separated, sliced
       - 1 garlic clove, minced
       - herb: sheng-jiang
@@ -1174,9 +1175,9 @@ recipes:
         Scramble the eggs: add 1 tsp oil, pour in the eggs and scramble into
         soft curds, about 30 seconds. Remove.
       - >-
-        Fry the rice: add the remaining oil, the scallion whites, garlic and
-        ginger and stir 15 seconds. Add the rice and the peas and carrots and
-        stir-fry 3–4 minutes, pressing out clumps, until the rice is hot and
+        Fry the rice: add the remaining oil and the diced carrot and stir-fry
+        1 minute. Add the scallion whites, garlic and ginger and stir 15
+        seconds. Add the corn and the rice and stir-fry 3–4 minutes, pressing out clumps, until the rice is hot and
         starts to toast.
       - >-
         Season and finish: drizzle the soy sauce around the edge of the wok,
@@ -1190,8 +1191,8 @@ recipes:
       vessel: a shallow white bowl
       contents: >-
         Golden, separate grains of fried rice with browned, juicy diced
-        chicken, soft yellow egg pieces, bright green peas and small orange
-        carrot cubes.
+        chicken, soft yellow egg pieces, sweet yellow corn kernels and small
+        orange carrot cubes.
       garnish: sliced green scallion
       sides: a white ceramic spoon
       steam: true
