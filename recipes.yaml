@@ -441,8 +441,7 @@ recipes:
     name_zh: 青椒肉丝
     description: >-
       The everyday Chinese home-style stir-fry: tender, velvety strips of
-      pork with crisp green peppers in a light savory sauce, over rice or
-      tossed with lo mein noodles.
+      pork with crisp green peppers in a light savory sauce, over rice.
     category: Main
     cuisine: Chinese
     yield: 1 serving
@@ -458,7 +457,7 @@ recipes:
       - 1 scallion, white part, sliced
       - 1 tbsp neutral oil, divided
       - Pinch of salt
-      - 2 cups cooked rice, or about 2 cups cooked lo mein noodles (4 oz dry)
+      - 2 cups cooked rice
       - group: Pork marinade
         items:
           - 1 tsp light soy sauce
@@ -498,8 +497,7 @@ recipes:
         Finish: return the pork, stir the sauce and pour it in. Toss 30
         seconds until glossy.
       - >-
-        Serve over the rice. For lo mein, add the cooked noodles with the
-        sauce and toss until coated.
+        Serve over the rice.
     notes: >-
       Cut the pork while it's partly frozen (20 minutes in the freezer) for
       thin, even strips: slice it thinly, then stack the slices and cut them
