@@ -568,8 +568,8 @@ recipes:
     name_zh: 酒酿圆子蛋花汤
     description: >-
       The quintessential way to use tian jiuniang (sweet fermented rice):
-      a warming sweet soup with mini glutinous rice balls, red dates, goji
-      and silky egg ribbons. Perfect on a cold evening.
+      a warming sweet soup with mini glutinous rice balls, red dates,
+      longan, goji and silky egg ribbons. Perfect on a cold evening.
     category: Dessert
     cuisine: Chinese
     yield: 2 small bowls
@@ -580,7 +580,9 @@ recipes:
       - herb: hong-zao
         amount: 3–4
         note: pitted and sliced
-      - 1–2 tbsp rock sugar or brown sugar, to taste
+      - herb: gui-yuan
+        amount: 6–8 pieces
+      - 1 tbsp rock sugar or brown sugar, more to taste (the longan is sweet)
       - 1 cup frozen mini glutinous rice balls (xiao yuanxiao or sesame tangyuan), or skip them for a plain egg-drop soup
       - 4–5 heaping tbsp tian jiuniang (sweet fermented rice, e.g. Havista), grains and liquid
       - herb: gou-qi
@@ -590,7 +592,8 @@ recipes:
       - Pinch of dried osmanthus flowers (桂花, optional)
     steps:
       - >-
-        Bring the water, sliced red dates and sugar to a boil.
+        Bring the water, sliced red dates, longan and sugar to a boil, then
+        simmer 3 minutes so the longan plumps and sweetens the soup.
       - >-
         Add the frozen rice balls and cook until they float, plus about 1
         minute more.
@@ -691,8 +694,8 @@ recipes:
     name: Pork & Ginger Congee with Soy-Marinated Egg
     name_zh: 瘦肉粥配卤蛋
     description: >-
-      Silky Cantonese-style rice porridge with velvety pork and ginger,
-      batch-cooked in the pressure cooker and topped with a jammy
+      Silky Cantonese-style rice porridge with velvety pork, ginger and
+      lily bulb, batch-cooked in the pressure cooker and topped with a jammy
       soy-marinated egg. One pot covers four breakfasts.
     category: Breakfast
     cuisine: Cantonese
@@ -706,6 +709,9 @@ recipes:
       - herb: sheng-jiang
         amount: 5 slices
         note: plus 1 tbsp finely shredded to garnish
+      - herb: bai-he
+        amount: 15–20 g
+        note: soaked 20–30 min, soak water discarded
       - group: Pork
         items:
           - 1 lb pork loin or tenderloin, cut into thin strips
@@ -730,7 +736,8 @@ recipes:
       - >-
         Start the congee: put the rinsed rice in the pressure cooker and
         stir in the 1 tbsp oil and ½ tsp salt (this helps the grains break
-        down). Add the water and broth and the ginger slices.
+        down). Add the water and broth, the ginger slices and the soaked
+        lily bulb (it turns soft and partly melts into the congee).
       - >-
         Pressure cook: seal and cook on High Pressure (or Porridge) for 20
         minutes. Let the pressure release naturally, at least 20 minutes;
