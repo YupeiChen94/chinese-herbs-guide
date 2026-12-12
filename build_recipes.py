@@ -206,10 +206,20 @@ def validate(recipes: list[dict], herbs: dict[str, dict]) -> list[str]:
         for g in r["ingredient_groups"]:
             for it in g["items"]:
                 n = cozyla_name(it["text"])
-                if n and n in names:
-                    problems.append(f"{label}: Cozyla would merge \"{names[n]}\" and "
-                                    f"\"{it['text']}\" (both read as \"{n}\"); combine "
-                                    f"them into one line")
+                # Cozyla also merged "scallion" into "scallion pancake": flag a
+                # name whose words all appear in another line's name.
+                def swallowed(a: str, b: str) -> bool:
+                    # a's words sit inside b as a modifier ("scallion" in
+                    # "scallion pancake"); a shared head noun ("oil" / "sesame
+                    # oil") is fine, Cozyla keeps those apart.
+                    return (set(a.split()) < set(b.split())
+                            and a.split()[-1] != b.split()[-1])
+                clash = next((m for m in names if n and (m == n or swallowed(n, m)
+                              or swallowed(m, n))), None)
+                if clash:
+                    problems.append(f"{label}: Cozyla may merge \"{names[clash]}\" and "
+                                    f"\"{it['text']}\" (\"{clash}\" vs \"{n}\"); combine "
+                                    f"them or name one differently")
                 names.setdefault(n, it["text"])
                 if re.match(r"(about\s+)?[\d–-]*\d\.\d", it["text"], re.I):
                     problems.append(f"{label}: \"{it['text']}\" starts with a mixed "

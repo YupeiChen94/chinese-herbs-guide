@@ -386,7 +386,8 @@ recipes:
     cook_minutes: 15
     ingredients:
       - 5 oz salmon fillet, skin on
-      - Pinch of salt and white pepper
+      - ¼ tsp salt, plus a pinch for the salmon
+      - Pinch of white pepper
       - About 2 tbsp neutral oil, 1½ tbsp for the ginger scallion oil and 1 tsp for the salmon
       - 2 cups cooked rice
       - 1 mug bone broth, chicken, pork or beef, about a cup and a half (or broth from this week's soup)
@@ -396,11 +397,10 @@ recipes:
             amount: 1 tbsp
             note: very finely minced
           - 2 scallions, finely chopped
-          - ¼ tsp salt
           - 1 tsp light soy sauce (optional)
     steps:
       - >-
-        Make the ginger scallion oil: put the ginger, scallions and salt in a
+        Make the ginger scallion oil: put the ginger, scallions and ¼ tsp salt in a
         small heatproof bowl.
       - >-
         Heat the 1½ tbsp oil until it just starts to smoke, pour it over (it
@@ -529,10 +529,10 @@ recipes:
       - 3 oz lean ground pork
       - ½ tsp light soy sauce
       - 2 large eggs
-      - 1 scallion, thinly sliced
+      - 1 green onion, thinly sliced
       - Pinch of salt and white pepper
       - 1 tsp neutral oil
-      - 1–2 tsp chili crisp
+      - 1–2 tsp chili crisp sauce
       - 2 pieces of fruit, such as a banana and an orange
     steps:
       - >-
@@ -547,7 +547,7 @@ recipes:
         medium-high. Cook 2–3 minutes, breaking it into small crumbles,
         until browned. Stir in the soy sauce and a pinch of white pepper.
       - >-
-        Beat the eggs with the scallion and a pinch of salt and white pepper.
+        Beat the eggs with the sliced green onion and a pinch of salt and white pepper.
       - >-
         Turn the heat to medium. Gather the pork into a circle about the size
         of the pancake, pour the eggs over it and let it spread into an even
@@ -735,7 +735,7 @@ recipes:
           - 4 soy-marinated eggs (see Soy-Marinated Eggs & Savory Congee), halved, plus a spoonful of their marinade
           - 2 scallions, thinly sliced
           - 1 small handful fresh cilantro, chopped
-          - 3 drops toasted sesame oil per bowl
+          - 3 drops toasted sesame oil, per bowl
           - 1 tbsp fried shallots per bowl, if you like
       - 1 banana per serving, on the side
     steps:
