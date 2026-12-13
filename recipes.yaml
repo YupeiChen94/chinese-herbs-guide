@@ -637,19 +637,19 @@ recipes:
 
   # ---------------------------------------------------------------------------
   - id: jiuniang-braised-pork
-    name: Fermented Rice Wine Braised Pork or Ribs
+    name: Fermented Rice Wine Braised Pork Belly
     name_zh: 酒酿红烧肉
     description: >-
-      Red-braised pork belly or spare ribs made with jiuniang (sweet
+      Red-braised pork belly made with jiuniang (sweet
       fermented rice). Its natural enzymes and sugars tenderize the pork and
       give the glaze a deep, complex sweetness without much added sugar.
     category: Main
     cuisine: Chinese
     yield: 4 servings
     prep_minutes: 15
-    cook_minutes: 80      # blanch + brown + 45–60 min simmer + reduce
+    cook_minutes: 90      # blanch + brown + 60 min simmer + reduce
     ingredients:
-      - 2 lb pork spare ribs or pork belly, cut into 1½-inch chunks
+      - 2 lb pork belly, cut into 1½-inch chunks
       - 1 tsp neutral oil
       - herb: sheng-jiang
         amount: 5 slices
@@ -673,14 +673,14 @@ recipes:
       - >-
         Brown the pork: heat the oil in a wok or Dutch oven over medium-high
         and brown the pork 5–6 minutes until golden on several sides (pork
-        belly will render some fat; pour off all but 1 tbsp).
+        will render some fat; pour off all but 1 tbsp).
       - >-
         Add the aromatics: add the remaining ginger, the scallions and star
         anise and stir 30 seconds until fragrant.
       - >-
         Braise: add 2 tbsp light and 1 tbsp dark soy sauce, the jiuniang with
         its grains, and hot water to just cover, bring to a boil, then cover
-        and simmer on low 45 minutes for ribs or 60 for belly, until tender.
+        and simmer on low 60 minutes, until tender.
       - >-
         Glaze: uncover, turn the heat to high and reduce 8–10 minutes,
         stirring often, until the sauce is thick and glossy and coats the
@@ -688,7 +688,7 @@ recipes:
       - >-
         Serve over rice with the greens, spooning the glaze over the top.
     notes: >-
-      Spare ribs are leaner than pork belly. Pressure cooker option: after
+      Choose belly with even layers of fat and meat. Pressure cooker option: after
       step 3, cook on High Pressure 20 minutes with only 1 cup water, release
       naturally, then reduce on Sauté. Keeps 4 days in the fridge.
     photo:
