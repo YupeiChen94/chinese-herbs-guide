@@ -295,7 +295,7 @@ recipes:
     cuisine: Chinese
     yield: 4 servings
     prep_minutes: 20
-    cook_minutes: 80      # blanch + come to pressure + 35 min + release + potatoes + reduce
+    cook_minutes: 105     # blanch + come to pressure + 55 min (shank) + natural release + potatoes + reduce
     ingredients:
       - 2 lb beef shank or chuck, cut into 1½-inch chunks
       - 1 lb Yukon Gold potatoes, scrubbed and cut into 2-inch chunks
@@ -313,7 +313,7 @@ recipes:
       - 3 tbsp light soy sauce
       - 1 tbsp dark soy sauce
       - 1 tbsp rock sugar or brown sugar
-      - 1 cup water
+      - 1½ cups water
       - group: To serve
         items:
           - 8 cups cooked rice, 2 cups per serving
@@ -333,14 +333,17 @@ recipes:
         Season: add 2 tbsp Shaoxing wine, 3 tbsp light and 1 tbsp dark soy
         sauce, the sugar, the chen pi and the water.
       - >-
-        Pressure cook on High 35 minutes for chuck or 40 for shank, let the
-        pressure release naturally for 10 minutes, then release the rest.
+        Pressure cook on High 40 minutes for chuck or 55 for shank (keep the
+        bone in if it has one), then let the pressure release naturally all
+        the way, about 15 minutes. A chunk should pull apart easily with a
+        fork; if it doesn't, seal and cook 10 minutes more.
       - >-
         Add the potatoes, seal again and cook on High
         Pressure 4 minutes, then quick-release so they stay whole.
       - >-
-        Reduce the sauce: set to Sauté and simmer uncovered 5 minutes, stirring
-        gently, until the sauce is glossy and coats the beef. Remove the star
+        Reduce the sauce: set to Sauté and simmer uncovered 2–3 minutes,
+        stirring gently, just until the sauce coats the beef. Leave plenty of
+        sauce; it keeps the beef moist when reheated. Remove the star
         anise, ginger, scallion pieces and chen pi.
       - >-
         Steam the bok choy: steam the halves 3–4 minutes until the stems are
