@@ -54,7 +54,7 @@ recipes:
     cuisine: Chinese
     yield: 4–5 servings
     prep_minutes: 40      # 20 min soak + blanch + sear (after thawing)
-    cook_minutes: 70      # come to pressure + 30 min + ~15 min release + 15 min daikon simmer
+    cook_minutes: 65      # come to pressure + 30 min + ~15 min release + daikon 3 min under pressure
     ingredients:
       - 3 lb galbi (soup ribs) and beef short rib chunks, thawed
       - 1 tbsp neutral cooking oil, for searing
@@ -124,10 +124,12 @@ recipes:
         Let the pressure release naturally for about 15 minutes, then release
         any remaining steam.
       - >-
-        Cook the daikon: add the daikon, set to Sauté, and simmer uncovered
-        12–15 minutes until tender but still holding its shape; this also
-        concentrates the broth (simmer a few minutes longer for a punchier
-        soup).
+        Cook the daikon: add the daikon, seal the lid and cook on High
+        Pressure for 3 minutes, then quick release. A chopstick should slide
+        in easily; don't go past 4 minutes or it turns mushy.
+      - >-
+        For a punchier broth (optional), simmer uncovered on Sauté 5–10
+        minutes to concentrate it.
       - >-
         Remove the spent aromatics: fish out the astragalus slices, star
         anise, ginger coins, scallion segments, and chen pi. Keep the
