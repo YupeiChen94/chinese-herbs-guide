@@ -298,7 +298,7 @@ recipes:
     cook_minutes: 80      # blanch + come to pressure + 35 min + release + potatoes + reduce
     ingredients:
       - 2 lb beef shank or chuck, cut into 1½-inch chunks
-      - 1 lb Yukon Gold potatoes, peeled and cut into 2-inch chunks
+      - 1 lb Yukon Gold potatoes, scrubbed and cut into 2-inch chunks
       - 1 tbsp neutral oil
       - herb: sheng-jiang
         amount: 7 slices
