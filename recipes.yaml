@@ -86,12 +86,6 @@ recipes:
       - ½ tsp chicken bouillon powder (鸡精, optional)
       - 3 drops toasted sesame oil, to finish
       - 6 cups cold water (just enough to barely cover)
-      - group: Dipping sauce
-        items:
-          - 2 tbsp light soy sauce
-          - 1 tsp Chinkiang black vinegar
-          - 1 garlic clove, finely minced
-          - 1 tsp chili oil with sediment, plus a pinch of chopped scallion
     steps:
       - >-
         Soak the ribs: soak the thawed ribs in cold water for 20 minutes to
@@ -141,9 +135,6 @@ recipes:
         Season with the remaining salt, white pepper, and the bouillon powder
         if using, then garnish bowls with sliced scallion, cilantro, and a few
         drops of sesame oil.
-      - >-
-        Dipping sauce: mix the soy sauce, black vinegar, garlic, chili oil and
-        chopped scallion in a small dish. Dip the tender rib meat as you eat.
     notes: >-
       The daikon releases extra liquid as it cooks, so start with just enough
       water to barely cover. Check the herb notes below before serving to
@@ -160,10 +151,7 @@ recipes:
         red jujube dates; two or three chalky white slices of dried Chinese
         yam; a scattering of small bright orange-red goji berries.
       garnish: thinly sliced green scallion and a few fresh cilantro leaves
-      sides: >-
-        a small dish of dark dipping sauce (soy sauce and black vinegar)
-        topped with red chili oil and chopped scallion, a white ceramic soup
-        spoon, and wooden chopsticks
+      sides: a white ceramic soup spoon and wooden chopsticks
       steam: true
       exclude: no star anise or herb slices floating in the soup
 
