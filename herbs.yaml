@@ -853,3 +853,52 @@ herbs:
       storage: >-
         Airtight, dark and dry, 1–2 years. Discard if the smell has faded.
       notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: lu-dou
+    hanzi: 绿豆
+    alt_hanzi: ""
+    pinyin: Lǜ Dòu
+    english: Mung Bean
+    ingredient_name: mung beans
+    part_used: Seed
+    image: ""
+    categories: [soups, congee, sweet, tea]
+    sensory:
+      appearance: >-
+        Small round-oval beans, 3–5 mm, matte olive-green skin with a tiny
+        white mark. Yellow inside. Very hard when dry.
+      aroma_taste: >-
+        Fresh, grassy-bean smell as it cooks. Mild and faintly sweet;
+        soft and mealy when split.
+      tcm_nature: Cool • Sweet
+    health:
+      function: >-
+        Classic summer food that clears heat and eases thirst, heat rash and
+        swelling. Traditionally used to "detox". Good plant protein, fiber,
+        folate and potassium.
+      interactions: >-
+        No well-documented drug interactions at food amounts. Tradition says
+        it weakens herbal remedies, so many skip it on days they take one.
+      avoid_when: >-
+        Feeling cold or run-down, loose stools or a weak stomach (it is
+        cooling). Better in warm weather than in winter.
+      dosage: >-
+        ¼–½ cup (50–100 g) per pot. Fine several times a week.
+      caution_short: "Cooling: skip if chilled or with loose stools."
+    kitchen:
+      prep: Rinse and pick out stones. Soaking is optional (2 h speeds it up).
+      pot_timing: >-
+        For a clear cooling drink, boil 10 min and drink the green broth.
+        For soft 绿豆汤, simmer 40–60 min (or pressure-cook 10 min) until split.
+      edible: eat
+      edible_note: Eat it once soft; the short-boiled broth is drunk alone.
+    pairings:
+      dishes: 绿豆汤 sweet soup, mung bean congee, pork bone soup, 绿豆沙.
+      synergies: >-
+        Rock sugar, glutinous rice, kelp, pork ribs. Herbs: 红豆, 百合,
+        陈皮, 银耳.
+      storage: >-
+        Airtight, cool and dry, about 1 year. Old beans take longer to
+        soften.
+      notes: ""
