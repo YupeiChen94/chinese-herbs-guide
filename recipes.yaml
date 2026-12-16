@@ -798,7 +798,8 @@ recipes:
     ingredients:
       - ½ cup glutinous (sweet) rice
       - ¼ cup black rice, or more glutinous rice
-      - ¼ cup dried red (adzuki) beans
+      - herb: hong-dou
+        amount: ¼ cup
       - ¼ cup raw peanuts
       - herb: lian-zi
         amount: 20–30

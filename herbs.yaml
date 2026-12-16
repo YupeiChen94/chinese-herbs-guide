@@ -753,3 +753,53 @@ herbs:
         Airtight, cool and dry, about 1 year. Prone to weevils: freeze 48 h
         after buying.
       notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: hong-dou
+    hanzi: 红豆
+    alt_hanzi: 赤小豆
+    pinyin: Hóng Dòu
+    english: Adzuki Bean / Red Bean
+    ingredient_name: adzuki beans
+    part_used: Seed
+    image: ""
+    categories: [soups, congee, sweet]
+    sensory:
+      appearance: >-
+        Small oblong beans, 5–7 mm, glossy maroon-red with a thin white line
+        along one side. Very hard when dry.
+      aroma_taste: >-
+        Earthy, nutty smell as it cooks. Mildly sweet and starchy; creamy
+        when fully soft.
+      tcm_nature: Neutral • Sweet • Sour
+    health:
+      function: >-
+        Drains water and eases swelling and puffiness. Helps clear dampness
+        and supports digestion. A good source of plant protein, fiber,
+        folate and potassium.
+      interactions: >-
+        No well-documented drug interactions at food amounts. Mildly
+        diuretic, so take care with diuretics or lithium. Starchy: count
+        carbs if you take diabetes meds.
+      avoid_when: >-
+        Frequent urination or dehydration (it drains water). Low-potassium
+        diets for kidney disease. Can cause gas if not soaked well.
+      dosage: >-
+        ¼–½ cup (50–100 g) per pot. Fine several times a week.
+      caution_short: "Mildly diuretic; skip if urinating often."
+    kitchen:
+      prep: Rinse and pick out any stones. Soak overnight (or at least 4 h).
+      pot_timing: >-
+        Add at the start. Simmer 1–1½ h, or pressure-cook 20–25 min, until
+        soft enough to crush.
+      edible: eat
+      edible_note: Soft and creamy when done. Eat it.
+    pairings:
+      dishes: 红豆沙 red bean soup, 八宝粥 porridge, 红豆薏米 tea, carp soup.
+      synergies: >-
+        Glutinous rice, Job's tears, rock sugar, carp. Herbs: 陈皮, 莲子,
+        红枣, 桂圆.
+      storage: >-
+        Airtight, cool and dry, about 1 year. Old beans take longer to
+        soften.
+      notes: ""
