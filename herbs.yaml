@@ -601,8 +601,8 @@ herbs:
     pairings:
       dishes: Red-braised pork, braised beef, soy-marinated eggs, beef soups.
       synergies: >-
-        Beef, pork belly, duck, eggs. Spices: cinnamon bark, bay leaf,
-        Sichuan peppercorn. Herbs: 生姜, 陈皮.
+        Beef, pork belly, duck, eggs. Spices: bay leaf, Sichuan
+        peppercorn. Herbs: 桂皮, 生姜, 陈皮.
       storage: >-
         Airtight, dark and dry, 1–2 years whole. Discard if the smell has
         faded.
@@ -802,4 +802,54 @@ herbs:
       storage: >-
         Airtight, cool and dry, about 1 year. Old beans take longer to
         soften.
+      notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: gui-pi
+    hanzi: 桂皮
+    alt_hanzi: 肉桂
+    pinyin: Guì Pí
+    english: Chinese Cinnamon / Cassia Bark
+    ingredient_name: cinnamon stick
+    part_used: Bark
+    image: ""
+    categories: [braises, soups, tea]
+    sensory:
+      appearance: >-
+        Thick, hard, rough bark pieces or single-curl quills, 5–10 cm,
+        reddish brown outside and smoother darker brown inside. Snaps
+        rather than crumbles.
+      aroma_taste: >-
+        Strong, sweet-spicy cinnamon smell. Warm, sweet and a little biting;
+        bolder and more bitter than the thin, papery Ceylon cinnamon.
+      tcm_nature: Hot • Pungent • Sweet
+    health:
+      function: >-
+        Warms the body and the stomach, and eases cold-type aches and poor
+        circulation. With star anise, the base of red-braising and
+        five-spice; masks gamey smells.
+      interactions: >-
+        Cassia is high in coumarin: large or daily medicinal amounts may
+        strain the liver and add to blood thinners (warfarin). May lower
+        blood sugar, so watch diabetes meds.
+      avoid_when: >-
+        Heat signs (sore throat, fever, red face, constipation), bleeding,
+        liver disease, or pregnancy beyond normal cooking amounts.
+      dosage: >-
+        1 piece (5–8 cm) per pot or braise. Everyday cooking amounts are
+        fine; avoid daily cassia tea or supplements.
+      caution_short: "Cooking amounts only if pregnant, on blood thinners or with liver disease."
+    kitchen:
+      prep: Rinse. For braises, fry briefly in the oil with star anise.
+      pot_timing: >-
+        Add at the start; it holds up to long braises. Remove before serving.
+      edible: discard
+      edible_note: Woody and hard. Fish it out before serving.
+    pairings:
+      dishes: Red-braised pork or beef, braised beef noodle soup, 卤 master stock, ginger-jujube tea.
+      synergies: >-
+        Beef, pork belly, lamb, duck. Spices: bay leaf, cloves, Sichuan
+        peppercorn. Herbs: 八角, 生姜, 陈皮, 红枣.
+      storage: >-
+        Airtight, dark and dry, 1–2 years. Discard if the smell has faded.
       notes: ""
