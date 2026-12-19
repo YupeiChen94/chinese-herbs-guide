@@ -902,3 +902,53 @@ herbs:
         Airtight, cool and dry, about 1 year. Old beans take longer to
         soften.
       notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: dang-gui
+    hanzi: 当归
+    alt_hanzi: 岷当归
+    pinyin: Dāng Guī
+    english: Chinese Angelica Root / Dong Quai
+    ingredient_name: angelica root
+    part_used: Root
+    image: ""
+    categories: [soups, braises, tea]
+    sensory:
+      appearance: >-
+        Thin, oval, cross-cut slices, 3–5 cm, creamy yellow-white inside
+        with a brown rim and oily dots. Soft and slightly bendy.
+      aroma_taste: >-
+        Strong, sweet-musky, celery-like smell. Sweet first, then pungent
+        and slightly bitter; easily dominates a pot.
+      tcm_nature: Warm • Sweet • Pungent
+    health:
+      function: >-
+        The classic blood tonic. Traditionally used for paleness, fatigue,
+        cold hands and feet, and menstrual cramps or irregular periods.
+        Warms and moves circulation.
+      interactions: >-
+        Warfarin and other blood thinners: raises bleeding risk. Avoid with
+        hormone-sensitive conditions or estrogen therapy. Stop 2 weeks
+        before surgery.
+      avoid_when: >-
+        Pregnancy, heavy periods or bleeding, diarrhea or a weak stomach,
+        and active colds, fever or heat signs.
+      dosage: >-
+        5–10 g (3–5 thin slices) per pot. Once or twice a week.
+      caution_short: "Not with blood thinners, pregnancy or heavy bleeding."
+    kitchen:
+      prep: Rinse briefly; no soaking. Use less than you think.
+      pot_timing: >-
+        Add at the start. Simmer 1–2 h, or pressure-cook 30–40 min. Too much
+        makes the soup bitter and medicinal.
+      edible: discard
+      edible_note: Spent after cooking. Fish out the slices.
+    pairings:
+      dishes: 当归生姜羊肉汤 lamb soup, black-chicken soup, 当归蛋 eggs, 四物汤.
+      synergies: >-
+        Lamb, black-skinned chicken, eggs, beef. Herbs: 黄芪, 红枣, 枸杞,
+        生姜, 党参.
+      storage: >-
+        Airtight, cool and dry, about 1 year. Prone to mold and bugs;
+        fridge in humid weather.
+      notes: ""
