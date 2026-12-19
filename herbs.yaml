@@ -952,3 +952,52 @@ herbs:
         Airtight, cool and dry, about 1 year. Prone to mold and bugs;
         fridge in humid weather.
       notes: ""
+
+  # ---------------------------------------------------------------------------
+  - id: niu-xi
+    hanzi: 牛膝
+    alt_hanzi: 怀牛膝
+    pinyin: Niú Xī
+    english: Achyranthes Root
+    ingredient_name: achyranthes root
+    part_used: Root
+    image: ""
+    categories: [soups, braises]
+    sensory:
+      appearance: >-
+        Thin, straight root sections, 3–6 mm thick, grayish yellow with
+        fine lengthwise wrinkles. Waxy, slightly translucent cut ends with
+        dotted rings. Firm, snaps cleanly.
+      aroma_taste: >-
+        Faint, earthy smell. Slightly sweet at first, then bitter and a
+        little sour-astringent.
+      tcm_nature: Neutral • Bitter • Sweet • Sour
+    health:
+      function: >-
+        Traditionally used for sore, weak knees and lower back, and stiff
+        joints. Moves blood and draws it downward; strengthens tendons and
+        bones in the wine-processed (酒牛膝) form.
+      interactions: >-
+        Blood thinners (warfarin): may add to bleeding risk. May lower blood
+        pressure and blood sugar, so watch those meds.
+      avoid_when: >-
+        Pregnancy (it can trigger contractions), heavy periods, diarrhea or
+        a weak stomach, and frequent nighttime urination.
+      dosage: >-
+        10–15 g per pot. Once or twice a week.
+      caution_short: "Never during pregnancy; not with heavy periods or blood thinners."
+    kitchen:
+      prep: Rinse briefly. Cut long pieces into 3–4 cm lengths.
+      pot_timing: >-
+        Add at the start. Simmer 1½–2 h, or pressure-cook 35–40 min.
+      edible: discard
+      edible_note: Woody and bitter. Fish it out before serving.
+    pairings:
+      dishes: 牛膝猪骨汤 pork bone soup, pig's trotter soup, beef tendon soup.
+      synergies: >-
+        Pork bones, trotters, beef tendon, chicken feet. Herbs: 杜仲, 党参,
+        红枣, 生姜, 枸杞.
+      storage: >-
+        Airtight, cool and dry, about 1–2 years. Can absorb moisture; fridge
+        in humid weather.
+      notes: ""
