@@ -183,6 +183,11 @@ recipes:
           - herb: sheng-jiang
             amount: 2 slices
           - 1 scallion, cut into 2-inch pieces
+          - herb: ba-jiao
+            amount: 1 whole
+          - herb: gui-pi
+            amount: 1 small
+            note: about 1 inch
       - group: Porridge
         items:
           - 1 cup rolled oats
@@ -195,8 +200,8 @@ recipes:
       - >-
         Make the marinade the night before: simmer 3 tbsp light soy sauce,
         1 tbsp dark soy sauce, ½ cup water, 1 tsp sugar, 2 slices of ginger,
-        1 scallion cut into 2-inch pieces and 1 tbsp Shaoxing wine (if using)
-        for 2 minutes, then let it cool completely.
+        1 scallion cut into 2-inch pieces, 1 star anise, the cinnamon and 1 tbsp
+        Shaoxing wine (if using) for 2 minutes, then let it cool completely.
       - >-
         Soft-boil the eggs: lower the cold eggs into boiling water and cook
         6½ minutes for jammy yolks. Move them straight into ice water for 5
@@ -309,6 +314,9 @@ recipes:
       - 3 scallions, cut into 2-inch pieces
       - herb: ba-jiao
         amount: 2 whole
+      - herb: gui-pi
+        amount: "1"
+        note: about 2 inches
       - herb: chen-pi
         amount: 1 piece
         note: rinsed (optional; cuts the richness)
@@ -330,7 +338,7 @@ recipes:
         over high heat and boil 3–4 minutes until the foam rises, then drain and rinse.
       - >-
         Build the base: wipe out the pot, set it over medium-high heat, add the oil, and fry
-        the remaining ginger, the scallions and star anise for 1 minute.
+        the remaining ginger, the scallions, star anise and cinnamon for 1 minute.
         Add the beef and stir 2 minutes.
       - >-
         Season: add 2 tbsp Shaoxing wine, 3 tbsp light and 1 tbsp dark soy
@@ -350,7 +358,7 @@ recipes:
         Reduce the sauce: simmer uncovered over medium-high heat 2–3 minutes,
         stirring gently, just until the sauce coats the beef. Leave plenty of
         sauce; it keeps the beef moist when reheated. Remove the star
-        anise, ginger, scallion pieces and chen pi.
+        anise, cinnamon, ginger, scallion pieces and chen pi.
       - >-
         Steam the bok choy: steam the halves 3–4 minutes until the stems are
         just tender, then season with a pinch of salt and a few drops of
